@@ -1,0 +1,29 @@
+{
+  "format": "otools-event",
+  "version": 1,
+  "title": "Hydrabad",
+  "map": {
+    "file": "Hydrabad.ocd",
+    "size": 1363232,
+    "sha256": "09dbbefb32ce513886c8041918dd485bf85a44541e076cb0732f42d2b5e6c923",
+    "scale": 10000,
+    "georef": {
+      "x": 1786000,
+      "y": 5507000,
+      "angle": 23.7,
+      "epsg": 2193,
+      "grid": 19000
+    },
+    "library": {
+      "org": "oe95abec73f054cab884a34f1da1f3ee4",
+      "id": "me347f642efa14257addb4135577d51f3",
+      "version": 1,
+      "name": "Hydrabad",
+      "follow": "latest"
+    }
+  },
+  "printScale": 10000,
+  "overprint": "auto",
+  "controls": "controls.jsonl",
+  "courses": []
+}
