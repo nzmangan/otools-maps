@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"106.002",
+"objects":[
+{"id":"~ayhtk4va","type":"line","col":4,"server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.1549998Z","status":1,"icol":4,"points":[
+ [-1725,-5964],
+ [-1722,-6086,"c1"],
+ [-1788,-6162,"c2"],
+ [-1898,-6214]
+]}
+]}

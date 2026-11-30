@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"112.000",
+"objects":[
+{"id":"~myullsml","type":"point","col":4,"server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.158Z","status":1,"icol":4,"points":[
+ [-8846,-2932]
+]},
+{"id":"~oxuaiouy","type":"point","col":4,"server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.158Z","status":1,"icol":4,"points":[
+ [-8746,-2830]
+]}
+]}

@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"symbol",
+"symbol":"521.003",
+"type":"area",
+"tool":6,
+"filePos":90976,
+"nColors":1,
+"description":"Impassable wall (shape)",
+"hatchColor":17,
+"fillOn":1,
+"rest":{"length":832,"bytes":[]}
+}

@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"508.000",
+"objects":[
+{"id":"~yavizigk","type":"line","server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.1549998Z","status":1,"points":[
+ [-10599,-6884],
+ [-10707,-6929,"c1"],
+ [-10756,-6971,"c2"],
+ [-10835,-7056]
+]}
+]}

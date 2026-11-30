@@ -1,0 +1,13 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"203.001",
+"objects":[
+{"id":"~ihjltoxi","type":"line","server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.157Z","status":1,"points":[
+ [-8164,-8769],
+ [-8103,-8750]
+]},
+{"id":"~6ibtxn67","type":"line","server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.157Z","status":1,"points":[
+ [-7504,-7962],
+ [-7506,-7980,"c1"],
+ [-7509,-7989,"c2"],
+ [-7504,-8005]
+]}
+]}

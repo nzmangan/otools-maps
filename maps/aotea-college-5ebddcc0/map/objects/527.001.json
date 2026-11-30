@@ -1,0 +1,13 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"527.001",
+"objects":[
+{"id":"~4j3ku6hm","type":"area","col":12,"server":-1,"made":"2020-09-30T12:49:41.1219998Z","changed":"2020-09-30T12:49:41.150Z","status":1,"icol":12,"points":[
+ [-10191,-6315],
+ [-10728,-6856,"corner"],
+ [-10929,-7153,"corner"],
+ [-11300,-6857,"corner"],
+ [-11054,-6563,"corner"],
+ [-10397,-6020,"corner"],
+ [-10169,-6275,"corner"],
+ [-10191,-6315]
+]}
+]}
