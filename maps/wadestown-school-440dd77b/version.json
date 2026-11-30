@@ -1,13 +1,13 @@
 {
   "map": "Wadestown School",
   "mapId": "m440dd77bbfe340c083ea8924cd37d99e",
-  "version": 1,
+  "version": 2,
   "fileName": "Wadestown School - 2020-08-23.ocd",
   "snapshot": null,
-  "note": "Initial version at time of upload",
-  "uploadedBy": "Deleted user",
-  "uploaded": "2026-11-30T05:22:33.8536471+00:00",
-  "sha256": "62ebbdc9eca86ee7cc9cb691b42420f6a35e4c0c3c3572be81f572639734f27b",
-  "scale": 2000,
+  "note": "Geo reference: placed on the web map",
+  "uploadedBy": "nzmangan",
+  "uploaded": "2026-11-30T09:19:10.5094465+00:00",
+  "sha256": "e18a3ae853e5564cff1a7e4918317dd95984004ee2a91059979bea1448b7e3f5",
+  "scale": 1000,
   "ocadVersion": 2018
 }
