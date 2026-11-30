@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"501.200",
+"objects":[
+{"id":"~fafjroap","type":"area","server":-1,"made":"2020-08-22T21:16:16.848Z","changed":"2020-08-22T21:27:58.5170002Z","status":1,"icol":-1,"ilen":120,"points":[
+ [25937,-32593],
+ [27185,-32670,"corner"],
+ [27190,-32924,"corner"],
+ [25809,-32808,"corner"],
+ [25714,-32694],
+ [25750,-32368]
+]}
+]}

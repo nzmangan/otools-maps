@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"532.001",
+"objects":[
+{"id":"~dnkak5ze","type":"line","server":-1,"made":"2020-08-22T19:50:16.791Z","changed":"2020-08-22T21:08:17.192Z","status":1,"icol":-1,"points":[
+ [25991,-29918],
+ [25991,-29918]
+]},
+{"id":"~yua5tgx3","type":"line","server":-1,"made":"2020-08-22T19:50:24.405Z","changed":"2020-08-22T21:08:29.976Z","status":1,"icol":-1,"points":[
+ [25989,-29910],
+ [25859,-29900]
+]}
+]}

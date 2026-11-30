@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"901.000",
+"objects":[
+{"id":"~lhkevqqu","type":"formattedtext","col":5,"server":-1,"made":"2020-08-22T22:11:03.102Z","changed":"2020-08-23T19:46:10.706Z","status":1,"icol":5,"ilen":216,"text":"Basemap 2020:  Stuart Engleback","points":[
+ [32891,-48390],
+ [53755,-48390],
+ [53755,-47336],
+ [32891,-47336]
+]}
+]}

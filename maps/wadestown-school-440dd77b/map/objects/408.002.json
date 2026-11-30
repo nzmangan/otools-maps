@@ -1,0 +1,19 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"408.002",
+"objects":[
+{"id":"~hc2rhgcg","type":"line","server":-1,"made":"2020-08-22T21:10:32.944Z","changed":"2020-08-22T21:10:32.944Z","status":1,"icol":27,"points":[
+ [26810,-29979],
+ [26824,-29815,"corner"],
+ [26686,-29815,"corner"],
+ [26686,-29563,"corner"],
+ [26266,-29533,"corner"],
+ [26288,-29383,"corner"],
+ [25948,-29359]
+]},
+{"id":"~zismieji","type":"line","server":-1,"made":"2020-08-22T21:10:43.393Z","changed":"2020-08-22T21:10:43.393Z","status":1,"icol":27,"points":[
+ [25888,-29695],
+ [26192,-29725,"corner"],
+ [26180,-29845,"corner"],
+ [26302,-29845,"corner"],
+ [26290,-29967]
+]}
+]}

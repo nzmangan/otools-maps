@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"501.033",
+"objects":[
+{"id":"~6ynf3bpo","type":"line","ang":238,"server":-1,"made":"2019-09-16T00:38:23.004Z","changed":"2019-09-16T04:29:50.401Z","status":1,"icol":-1,"points":[
+ [24050,-6367],
+ [24059,-6625,"corner"],
+ [23970,-6798,"corner"],
+ [29546,-8485,"c1"],
+ [33611,-9169,"c2"],
+ [38940,-7099]
+]}
+]}

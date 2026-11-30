@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"410.002",
+"objects":[
+{"id":"~fpusnoye","type":"line","col":26,"server":-1,"made":"2020-08-19T16:04:17.599Z","changed":"2020-08-22T21:58:18.844Z","status":1,"icol":26,"points":[
+ [28553,-31571],
+ [29009,-32043,"corner"],
+ [28995,-32056,"corner"],
+ [28537,-31541,"corner"],
+ [28553,-31571]
+]}
+]}

@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"509.100",
+"objects":[
+{"id":"~va2poprk","type":"line","ang":238,"server":-1,"made":"2019-09-15T23:48:33.8650002Z","changed":"2019-09-16T04:29:50.401Z","status":1,"icol":-1,"points":[
+ [23970,-6798],
+ [29580,-8495,"c1"],
+ [33661,-9178,"c2"],
+ [39037,-7060]
+]}
+]}

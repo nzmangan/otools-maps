@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"601.003",
+"objects":[
+{"id":"~u7bzlmm2","type":"area","server":-1,"made":"2020-08-23T19:39:40.1579998Z","changed":"2020-08-23T19:39:40.1579998Z","status":1,"icol":3,"points":[
+ [36202,3541],
+ [54378,-36395,"corner"],
+ [4330,-57899,"corner"],
+ [-12566,-17067]
+]}
+]}
