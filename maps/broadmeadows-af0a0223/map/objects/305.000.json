@@ -1,0 +1,8 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"305.000",
+"objects":[
+{"id":"~ta6m7ti7","type":"line","ang":3600,"server":-1,"made":"2021-02-14T13:45:50.002Z","changed":"2021-02-14T13:45:50.044Z","status":1,"icol":2,"points":[
+ [13420,-2224],
+ [13260,-2344,"corner"],
+ [13004,-2440]
+]}
+]}

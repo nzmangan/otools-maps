@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"211.000",
+"objects":[
+{"id":"~xgcwvb3d","type":"area","ang":3600,"server":-1,"made":"2021-02-14T13:45:50.002Z","changed":"2021-02-14T13:45:50.043Z","status":1,"icol":-1,"points":[
+ [14178,-2805],
+ [14546,-2754,"corner"],
+ [14598,-3042,"corner"],
+ [14338,-3109,"corner"],
+ [14242,-3069,"corner"],
+ [14178,-2813]
+]}
+]}
