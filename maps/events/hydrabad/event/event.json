@@ -24,6 +24,13 @@
   },
   "printScale": 10000,
   "overprint": "auto",
+  "allControlsPrint": {
+    "paper": "A4",
+    "center": {
+      "x": 6911,
+      "y": -1217
+    }
+  },
   "controls": "controls.jsonl",
   "courses": []
 }
