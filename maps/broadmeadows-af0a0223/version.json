@@ -1,13 +1,13 @@
 {
   "map": "Broadmeadows",
   "mapId": "maf0a022365ef4b269c95b025064d21c6",
-  "version": 1,
+  "version": 2,
   "fileName": "Broadmeadows - 2009-02-15.ocd",
   "snapshot": null,
-  "note": "Initial version at time of upload",
-  "uploadedBy": "Deleted user",
-  "uploaded": "2026-11-30T02:13:55.276928+00:00",
-  "sha256": "364817c03d7cae84f7a8c07bdf916dba7960f7a9310f9bfcf4e225c70491769b",
-  "scale": null,
+  "note": "Geo reference: placed on the web map",
+  "uploadedBy": "nzmangan",
+  "uploaded": "2026-11-30T09:16:56.1202452+00:00",
+  "sha256": "a3ad5dd3867345e548a847c32f52dc607fc56aa6cf43eb7266c8651097d20d6f",
+  "scale": 10000,
   "ocadVersion": 2018
 }
