@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"518.001",
+"objects":[
+{"id":"~invv7wuj","type":"line","server":-1,"made":"2016-11-19T21:03:32.055Z","changed":"2019-05-23T21:19:41.205Z","status":1,"icol":3,"points":[
+ [61754,-25507],
+ [61820,-25537]
+]},
+{"id":"~isebedhl","type":"line","server":-1,"made":"2016-11-19T21:03:35.1640002Z","changed":"2019-05-23T21:19:41.205Z","status":1,"icol":3,"points":[
+ [61791,-25574],
+ [61715,-25537]
+]}
+]}

@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"708.002",
+"objects":[
+{"id":"~mfcoszea","type":"point","ang":-696,"server":-1,"made":"2016-11-11T05:47:04.3689998Z","changed":"2019-05-23T21:19:41.1740002Z","status":1,"icol":51,"points":[
+ [111073,-28934]
+]},
+{"id":"~l6bhk53i","type":"point","ang":-1684,"server":-1,"made":"2016-11-11T05:47:04.3689998Z","changed":"2019-05-23T21:19:41.1740002Z","status":1,"icol":51,"points":[
+ [105928,-25434]
+]}
+]}

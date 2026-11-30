@@ -1,0 +1,46 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"540.000",
+"defaults":{"server":-1,"status":1,"icol":3},
+"objects":[
+{"id":"~v7yqajsl","type":"point","made":"2016-11-11T05:47:03.848Z","changed":"2019-05-23T21:19:40.8610002Z","points":[
+ [62728,-24246]
+]},
+{"id":"~desmoqis","type":"point","made":"2016-11-11T05:47:03.848Z","changed":"2019-05-23T21:19:40.8610002Z","points":[
+ [63002,-24513]
+]},
+{"id":"~6cmvijoi","type":"point","made":"2016-11-11T05:47:03.876Z","changed":"2019-05-23T21:19:40.877Z","points":[
+ [60937,-27980]
+]},
+{"id":"~szgdum6g","type":"point","made":"2016-11-11T05:47:03.906Z","changed":"2019-05-23T21:19:40.892Z","points":[
+ [61585,-27045]
+]},
+{"id":"~amcitdxm","type":"point","made":"2016-11-11T05:47:04.069Z","changed":"2019-05-23T21:19:40.986Z","points":[
+ [62871,-17547]
+]},
+{"id":"~tuemnujb","type":"point","made":"2016-11-11T05:47:04.154Z","changed":"2019-05-23T21:19:41.049Z","points":[
+ [69675,-22628]
+]},
+{"id":"~ffsrbisn","type":"point","made":"2016-11-11T05:47:04.164Z","changed":"2019-05-23T21:19:41.049Z","points":[
+ [66150,-22783]
+]},
+{"id":"~rvghzscn","type":"point","made":"2016-11-11T05:47:04.3020002Z","changed":"2019-05-23T21:19:41.127Z","points":[
+ [65313,-19196]
+]},
+{"id":"~nysvtfba","type":"point","made":"2016-11-11T05:47:04.311Z","changed":"2019-05-23T21:19:41.127Z","points":[
+ [66965,-19950]
+]},
+{"id":"~uoq7vxug","type":"point","made":"2016-11-11T05:47:04.311Z","changed":"2019-05-23T21:19:41.127Z","points":[
+ [66817,-19978]
+]},
+{"id":"~m63rqhfs","type":"point","col":3,"made":"2016-11-11T05:47:05.404Z","changed":"2019-05-23T21:19:41.205Z","points":[
+ [59206,-23254]
+]},
+{"id":"~sbrwzg4z","type":"point","col":3,"made":"2016-11-11T05:47:05.404Z","changed":"2019-05-23T21:19:41.205Z","points":[
+ [59115,-23497]
+]},
+{"id":"~3p4rcwi4","type":"point","made":"2016-11-19T21:38:35.893Z","changed":"2019-05-23T21:19:41.221Z","points":[
+ [59038,-23376]
+]},
+{"id":"~zljhbict","type":"point","made":"2016-11-19T21:38:49.659Z","changed":"2019-05-23T21:19:41.221Z","points":[
+ [59289,-23376]
+]}
+]}

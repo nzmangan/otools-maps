@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"709.001",
+"objects":[
+{"id":"~dq2hpw3x","type":"line","col":1,"server":-1,"made":"2016-11-19T20:47:40.2419998Z","changed":"2019-05-23T21:19:41.205Z","status":1,"icol":1,"points":[
+ [65806,-21853],
+ [65756,-21797,"corner"],
+ [65714,-21835,"corner"],
+ [65700,-21839,"corner"],
+ [65540,-21697,"corner"],
+ [65294,-21455]
+]}
+]}

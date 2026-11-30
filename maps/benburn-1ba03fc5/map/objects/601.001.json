@@ -1,0 +1,23 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"601.001",
+"objects":[
+{"id":"~obzdrhpf","type":"line","server":-1,"made":"2016-11-11T05:47:04.190Z","changed":"2019-05-23T21:19:41.064Z","status":1,"icol":6,"points":[
+ [67500,-29457],
+ [67500,-19292]
+]},
+{"id":"~cxvtxh5y","type":"line","server":-1,"made":"2016-11-11T05:47:04.190Z","changed":"2019-05-23T21:19:41.064Z","status":1,"icol":6,"points":[
+ [63750,-30827],
+ [63750,-17860]
+]},
+{"id":"~yz7z3jvl","type":"line","server":-1,"made":"2016-11-11T05:47:04.190Z","changed":"2019-05-23T21:19:41.064Z","status":1,"icol":6,"points":[
+ [60000,-30424],
+ [60000,-19309]
+]},
+{"id":"~vbu7wsqi","type":"line","server":-1,"made":"2016-11-11T05:47:04.190Z","changed":"2019-05-23T21:19:41.064Z","status":1,"icol":6,"points":[
+ [56250,-26457],
+ [56250,-22779]
+]},
+{"id":"~gubazupe","type":"line","server":-1,"made":"2016-11-11T05:47:04.295Z","changed":"2019-05-23T21:19:41.127Z","status":1,"icol":6,"points":[
+ [63750,-17677],
+ [63750,-16320]
+]}
+]}

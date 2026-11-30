@@ -1,0 +1,15 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"709.000",
+"objects":[
+{"id":"~fabii4bg","type":"area","server":-1,"made":"2016-11-19T20:50:19.7799998Z","changed":"2019-05-23T21:19:41.205Z","status":1,"icol":1,"points":[
+ [60010,-26625],
+ [60166,-26624,"corner"],
+ [60452,-26939,"corner"],
+ [60364,-27031,"corner"],
+ [60264,-27128,"corner"],
+ [60186,-27048,"corner"],
+ [60137,-26922,"corner"],
+ [60069,-26823,"corner"],
+ [60006,-26714,"corner"],
+ [60010,-26625]
+]}
+]}

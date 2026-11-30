@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"211.000",
+"objects":[
+{"id":"~xocalp3i","type":"area","server":-1,"made":"2016-11-11T05:47:04.047Z","changed":"2019-05-23T21:19:40.9710002Z","status":1,"icol":-1,"points":[
+ [62410,-19688],
+ [62507,-19595,"corner"],
+ [62452,-19543,"corner"],
+ [62365,-19630],
+ [62410,-19688]
+]}
+]}

@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"symbol",
+"symbol":"527.005",
+"type":"area",
+"filePos":179812,
+"nColors":1,
+"colors":[62],
+"description":"Building",
+"fillColor":62,
+"fillOn":1,
+"rest":{"length":832,"bytes":[]}
+}

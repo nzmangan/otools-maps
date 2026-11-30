@@ -1,0 +1,21 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"307.000",
+"objects":[
+{"id":"~wla3cfmr","type":"line","server":-1,"made":"2016-11-11T05:47:03.891Z","changed":"2019-05-23T21:19:40.877Z","status":1,"icol":6,"points":[
+ [62288,-28974],
+ [61934,-28589]
+]},
+{"id":"~sdxkqko7","type":"line","server":-1,"made":"2016-11-11T05:47:03.891Z","changed":"2019-05-23T21:19:40.877Z","status":1,"icol":6,"points":[
+ [61905,-28544],
+ [61956,-28530,"dash"],
+ [62676,-27854]
+]},
+{"id":"~ns7iuvap","type":"line","server":-1,"made":"2016-11-11T05:47:03.891Z","changed":"2019-05-23T21:19:40.877Z","status":1,"icol":6,"points":[
+ [62762,-27772],
+ [63405,-27151]
+]},
+{"id":"~fntq2aac","type":"line","server":-1,"made":"2016-11-11T05:47:03.918Z","changed":"2019-05-23T21:19:40.908Z","status":1,"icol":6,"points":[
+ [61665,-25433],
+ [61770,-25258,"dash"],
+ [61757,-24860]
+]}
+]}

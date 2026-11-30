@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"507.002",
+"objects":[
+{"id":"~qxomsme4","type":"line","server":-1,"made":"2016-11-11T05:47:04.1070002Z","changed":"2019-05-23T21:19:41.017Z","status":1,"icol":3,"points":[
+ [63815,-17275],
+ [63805,-17290,"c1"],
+ [63805,-17300,"c2"],
+ [63795,-17310]
+]}
+]}
