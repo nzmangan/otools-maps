@@ -1,0 +1,21 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"933.002",
+"objects":[
+{"id":"~gybhdho6","type":"point","server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.860Z","status":1,"icol":-1,"points":[
+ [-6000,-21100]
+]},
+{"id":"~vts3fhk3","type":"point","server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.892Z","status":1,"icol":-1,"points":[
+ [-3000,-19551]
+]},
+{"id":"~n7tb23lk","type":"point","server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.892Z","status":1,"icol":-1,"points":[
+ [-2996,-31858]
+]},
+{"id":"~zmf2ckqm","type":"point","server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.892Z","status":1,"icol":-1,"points":[
+ [-2,-32810]
+]},
+{"id":"~peh53vjw","type":"point","server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.892Z","status":1,"icol":-1,"points":[
+ [3000,-30698]
+]},
+{"id":"~gpd3ryuf","type":"point","server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.892Z","status":1,"icol":-1,"points":[
+ [5998,-31231]
+]}
+]}

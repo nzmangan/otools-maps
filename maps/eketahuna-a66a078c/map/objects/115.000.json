@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"115.000",
+"objects":[
+{"id":"~inkkhjfy","type":"point","ang":196,"col":33,"server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.876Z","status":1,"points":[
+ [-72,-34279]
+]},
+{"id":"~rghjq4zg","type":"point","ang":-729,"col":19,"server":-1,"made":"2021-02-14T13:44:16.805Z","changed":"2021-02-14T13:44:16.876Z","status":1,"points":[
+ [-3320,-35760]
+]}
+]}
