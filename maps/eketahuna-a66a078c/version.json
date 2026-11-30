@@ -1,13 +1,13 @@
 {
   "map": "Eketahuna",
   "mapId": "ma66a078ce50f4aa0abbf16b8446f1648",
-  "version": 1,
+  "version": 2,
   "fileName": "Eketahuna - 2013-10-14.ocd",
   "snapshot": null,
-  "note": "Initial version at time of upload",
-  "uploadedBy": "Deleted user",
-  "uploaded": "2026-11-30T02:14:17.0313859+00:00",
-  "sha256": "6df5b02b4acec65be9a514fbac10de47986eb3bc39802d7e0b678480c034bceb",
+  "note": "Geo reference: placed on the web map",
+  "uploadedBy": "nzmangan",
+  "uploaded": "2026-11-30T11:02:12.6624897+00:00",
+  "sha256": "64e90ccdd360b49f8f8c22a76de0ee49d5254c8d9f0c219aaae6d27058c136e8",
   "scale": 5000,
   "ocadVersion": 2018
 }
