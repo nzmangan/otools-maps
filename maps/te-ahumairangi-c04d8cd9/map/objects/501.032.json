@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"501.032",
 "objects":[
-{"id":"~gigmwt5h","type":"line","server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-07-20T16:05:47.7109998Z","status":1,"icol":-1,"points":[
+{"id":"gigmwt5h","type":"line","server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-07-20T16:05:47.7109998Z","otype":1,"status":1,"points":[
  [1070,-6691],
  [1134,-6961,"c1"],
  [1227,-7362,"c2"],
