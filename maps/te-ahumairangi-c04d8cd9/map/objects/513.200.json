@@ -1,0 +1,16 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"513.200",
+"objects":[
+{"id":"~nrazyi3f","type":"line","col":2,"server":-1,"made":"2020-08-13T00:15:46.664Z","changed":"2020-08-16T21:47:58.481Z","status":1,"icol":2,"points":[
+ [-7312,-3900,"corner"],
+ [-7237,-3892,"corner"],
+ [-7238,-3890,"corner"],
+ [-7033,-3937,"corner"],
+ [-6984,-4004,"corner"]
+]},
+{"id":"~ccbs3bpc","type":"line","col":2,"server":-1,"made":"2020-08-15T21:34:14.269Z","changed":"2020-08-15T21:35:13.7430002Z","status":1,"icol":2,"points":[
+ [-7057,745],
+ [-7167,835,"corner"],
+ [-7075,947,"corner"],
+ [-6973,865]
+]}
+]}

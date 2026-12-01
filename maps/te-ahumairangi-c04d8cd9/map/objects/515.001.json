@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"515.001",
+"objects":[
+{"id":"~hjbikw23","type":"line","col":2,"server":-1,"made":"2020-08-15T21:57:02.8589998Z","changed":"2020-08-15T22:03:21.8440002Z","status":1,"icol":2,"points":[
+ [-5744,3530],
+ [-5788,3523,"c1"],
+ [-5832,3505,"c2"],
+ [-5834,3464]
+]}
+]}

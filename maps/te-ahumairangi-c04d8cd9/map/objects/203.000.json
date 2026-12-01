@@ -1,0 +1,24 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"203.000",
+"objects":[
+{"id":"~jje3rade","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-07-20T16:05:47.782Z","status":1,"icol":2,"points":[
+ [8275,18617]
+]},
+{"id":"~3tacvyq6","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-07-20T16:05:47.896Z","status":1,"icol":2,"points":[
+ [-13292,15021]
+]},
+{"id":"~vz5lusi3","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-07-20T16:05:47.899Z","status":1,"icol":2,"points":[
+ [-12847,12227]
+]},
+{"id":"~33pdnbto","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-07-20T16:05:47.9029998Z","status":1,"icol":2,"points":[
+ [-14252,9109]
+]},
+{"id":"~p2buw6ay","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-06T23:56:36.7459998Z","status":1,"icol":2,"points":[
+ [-9717,5220]
+]},
+{"id":"~7ftojfls","type":"point","col":2,"server":-1,"made":"2020-04-30T18:01:01.668Z","changed":"2020-07-20T16:05:47.993Z","status":1,"icol":2,"points":[
+ [10370,23590]
+]},
+{"id":"~22lod2os","type":"point","col":2,"server":-1,"made":"2020-05-01T20:12:59.0759998Z","changed":"2020-07-20T16:05:48.0010002Z","status":1,"icol":2,"points":[
+ [10442,31536]
+]}
+]}

@@ -1,0 +1,43 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"103.001",
+"defaults":{"col":15,"server":-1,"status":1,"icol":15},
+"objects":[
+{"id":"~bt52z2q5","type":"point","ang":-1368,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:16:16.278Z","points":[
+ [4481,21434]
+]},
+{"id":"~6nkuddpu","type":"point","ang":-1343,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:16:07.571Z","points":[
+ [6243,20974]
+]},
+{"id":"~zaphxlq5","type":"point","ang":1355,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:15:58.3499998Z","points":[
+ [5679,21322]
+]},
+{"id":"~mcvpdafq","type":"point","ang":183,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:15:48.0429998Z","points":[
+ [6018,21737]
+]},
+{"id":"~bfnifazt","type":"point","ang":-686,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:13:35.436Z","points":[
+ [-4598,9663]
+]},
+{"id":"~jyn33djx","type":"point","ang":-1568,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:13:26.062Z","points":[
+ [-4601,8925]
+]},
+{"id":"~dehxpgdn","type":"point","ang":-51,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:18:16.9609998Z","points":[
+ [-7383,8657]
+]},
+{"id":"~vhss52km","type":"point","ang":-1534,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:15:09.998Z","points":[
+ [1906,20509]
+]},
+{"id":"~f4j6q4js","type":"point","ang":-608,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:12:45.267Z","points":[
+ [-6311,11691]
+]},
+{"id":"~xbtepssg","type":"point","ang":-1417,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:12:50.8540002Z","points":[
+ [-6742,11325]
+]},
+{"id":"~s3usr7ua","type":"point","ang":-563,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:12:58.109Z","points":[
+ [-6753,10287]
+]},
+{"id":"~nhwrv3cy","type":"point","ang":1534,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:19:13.636Z","points":[
+ [-9552,2197]
+]},
+{"id":"~tkkslzzs","type":"point","ang":-1475,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T23:19:13.636Z","points":[
+ [-9259,2182]
+]}
+]}

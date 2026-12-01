@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"510.000",
+"objects":[
+{"id":"~bl7c3wkg","type":"line","col":2,"server":-1,"made":"2020-05-02T09:33:24.9440002Z","changed":"2020-07-20T16:05:48.022Z","status":1,"icol":2,"points":[
+ [-2880,32767],
+ [-3540,31062,"corner"],
+ [-3780,30199,"corner"],
+ [-5056,30556]
+]}
+]}

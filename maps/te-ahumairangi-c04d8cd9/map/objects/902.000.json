@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"902.000",
+"objects":[
+{"id":"~tmjaa4i2","type":"formattedtext","col":2,"server":-1,"made":"2024-09-05T23:30:15.441Z","changed":"2024-09-08T20:21:43.5189998Z","status":1,"icol":2,"tn":32,"text":"Illegal track\r\nmay be indistinct or variable in location. Do not run on or alongside\r\nthese tracks","points":[
+ [-12760,17333],
+ [-8310,17333],
+ [-8310,20068],
+ [-12760,20068]
+]}
+]}

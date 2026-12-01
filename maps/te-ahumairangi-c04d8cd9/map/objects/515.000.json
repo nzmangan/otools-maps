@@ -1,0 +1,23 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"515.000",
+"objects":[
+{"id":"~ud2bsig3","type":"line","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T00:48:45.293Z","status":1,"icol":2,"points":[
+ [-6308,3592],
+ [-6238,3726,"corner"],
+ [-6072,3639,"corner"],
+ [-6161,3480]
+]},
+{"id":"~2i5wtdm3","type":"line","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-16T22:03:16.277Z","status":1,"icol":2,"points":[
+ [-6063,3420],
+ [-5972,3424,"dash"],
+ [-5949,3425,"dash"],
+ [-5900,3258]
+]},
+{"id":"~vgevcmbi","type":"line","col":2,"server":-1,"made":"2020-08-06T19:45:35.427Z","changed":"2020-08-06T19:47:29.678Z","status":1,"icol":2,"points":[
+ [-686,14989],
+ [-600,15079]
+]},
+{"id":"~7mvypqyd","type":"line","col":2,"server":-1,"made":"2020-08-06T19:45:35.427Z","changed":"2020-08-13T21:11:56.529Z","status":1,"icol":2,"points":[
+ [-212,16378],
+ [-181,16479]
+]}
+]}

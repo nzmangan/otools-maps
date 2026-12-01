@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"524.000",
+"objects":[
+{"id":"~t7ur42tu","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-04T22:50:57.283Z","status":1,"icol":2,"points":[
+ [-8695,5398]
+]},
+{"id":"~6cwt7cun","type":"point","col":2,"server":-1,"made":"2020-04-29T14:14:00.923Z","changed":"2020-08-04T21:39:33.930Z","status":1,"icol":2,"points":[
+ [-6208,7531]
+]}
+]}
