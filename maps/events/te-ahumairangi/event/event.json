@@ -4,8 +4,8 @@
   "title": "Te Ahumairangi",
   "map": {
     "file": "Te Ahumairangi.ocd",
-    "size": 1610508,
-    "sha256": "5f33104aef1be2e49b3d957d8e2371576e3dea3be221222a32ec1973beea26f7",
+    "size": 1611076,
+    "sha256": "7261c621568e9f23672d080ec0accfa904d9b2684621cbc8aaf6f819b97e2693",
     "scale": 4000,
     "georef": {
       "x": 1748000,
@@ -17,13 +17,17 @@
     "library": {
       "org": "oe95abec73f054cab884a34f1da1f3ee4",
       "id": "mc04d8cd983aa4b8e88e568fec86e6f14",
-      "version": 1,
+      "version": 2,
       "name": "Te Ahumairangi",
       "follow": "latest"
     }
   },
   "printScale": 4000,
   "overprint": "auto",
+  "classes": "classes.jsonl",
   "controls": "controls.jsonl",
-  "courses": []
+  "legs": "legs.jsonl",
+  "courses": [
+    1
+  ]
 }
