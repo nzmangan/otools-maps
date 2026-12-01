@@ -1,13 +1,13 @@
 {
   "map": "Te Ahumairangi",
   "mapId": "mc04d8cd983aa4b8e88e568fec86e6f14",
-  "version": 4,
+  "version": 5,
   "fileName": "Te Ahumairangi.ocd",
   "snapshot": null,
-  "note": "1 object removed, 27 reshaped, 7 changed in 6 symbols, most in Step or edge of paved area, Paved area (heavy traffic), (area) and Area that shall not be entered (area)",
+  "note": "3 objects removed, 3 reshaped in 2 symbols, most in Unpaved footpath or track, 2 m and Small unpaved footpath or track (high vis); 159 symbols changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-01T07:37:34.7522193+00:00",
-  "sha256": "744287076a73d7e8cf559ebafedda542be46da56e38c20357817c1832b811bfd",
+  "uploaded": "2026-12-01T08:22:44.4953899+00:00",
+  "sha256": "bd84e608b870ab2c49814035b7b206116734cf6ba8bea61e70a2949de57908a5",
   "scale": 4000,
   "ocadVersion": 2018
 }
