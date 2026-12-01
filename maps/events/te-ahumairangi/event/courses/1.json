@@ -4,6 +4,7 @@
   "climb": null,
   "items": [
     {"control":3},
+    {"control":7},
     {"control":5},
     {"control":6},
     {"control":4}
