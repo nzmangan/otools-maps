@@ -1,13 +1,13 @@
 {
   "map": "Te Ahumairangi",
   "mapId": "mc04d8cd983aa4b8e88e568fec86e6f14",
-  "version": 2,
+  "version": 3,
   "fileName": "Te Ahumairangi.ocd",
   "snapshot": null,
-  "note": "Illegal Track (1.000): 2 objects reshaped; Symbol Impassable cliff (201.000): endLength 18 \u2192 9, minSym 0 \u2192 1",
+  "note": "Small unpaved footpath or track (high vis) (506.001): 5 objects removed, 2 reshaped",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-01T02:17:48.8733846+00:00",
-  "sha256": "7261c621568e9f23672d080ec0accfa904d9b2684621cbc8aaf6f819b97e2693",
+  "uploaded": "2026-12-01T06:37:28.2997358+00:00",
+  "sha256": "441afecee74282d334a0e27be00e6faf2e15cb9313da5e72fbcb901739fda8c1",
   "scale": 4000,
   "ocadVersion": 2018
 }
