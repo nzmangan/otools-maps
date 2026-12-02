@@ -1,13 +1,13 @@
 {
   "map": "Te Ahumairangi",
   "mapId": "mc04d8cd983aa4b8e88e568fec86e6f14",
-  "version": 7,
+  "version": 8,
   "fileName": "Te Ahumairangi.ocd",
   "snapshot": null,
-  "note": "Small unpaved footpath or track (high vis) (506.001): 2 objects removed, 2 reshaped",
+  "note": "3 objects removed, 3 reshaped, 1 changed in 4 symbols, most in Illegal Track, Unpaved footpath or track, 1.4 m and Earth bank",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-02T04:08:11.2677557+00:00",
-  "sha256": "b6759b0c26df3019e29cb790ea21650712ebe124733312ca52d34a7a170e449e",
+  "uploaded": "2026-12-02T04:12:39.0485739+00:00",
+  "sha256": "9645b3419c3c9b4ac3ba9bb50a890f233a12cd97a25b066a3ed2becb31d4e311",
   "scale": 4000,
   "ocadVersion": 2018
 }
