@@ -1,0 +1,29 @@
+{
+  "format": "otools-event",
+  "version": 1,
+  "title": "Thorndon",
+  "map": {
+    "file": "Thorndon.ocd",
+    "size": 1396680,
+    "sha256": "42c0c17cb9b9618f049617214ca802fdcaec5d7f740cf619a98754ac50fb2d2f",
+    "scale": 5000,
+    "georef": {
+      "x": 1750000,
+      "y": 5426000,
+      "angle": 23.5,
+      "epsg": 2193,
+      "grid": 19000
+    },
+    "library": {
+      "org": "oe95abec73f054cab884a34f1da1f3ee4",
+      "id": "m65c6f014efd24cedbff6a6fd78317248",
+      "version": 1,
+      "name": "Thorndon",
+      "follow": "latest"
+    }
+  },
+  "printScale": 5000,
+  "overprint": "auto",
+  "controls": "controls.jsonl",
+  "courses": []
+}
