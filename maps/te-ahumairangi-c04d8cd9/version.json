@@ -1,13 +1,13 @@
 {
   "map": "Te Ahumairangi",
   "mapId": "mc04d8cd983aa4b8e88e568fec86e6f14",
-  "version": 8,
+  "version": 9,
   "fileName": "Te Ahumairangi.ocd",
   "snapshot": null,
-  "note": "3 objects removed, 3 reshaped, 1 changed in 4 symbols, most in Illegal Track, Unpaved footpath or track, 1.4 m and Earth bank",
+  "note": "1054 objects removed, 388 reshaped, 272 changed in 20 symbols, most in Contour, Impassable vegetation and Vegetation: walk",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-02T04:12:39.0485739+00:00",
-  "sha256": "9645b3419c3c9b4ac3ba9bb50a890f233a12cd97a25b066a3ed2becb31d4e311",
+  "uploaded": "2026-12-02T10:39:37.3391559+00:00",
+  "sha256": "0b1c55aaf09ee7da11b3295798b1551bf8c51254c59af605f39240d8471e1910",
   "scale": 4000,
   "ocadVersion": 2018
 }
