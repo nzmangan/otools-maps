@@ -1,13 +1,13 @@
 {
   "map": "Karori Northwest",
   "mapId": "mfb641530acbe48aeac1af99319c62c6b",
-  "version": 7,
+  "version": 8,
   "fileName": "Karori Northwest.ocd",
   "snapshot": null,
-  "note": "Small unpaved footpath or track (506.000): 1 object removed, 3 reshaped",
+  "note": "1 object added, 22 removed, 17 reshaped, 3 changed in 11 symbols, most in Vegetation: fight, Small unpaved footpath or track and Vegetation: walk",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-03T03:45:33.9934399+00:00",
-  "sha256": "f56d502ac7aab034843bd2a1a44fc92aaf0e6d5e6d2c164bd2105d1469f87a26",
+  "uploaded": "2026-12-03T07:51:03.8927728+00:00",
+  "sha256": "444f7ef22eb74d2a9e9e73fc62c2372be439e4fcd6d1d08722f420d2ac7921fc",
   "scale": 4000,
   "ocadVersion": 2018
 }
