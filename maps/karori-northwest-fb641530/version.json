@@ -1,13 +1,13 @@
 {
   "map": "Karori Northwest",
   "mapId": "mfb641530acbe48aeac1af99319c62c6b",
-  "version": 9,
+  "version": 10,
   "fileName": "Karori Northwest.ocd",
   "snapshot": null,
-  "note": "Symbol Uncrossable cliff (201.000): endLength 18 \u2192 9, minSym 0 \u2192 1",
+  "note": "6 objects removed, 10 reshaped, 6 changed in 6 symbols, most in Small unpaved footpath or track, Crossing point (optional) and Vegetation: fight",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-03T09:37:22.0436686+00:00",
-  "sha256": "4f28a254affb630b3da1d9fcb5f073fe60b6a726703da157743f9eafa65bc3bb",
+  "uploaded": "2026-12-03T09:42:22.1751291+00:00",
+  "sha256": "0a78cc87e8162b34c5fea279bd379d70f67d548ef2f605630d9522585c1158f1",
   "scale": 4000,
   "ocadVersion": 2018
 }
