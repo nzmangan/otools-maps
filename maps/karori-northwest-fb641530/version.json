@@ -1,13 +1,13 @@
 {
   "map": "Karori Northwest",
   "mapId": "mfb641530acbe48aeac1af99319c62c6b",
-  "version": 6,
+  "version": 7,
   "fileName": "Karori Northwest.ocd",
-  "snapshot": "Ready for event 2026-12-12",
-  "note": "Large crossable watercourse (305.002): 1 object reshaped; Small unpaved footpath or track (506.000): 2 objects removed, 3 reshaped; Uncrossable wall (515.000): 1 object removed",
+  "snapshot": null,
+  "note": "Small unpaved footpath or track (506.000): 1 object removed, 3 reshaped",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-03T03:43:11.9808564+00:00",
-  "sha256": "4021628320a3f9a3827a2c8bad94333de7cb0480e716d825c28fb2741574a688",
+  "uploaded": "2026-12-03T03:45:33.9934399+00:00",
+  "sha256": "f56d502ac7aab034843bd2a1a44fc92aaf0e6d5e6d2c164bd2105d1469f87a26",
   "scale": 4000,
   "ocadVersion": 2018
 }
