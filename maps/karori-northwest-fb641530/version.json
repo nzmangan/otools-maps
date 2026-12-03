@@ -1,13 +1,13 @@
 {
   "map": "Karori Northwest",
   "mapId": "mfb641530acbe48aeac1af99319c62c6b",
-  "version": 10,
+  "version": 11,
   "fileName": "Karori Northwest.ocd",
   "snapshot": null,
-  "note": "6 objects removed, 10 reshaped, 6 changed in 6 symbols, most in Small unpaved footpath or track, Crossing point (optional) and Vegetation: fight",
+  "note": "Area that shall not be entered (area) (520.001): 13 objects removed, 3 reshaped; Building (521.000): 1 object removed; Symbol Text 8 pt (902.000): colors 15 \u2192 2, fontColor 15 \u2192 2",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-03T09:42:22.1751291+00:00",
-  "sha256": "0a78cc87e8162b34c5fea279bd379d70f67d548ef2f605630d9522585c1158f1",
+  "uploaded": "2026-12-03T19:02:53.3309788+00:00",
+  "sha256": "a3c46bc0013dd745e3862dd18eea77acd73f5272ce374f93f11ca4a481ee3176",
   "scale": 4000,
   "ocadVersion": 2018
 }
