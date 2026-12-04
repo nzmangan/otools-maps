@@ -1,13 +1,13 @@
 {
   "map": "Karori Northwest",
   "mapId": "mfb641530acbe48aeac1af99319c62c6b",
-  "version": 11,
+  "version": 12,
   "fileName": "Karori Northwest.ocd",
   "snapshot": null,
-  "note": "Area that shall not be entered (area) (520.001): 13 objects removed, 3 reshaped; Building (521.000): 1 object removed; Symbol Text 8 pt (902.000): colors 15 \u2192 2, fontColor 15 \u2192 2",
+  "note": "Earth bank (104.000): 1 object reshaped; Very high earth bank (104.005): 1 object reshaped",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-03T19:02:53.3309788+00:00",
-  "sha256": "a3c46bc0013dd745e3862dd18eea77acd73f5272ce374f93f11ca4a481ee3176",
+  "uploaded": "2026-12-04T00:50:32.1223696+00:00",
+  "sha256": "02def18f80cc8d93bce303d20dbf925b19502e63a8f72987f7758438954a5c43",
   "scale": 4000,
   "ocadVersion": 2018
 }
