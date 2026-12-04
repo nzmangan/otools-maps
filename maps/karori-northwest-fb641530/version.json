@@ -1,13 +1,13 @@
 {
   "map": "Karori Northwest",
   "mapId": "mfb641530acbe48aeac1af99319c62c6b",
-  "version": 12,
+  "version": 13,
   "fileName": "Karori Northwest.ocd",
   "snapshot": null,
-  "note": "Earth bank (104.000): 1 object reshaped; Very high earth bank (104.005): 1 object reshaped",
+  "note": "46 objects removed, 6 reshaped in Vegetation: fight; 195 symbols changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-04T00:50:32.1223696+00:00",
-  "sha256": "02def18f80cc8d93bce303d20dbf925b19502e63a8f72987f7758438954a5c43",
+  "uploaded": "2026-12-04T01:47:34.4927925+00:00",
+  "sha256": "fa2632ccb90412a320dfa20f6af0cfef3cb4d636b3f39d27f3e00b9ceb52b2cf",
   "scale": 4000,
   "ocadVersion": 2018
 }
