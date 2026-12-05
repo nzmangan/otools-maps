@@ -1,0 +1,29 @@
+{
+  "format": "otools-event",
+  "version": 1,
+  "title": "Waterfront - 4000 - 2025",
+  "map": {
+    "file": "Waterfront - 4000 - 2025.ocd",
+    "size": 680856,
+    "sha256": "f7cd3782fda28105251bf51e3747ff1afe33f4f3504bc257db515c7b9f6bf0f7",
+    "scale": 4000,
+    "georef": {
+      "x": 1750000,
+      "y": 5433000,
+      "angle": 23.5,
+      "epsg": 2193,
+      "grid": 19000
+    },
+    "library": {
+      "org": "oe95abec73f054cab884a34f1da1f3ee4",
+      "id": "mea3928dc4e3440cdbde44310897525ab",
+      "version": 1,
+      "name": "Wellington Waterfront",
+      "follow": "latest"
+    }
+  },
+  "printScale": 4000,
+  "overprint": "auto",
+  "controls": "controls.jsonl",
+  "courses": []
+}
