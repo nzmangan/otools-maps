@@ -24,8 +24,12 @@
   },
   "printScale": 4000,
   "overprint": "auto",
+  "pace": {
+    "climbSec": 1
+  },
   "classes": "classes.jsonl",
   "controls": "controls.jsonl",
+  "legs": "legs.jsonl",
   "courses": [
     1
   ]
