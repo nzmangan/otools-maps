@@ -1,13 +1,13 @@
 {
   "map": "Eastbourne",
   "mapId": "ma6189207e8fe43deb6b8c0d69a81c46f",
-  "version": 1,
+  "version": 2,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": null,
+  "note": "Uncrossable body of water, without bank line (301.200): 1 object added; Vegetation: slow running (406.000): 1 object removed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-06T12:18:21.2651975+00:00",
-  "sha256": "63b34ba45e19619b256d593cde87c68aa2e9435597365fbf560caea00aab5bf3",
+  "uploaded": "2026-12-06T19:56:03.9636487+00:00",
+  "sha256": "3b0970c84ea5db066349ff475ca23f13b9b01ecb0c22e1b2a87fa5a7ba6f0911",
   "scale": 10000,
   "ocadVersion": 2018
 }
