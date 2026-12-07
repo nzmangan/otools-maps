@@ -1,13 +1,13 @@
 {
   "map": "Eastbourne",
   "mapId": "ma6189207e8fe43deb6b8c0d69a81c46f",
-  "version": 4,
+  "version": 5,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": "Earth bank (104.000): 8 objects reshaped, 70 changed; Impassable cliff (201.000): 1 object removed, 11 reshaped; Symbol Earth bank (104.000): extent 70 \u2192 71, endLength 45 \u2192 11, minSym 0 \u2192 1",
+  "note": "1105 objects removed, 132 reshaped in 4 symbols, most in Area that shall not be entered, Paved area, without boundary and Impassable cliff; 3 symbols changed; templates changed (placed, shown or hidden)",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-06T21:21:24.6763954+00:00",
-  "sha256": "54b015210498562b212aff41c7565881f455ac912403a8b0a698d6a0cbb6d7ba",
+  "uploaded": "2026-12-07T06:47:48.640508+00:00",
+  "sha256": "51862bd175a2ac8925a45ad6201db401a25df0b78e750c48d32c511e658a2195",
   "scale": 10000,
   "ocadVersion": 2018
 }

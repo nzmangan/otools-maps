@@ -227,8 +227,8 @@
  [2377,14199],
  [2451,14101]
 ]},
-{"id":"~h6cid2yt","type":"line","made":"2026-12-06T11:57:31.132Z","changed":"2026-12-06T11:57:31.132Z","tags":"LiDAR","note":"Wall or cliff, 3 m high, 11 m long: check","points":[
- [2410,14093],
+{"id":"h6cid2yt","type":"line","made":"2026-12-06T11:57:31.132Z","changed":"2026-12-06T11:57:31.132Z","tags":"LiDAR","note":"Wall or cliff, 3 m high, 11 m long: check","points":[
+ [2370,14058],
  [2303,14120]
 ]},
 {"id":"~f6iatbs6","type":"line","made":"2026-12-06T11:57:31.132Z","changed":"2026-12-06T11:57:31.132Z","tags":"LiDAR","note":"Wall or cliff, 3.1 m high, 12 m long: check","points":[
@@ -268,11 +268,6 @@
  [-5514,8994],
  [-5451,8933],
  [-5402,8918]
-]},
-{"id":"~2br52agg","type":"line","made":"2026-12-06T11:57:31.133Z","changed":"2026-12-06T11:57:31.133Z","tags":"LiDAR","note":"Wall or cliff, 2.2 m high, 31 m long: check","points":[
- [-6215,8615],
- [-6175,8516],
- [-6138,8320]
 ]},
 {"id":"~o3maut5w","type":"line","made":"2026-12-06T11:57:31.133Z","changed":"2026-12-06T11:57:31.133Z","tags":"LiDAR","note":"Wall or cliff, 2.2 m high, 12 m long: check","points":[
  [7856,15033],
@@ -353,10 +348,6 @@
  [-6062,6397],
  [-6150,6330],
  [-6178,6286]
-]},
-{"id":"~k5jk7m7c","type":"line","made":"2026-12-06T11:57:31.134Z","changed":"2026-12-06T11:57:31.134Z","tags":"LiDAR","note":"Wall or cliff, 2.3 m high, 9 m long: check","points":[
- [-5788,6492],
- [-5880,6478]
 ]},
 {"id":"~zi24u5sx","type":"line","made":"2026-12-06T11:57:31.134Z","changed":"2026-12-06T11:57:31.134Z","tags":"LiDAR","note":"Wall or cliff, 2.3 m high, 9 m long: check","points":[
  [-905,8703],
