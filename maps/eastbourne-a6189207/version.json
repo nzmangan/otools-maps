@@ -1,13 +1,13 @@
 {
   "map": "Eastbourne",
   "mapId": "ma6189207e8fe43deb6b8c0d69a81c46f",
-  "version": 6,
+  "version": 7,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": "Contour (101.000): 1 object reshaped; Index contour (102.000): 1 object reshaped; Crossable watercourse (304.000): 1 object added, 1 removed, 11 reshaped",
+  "note": "Paved area, without boundary (501.200): 1 object reshaped; Area that shall not be entered (520.000): 7 objects removed, 7 reshaped; Building (521.000): 1 object reshaped",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-07T09:08:19.9964803+00:00",
-  "sha256": "789495e17947525186d63f29cea8d409e217cb85ba3de58678fe97b65ade20d4",
+  "uploaded": "2026-12-09T12:00:06.1471857+00:00",
+  "sha256": "44666a7b08862fe681918e8c5641e4a70d8b3c385588b89984d7e543f1beaf7d",
   "scale": 10000,
   "ocadVersion": 2018
 }
