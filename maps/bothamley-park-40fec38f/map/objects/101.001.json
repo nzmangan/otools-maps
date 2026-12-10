@@ -1,0 +1,145 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"101.001",
+"defaults":{"col":6,"server":-1,"otype":1,"status":1,"icol":6},
+"objects":[
+{"id":"~uufqajmh","type":"point","ang":660,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-31270,4039]
+]},
+{"id":"~qzamnhx5","type":"point","ang":705,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-33226,-5101]
+]},
+{"id":"~wy4zmthh","type":"point","ang":2543,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-34202,-3570]
+]},
+{"id":"~5tilcvr6","type":"point","ang":1933,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-26022,1252]
+]},
+{"id":"~lnvybez5","type":"point","ang":1345,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-24887,710]
+]},
+{"id":"~e7hrmfeu","type":"point","ang":3510,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-25687,446]
+]},
+{"id":"~djdmh6j7","type":"point","ang":1445,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-31604,-24633]
+]},
+{"id":"~cfkutu5z","type":"point","ang":960,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-30776,-25723]
+]},
+{"id":"~bbm6jerc","type":"point","ang":2931,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-31524,-25547]
+]},
+{"id":"~mdn7ckwq","type":"point","ang":1909,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-25875,1448]
+]},
+{"id":"~57k2mnkb","type":"point","ang":1462,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-24143,91]
+]},
+{"id":"~2ydexsea","type":"point","ang":3465,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-25375,168]
+]},
+{"id":"~skrxhk45","type":"point","ang":1850,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-12352,-17928]
+]},
+{"id":"~yqejpmf7","type":"point","ang":307,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-12557,-18148]
+]},
+{"id":"~z3iglnai","type":"point","ang":1874,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-25695,1622]
+]},
+{"id":"~tpic5a2p","type":"point","ang":686,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-23460,-181]
+]},
+{"id":"~uusmtawr","type":"point","ang":3422,"made":"2026-12-10T08:15:36.528Z","changed":"2026-12-10T08:15:36.528Z","tags":"elevation model","points":[
+ [-25211,-90]
+]},
+{"id":"~svfg3bht","type":"point","ang":1355,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-22119,9700]
+]},
+{"id":"~txciwddy","type":"point","ang":2987,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-22196,9270]
+]},
+{"id":"~hvyvsikv","type":"point","ang":1633,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-26821,3683]
+]},
+{"id":"~brxyg6b5","type":"point","ang":1771,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-25703,1737]
+]},
+{"id":"~a45pyku5","type":"point","ang":516,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-23143,-76]
+]},
+{"id":"~iv3fw2fo","type":"point","ang":3325,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-25216,-293]
+]},
+{"id":"~sosvr4ob","type":"point","ang":1314,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-26969,3890]
+]},
+{"id":"~lbr5aglz","type":"point","ang":3261,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-27195,3192]
+]},
+{"id":"~77pd6l3q","type":"point","ang":1346,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-5438,-7865]
+]},
+{"id":"~lztq5l3l","type":"point","ang":3286,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-5650,-8401]
+]},
+{"id":"~zdxju5lx","type":"point","ang":1901,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-15997,10915]
+]},
+{"id":"~nfruodj2","type":"point","ang":312,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-15100,10540]
+]},
+{"id":"~ate6vopn","type":"point","ang":175,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-16248,10254]
+]},
+{"id":"~5m6qldyt","type":"point","ang":1826,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-16001,11021]
+]},
+{"id":"~jvsyuvyb","type":"point","ang":608,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-14648,10438]
+]},
+{"id":"~pcvs3gcz","type":"point","ang":160,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-16292,10140]
+]},
+{"id":"~ol6uegos","type":"point","ang":895,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [15035,7825]
+]},
+{"id":"~qjahuqux","type":"point","ang":1361,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [15099,6691]
+]},
+{"id":"~xlz3rwkq","type":"point","ang":2531,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [14750,7149]
+]},
+{"id":"~5ypvko3g","type":"point","ang":1639,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-18880,-1965]
+]},
+{"id":"~fyvxcakd","type":"point","ang":1131,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-17859,-2579]
+]},
+{"id":"~do27vec6","type":"point","ang":205,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-18981,-2636]
+]},
+{"id":"~434yrc6u","type":"point","ang":1494,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-11874,17643]
+]},
+{"id":"~d4rse4rp","type":"point","ang":2889,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-11046,16739]
+]},
+{"id":"~an54llog","type":"point","ang":3475,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-12626,16941]
+]},
+{"id":"~ihn57h7o","type":"point","ang":1854,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-9856,16866]
+]},
+{"id":"~icwtaape","type":"point","ang":272,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [-9736,16449]
+]},
+{"id":"~gw27xk5n","type":"point","ang":1411,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [23597,5030]
+]},
+{"id":"~plhl6rj4","type":"point","ang":944,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [24465,4175]
+]},
+{"id":"~toz5kt3u","type":"point","ang":3154,"made":"2026-12-10T08:15:36.529Z","changed":"2026-12-10T08:15:36.529Z","tags":"elevation model","points":[
+ [23744,4296]
+]}
+]}
