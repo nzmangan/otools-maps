@@ -1,0 +1,29 @@
+{
+  "format": "otools-event",
+  "version": 1,
+  "title": "Osgiliath Forest - 2021-11-11",
+  "map": {
+    "file": "Osgiliath Forest - 2021-11-11.ocd",
+    "size": 5699820,
+    "sha256": "f4a6568782a38648c286c78b603f9dbe6411841d3a52bfc29e6ca0a4b50f38e4",
+    "scale": 10000,
+    "georef": {
+      "x": 1789953,
+      "y": 5513400,
+      "angle": 23.6,
+      "epsg": 2193,
+      "grid": 19000
+    },
+    "library": {
+      "org": "oe95abec73f054cab884a34f1da1f3ee4",
+      "id": "ma1bc50130f3e43748b87bbd0c6b03021",
+      "version": 2,
+      "name": "Osgiliath Forest",
+      "follow": "latest"
+    }
+  },
+  "printScale": 10000,
+  "overprint": "auto",
+  "controls": "controls.jsonl",
+  "courses": []
+}
