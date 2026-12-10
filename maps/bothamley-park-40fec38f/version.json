@@ -1,13 +1,13 @@
 {
   "map": "Bothamley Park",
   "mapId": "m40fec38fa4e0470f8b98f368ad7afaaa",
-  "version": 1,
+  "version": 2,
   "fileName": "Bothamley Park.ocd",
   "snapshot": null,
-  "note": null,
+  "note": "2 objects added, 7 removed, 8 reshaped in 4 symbols, most in Paved area, heavy traffic, without boundary, Area that shall not be entered, without boundary and Vegetation: slow running",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-10T10:32:49.1965496+00:00",
-  "sha256": "94fa3978e0030a8dc09cda5a8bbd1779ba06f1db6aa2dc328d4ea32830281766",
+  "uploaded": "2026-12-10T21:25:00.4800615+00:00",
+  "sha256": "59c7e1e4869262321ba258b792c817b710c9ebb4a6186284ea959107e944ea6f",
   "scale": 4000,
   "ocadVersion": 2018
 }
