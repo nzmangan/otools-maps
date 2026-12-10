@@ -1,13 +1,13 @@
 {
   "map": "Eastbourne",
   "mapId": "ma6189207e8fe43deb6b8c0d69a81c46f",
-  "version": 8,
+  "version": 9,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": "11 objects removed, 10 reshaped in 3 symbols, most in Area that shall not be entered, Paved area, without boundary and Crossable watercourse; template added: LINZ aerial hutt-city_2025_0.075m 0.91m.jpg, template removed: New map - aerial hutt-city_2025_0.075m 0.91m.jpg",
+  "note": "9 objects removed, 13 reshaped in 5 symbols, most in Paved area, without boundary, Area that shall not be entered and Crossable watercourse; 3 settings changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-09T20:04:57.3479288+00:00",
-  "sha256": "dd04b427c1693fecbd6eeb585086364ed4d20d3481a759462a86b5c7781d4e5d",
+  "uploaded": "2026-12-10T07:22:09.1695496+00:00",
+  "sha256": "4d5b739b82b645d9c3205c6227bf55dfd85f561a830d1124b0accd76b21b9564",
   "scale": 10000,
   "ocadVersion": 2018
 }
