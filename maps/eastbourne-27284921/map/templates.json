@@ -1,0 +1,7 @@
+{"format":"otools-map","version":2,"kind":"templates","strings":[
+{"type":8,"values":["LINZ NZ 1m DEM (kept with the map) hill shading.png","a24.60000000","b24.60000000","r1","s0","u0.2000000000","v0.2000000000","x8.522731","y0.602538"]},
+{"type":8,"values":["LINZ aerial hutt-city_2025_0.075m 0.91m.jpg","a24.60000000","b24.60000000","r1","s0","u0.0910000000","v0.0910000000","x8.559342","y0.606652"]},
+{"type":8,"values":["LINZ NZ 1m DEM (kept with the map) vegetation height.png","a24.60000000","b24.60000000","r1","s0","u0.2000000000","v0.2000000000","x8.522731","y0.602538"]},
+{"type":8,"values":["OpenStreetMap z19 (© OpenStreetMap contributors).png","a23.34188280","b23.34226811","r1","s0","u0.0224703033","v0.0223849369","x-85.841400","y206.633265"]},
+{"type":8,"values":["OpenStreetMap z19 (© OpenStreetMap contributors).png","a23.34064778","b23.34108814","r1","s0","u0.0224696968","v0.0223843149","x-64.690784","y193.915841"]}
+]}
