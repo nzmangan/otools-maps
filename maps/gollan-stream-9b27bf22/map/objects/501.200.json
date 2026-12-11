@@ -1,7 +1,7 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"501.200",
 "defaults":{"col":12,"server":-1,"otype":1,"status":1,"icol":12},
 "objects":[
-{"id":"~i2esse5c","type":"area","made":"2026-12-11T00:58:47.257Z","changed":"2026-12-11T00:58:47.257Z","tags":"LINZ","points":[
+{"id":"i2esse5c","type":"area","made":"2026-12-11T00:58:47.257Z","changed":"2026-12-11T00:58:47.257Z","tags":"LINZ","points":[
  [-4803,25332],
  [-4804,25327],
  [-4810,25325],
@@ -184,7 +184,7 @@
  [-4744,25380],
  [-4757,25373]
 ]},
-{"id":"~toibglcd","type":"area","made":"2026-12-11T00:58:47.257Z","changed":"2026-12-11T00:58:47.257Z","tags":"LINZ","points":[
+{"id":"toibglcd","type":"area","made":"2026-12-11T00:58:47.257Z","changed":"2026-12-11T00:58:47.257Z","tags":"LINZ","points":[
  [-4184,25278],
  [-4163,25300],
  [-4167,25304],
@@ -592,7 +592,7 @@
  [-6081,23275],
  [-6085,23276]
 ]},
-{"id":"~ebquiduf","type":"area","made":"2026-12-11T00:58:47.257Z","changed":"2026-12-11T00:58:47.257Z","tags":"LINZ","points":[
+{"id":"ebquiduf","type":"area","made":"2026-12-11T00:58:47.257Z","changed":"2026-12-11T00:58:47.257Z","tags":"LINZ","points":[
  [-5365,20703],
  [-5228,20767],
  [-5224,20763],

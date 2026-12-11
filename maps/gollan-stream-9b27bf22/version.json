@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 8,
+  "version": 9,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "8 objects added, 51 removed, 2722 reshaped in 5 symbols, most in Vegetation: slow running, Open land and Crossable watercourse; 134 symbols changed",
+  "note": null,
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-11T10:56:54.5870051+00:00",
-  "sha256": "456ac6fe00d0ddc4583eca30e46653d07eb19cdc81f67a58e494ddcd93b2abc7",
+  "uploaded": "2026-12-11T12:56:14.850346+00:00",
+  "sha256": "f62548e4416be76b4311c6ca80100c2858ebbcceb72fbd3e2a8e71e16c426860",
   "scale": 15000,
   "ocadVersion": 2018
 }
