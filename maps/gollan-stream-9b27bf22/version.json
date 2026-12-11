@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 5,
+  "version": 6,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "299 objects removed, 2 reshaped in 3 symbols, most in Distinct vegetation boundary, Open land and Vegetation: slow running; templates changed (placed, shown or hidden)",
+  "note": "Open land (401.000): 2 objects removed; Distinct vegetation boundary (416.000): 6 objects removed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-11T08:46:09.7138597+00:00",
-  "sha256": "8da47d7a49cdea2926e17a00f420d4dae6d42d32c4806147f2f0ed6bb15f38a6",
+  "uploaded": "2026-12-11T09:07:34.3988548+00:00",
+  "sha256": "2918a3ef2e8731155030cfa08cf135abf143608dd88385b662d8534251875fd2",
   "scale": 15000,
   "ocadVersion": 2018
 }
