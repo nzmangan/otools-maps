@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"templates","strings":[
 {"type":8,"values":["New map - aerial wellington_2025_0.2m 1.047m.jpg","a24.60000000","b24.60000000","r0","s0","u0.0698000000","v0.0698000000","x-15.594301","y-27.026065"]},
 {"type":8,"values":["aerial wellington_2025_0.2m 1m E1755.3 N5420.6.jpg","a24.60000000","b24.60000000","r0","s0","u0.0666666667","v0.0666666667","x-107.475005","y-146.247066"]},
-{"type":8,"values":["LINZ NZ 1m DEM (kept with the map) hill shading.png","a24.60000000","b24.60000000","r1","s0","u0.2666666667","v0.2666666667","x-13.531966","y7.295761"]},
+{"type":8,"values":["LINZ NZ 1m DEM (kept with the map) hill shading.png","a24.60000000","b24.60000000","r0","s0","u0.2666666667","v0.2666666667","x-13.531966","y7.295761"]},
 {"type":8,"values":["LINZ NZ 1m DEM (kept with the map) vegetation height.png","a24.60000000","b24.60000000","r0","s0","u0.2666666667","v0.2666666667","x-13.531966","y7.295761"]}
 ]}

@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 4,
+  "version": 5,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "3547 objects added, 1 reshaped in 4 symbols, most in Distinct vegetation boundary, Open land and Vegetation: slow running; template added: LINZ NZ 1m DEM (kept with the map) hill shading.png, template added: LINZ NZ 1m DEM (kept with the map) vegetation height.png",
+  "note": "299 objects removed, 2 reshaped in 3 symbols, most in Distinct vegetation boundary, Open land and Vegetation: slow running; templates changed (placed, shown or hidden)",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-11T08:31:07.8416246+00:00",
-  "sha256": "e2b54e0be545d0bc816502439424bd5775da428f67a0fedcf6ec94db45626413",
+  "uploaded": "2026-12-11T08:46:09.7138597+00:00",
+  "sha256": "8da47d7a49cdea2926e17a00f420d4dae6d42d32c4806147f2f0ed6bb15f38a6",
   "scale": 15000,
   "ocadVersion": 2018
 }
