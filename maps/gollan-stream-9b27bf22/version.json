@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 1,
+  "version": 2,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": null,
+  "note": "1031 objects added, 78 removed, 68 reshaped in 11 symbols, most in Building, Area that shall not be entered and Contour; template added: aerial wellington_2025_0.2m 1m E1755.3 N5420.6.jpg, scale and coordinates changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-11T01:19:02.4308023+00:00",
-  "sha256": "13ca5af22c5e2fb21301c79e0364f79af6980ee9ba99b81e263e5fc57206d0b4",
+  "uploaded": "2026-12-11T05:18:51.044064+00:00",
+  "sha256": "bd21d9a7c98add87f1c6324e98e38e88fc0bb68f2d7cb5b1a9f741f8f0da1f75",
   "scale": 15000,
   "ocadVersion": 2018
 }

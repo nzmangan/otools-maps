@@ -272,5 +272,84 @@
 {"id":"~2nqduznq","type":"line","made":"2026-12-11T01:00:12.360Z","changed":"2026-12-11T01:00:12.360Z","tags":"LiDAR","note":"Bank or wall, 1.8 m high, 9 m long: check","points":[
  [635,-25827],
  [600,-25877]
+]},
+{"id":"~zjdzxlci","type":"line","made":"2026-12-11T04:48:12.430Z","changed":"2026-12-11T04:48:12.430Z","tags":"LiDAR","note":"Bank or wall, 1.2 m high, 11 m long: check","points":[
+ [-7090,-22296],
+ [-7140,-22344]
+]},
+{"id":"5gwnzx6u","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.6 m high, 13 m long: check","points":[
+ [-2993,30238],
+ [-2962,30157]
+]},
+{"id":"fgqzmhvx","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.6 m high, 28 m long: check","points":[
+ [-2912,29005],
+ [-2972,28903],
+ [-2982,28838]
+]},
+{"id":"twocrml4","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.2 m high, 21 m long: check","points":[
+ [-938,29816],
+ [-876,29690]
+]},
+{"id":"h2tue6jl","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.7 m high, 20 m long: check","points":[
+ [-803,29533],
+ [-752,29410]
+]},
+{"id":"ax6aibkj","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.8 m high, 16 m long: check","points":[
+ [-2320,28828],
+ [-2289,28792],
+ [-2231,28777]
+]},
+{"id":"4ar42qaq","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.3 m high, 18 m long: check","points":[
+ [-717,29316],
+ [-662,29209]
+]},
+{"id":"eewkun2r","type":"line","made":"2026-12-11T04:58:42.200Z","changed":"2026-12-11T04:58:42.200Z","tags":"LiDAR","note":"Bank or wall, 1.5 m high, 18 m long: check","points":[
+ [-2921,28284],
+ [-2901,28241],
+ [-2902,28169]
+]},
+{"id":"rmzx3lcl","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.6 m high, 18 m long: check","points":[
+ [-2312,27982],
+ [-2356,27871]
+]},
+{"id":"im2qisj5","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.2 m high, 22 m long: check","points":[
+ [-2726,27367],
+ [-2762,27228]
+]},
+{"id":"qupx7fmr","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.5 m high, 12 m long: check","points":[
+ [-85,27955],
+ [-52,27883]
+]},
+{"id":"is37lna6","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.6 m high, 10 m long: check","points":[
+ [1394,28489],
+ [1331,28483]
+]},
+{"id":"e6q5hfy5","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.3 m high, 16 m long: check","points":[
+ [13,27744],
+ [55,27646]
+]},
+{"id":"3qhcnpyb","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.6 m high, 14 m long: check","points":[
+ [78,27597],
+ [119,27513]
+]},
+{"id":"wip3ppmc","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.4 m high, 14 m long: check","points":[
+ [-2629,25922],
+ [-2712,25878]
+]},
+{"id":"capurclz","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.9 m high, 12 m long: check","points":[
+ [-2550,25714],
+ [-2617,25671]
+]},
+{"id":"mgi2vfa4","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.4 m high, 9 m long: check","points":[
+ [-1940,25937],
+ [-1994,25912]
+]},
+{"id":"zyw2trc6","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.8 m high, 15 m long: check","points":[
+ [2918,26314],
+ [2991,26249]
+]},
+{"id":"5lm2r4cz","type":"line","made":"2026-12-11T04:58:42.201Z","changed":"2026-12-11T04:58:42.201Z","tags":"LiDAR","note":"Bank or wall, 1.6 m high, 11 m long: check","points":[
+ [4007,26661],
+ [4075,26650]
 ]}
 ]}
