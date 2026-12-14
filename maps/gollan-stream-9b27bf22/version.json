@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 13,
+  "version": 14,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "2 objects reshaped, 112 changed in 9 symbols, most in Road, Open land and Forest",
+  "note": "78 objects removed, 8 reshaped in 5 symbols, most in Area that shall not be entered, Footpath and Distinct vegetation boundary; 5 settings changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-14T08:35:01.6644472+00:00",
-  "sha256": "a2a05bf010bd0ec77a5c82ccac3743989e0e5f37b4726ec38dcade23da5e66db",
+  "uploaded": "2026-12-14T10:08:39.432512+00:00",
+  "sha256": "6b437baa1dbf4089224da72c74b157ce2dd52e40019eee681241cb6a433e428f",
   "scale": 15000,
   "ocadVersion": 2018
 }

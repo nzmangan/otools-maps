@@ -130,11 +130,7 @@
  [-6093,19217],
  [-6181,19186]
 ]},
-{"id":"~ysdp7nfn","type":"line","made":"2026-12-11T01:00:12.322Z","changed":"2026-12-11T01:00:12.322Z","tags":"LiDAR","note":"Wall or cliff, 3.6 m high, 12 m long: check","points":[
- [-5984,18739],
- [-5992,18813]
-]},
-{"id":"~bjl4ctdy","type":"line","made":"2026-12-11T01:00:12.322Z","changed":"2026-12-11T01:00:12.322Z","tags":"LiDAR","note":"Wall or cliff, 4.9 m high, 14 m long: check","points":[
+{"id":"bjl4ctdy","type":"line","made":"2026-12-11T01:00:12.322Z","changed":"2026-12-11T01:00:12.322Z","tags":"LiDAR","note":"Wall or cliff, 4.9 m high, 14 m long: check","points":[
  [-6004,18808],
  [-5998,18717]
 ]},
