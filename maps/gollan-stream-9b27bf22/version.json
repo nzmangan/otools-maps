@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 10,
+  "version": 11,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": null,
+  "note": "Slope line, contour (101.100): 8 objects changed; Symbol Slope line, contour (101.100): extent 67 \u2192 54, shape; Symbol Slope line, form line (103.100): extent 65 \u2192 50, shape",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-14T01:48:04.0872402+00:00",
-  "sha256": "1eae24c08ef96271e825f3dd8b9488ffff4d2446d214d78e06cb2a5471dea714",
+  "uploaded": "2026-12-14T04:08:03.7460726+00:00",
+  "sha256": "cde09828c9252f2df6a3410bcbf5745e4134fe37f78fbf6a99843b2b9e9691cc",
   "scale": 15000,
   "ocadVersion": 2018
 }
