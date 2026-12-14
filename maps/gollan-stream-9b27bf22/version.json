@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 12,
+  "version": 13,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "113 objects added, 123 removed, 9 reshaped in 16 symbols, most in Paved area, without boundary, Area that shall not be entered and Road; symbol Wide road changed; colour Brown 50% (road infill) added; colour Black 100% (road side lines) added",
+  "note": "2 objects reshaped, 112 changed in 9 symbols, most in Road, Open land and Forest",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-14T08:04:44.4281051+00:00",
-  "sha256": "a25c6ab55ed14da3f9f89996691de20a6db8f0d420a65e7e7f2ab5505b5450e8",
+  "uploaded": "2026-12-14T08:35:01.6644472+00:00",
+  "sha256": "a2a05bf010bd0ec77a5c82ccac3743989e0e5f37b4726ec38dcade23da5e66db",
   "scale": 15000,
   "ocadVersion": 2018
 }

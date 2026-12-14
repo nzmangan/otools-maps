@@ -1,7 +1,7 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"405.000",
 "defaults":{"col":25,"server":-1,"otype":1,"status":1,"icol":25},
 "objects":[
-{"id":"4sboth6l","type":"area","made":"2026-12-14T07:52:39.236Z","changed":"2026-12-14T07:52:39.236Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"4sboth6l","type":"area","made":"2026-12-14T07:52:39.236Z","changed":"2026-12-14T07:52:39.236Z","tags":"OSM","points":[
  [-142,-13469],
  [-176,-13389],
  [-219,-13288],
@@ -12,7 +12,7 @@
  [-254,-13420],
  [-208,-13527]
 ]},
-{"id":"mz336do6","type":"area","made":"2026-12-14T07:52:39.237Z","changed":"2026-12-14T07:52:39.237Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"mz336do6","type":"area","made":"2026-12-14T07:52:39.237Z","changed":"2026-12-14T07:52:39.237Z","tags":"OSM","points":[
  [-181,-14126],
  [-194,-14254],
  [-127,-14378],
@@ -43,12 +43,12 @@
  [-239,-13991],
  [-190,-13999]
 ]},
-{"id":"lsboe6te","type":"area","made":"2026-12-14T07:52:39.237Z","changed":"2026-12-14T07:52:39.237Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"lsboe6te","type":"area","made":"2026-12-14T07:52:39.237Z","changed":"2026-12-14T07:52:39.237Z","tags":"OSM","points":[
  [6915,-26642],
  [7211,-26700],
  [7258,-26379]
 ]},
-{"id":"pgvo5ula","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"pgvo5ula","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","tags":"OSM","points":[
  [6253,-5376],
  [6282,-5379],
  [6295,-5221],
@@ -62,7 +62,7 @@
  [4965,-5117],
  [5891,-5336]
 ]},
-{"id":"epvv7alt","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"epvv7alt","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","tags":"OSM","points":[
  [7391,-2691],
  [7418,-2637],
  [7399,-2546],
@@ -78,7 +78,7 @@
  [6953,-3258],
  [7175,-3117]
 ]},
-{"id":"npvptvy3","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"npvptvy3","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","tags":"OSM","points":[
  [9730,-9225],
  [9707,-9197],
  [9526,-9113],
@@ -151,7 +151,7 @@
  [8732,-13788],
  [9044,-13982]
 ]},
-{"id":"2nl4uzsy","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"2nl4uzsy","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","tags":"OSM","points":[
  [6641,-15597],
  [6576,-15774],
  [6412,-16016],
@@ -178,7 +178,7 @@
  [7451,-15734],
  [6969,-15529]
 ]},
-{"id":"2pv5qlfi","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"2pv5qlfi","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","tags":"OSM","points":[
  [9420,8637],
  [9500,8706],
  [9945,8856],
@@ -192,7 +192,7 @@
  [9165,9323],
  [9209,8978]
 ]},
-{"id":"nphwroxr","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"nphwroxr","type":"area","made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","tags":"OSM","points":[
  [-1197,11857],
  [-1201,11855],
  [-1209,11757],
@@ -229,7 +229,7 @@
  [-948,11911],
  [-1083,11909]
 ]},
-{"id":"lnvgsrks","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"lnvgsrks","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [10087,-6747],
  [9956,-6852],
  [9872,-6899],
@@ -241,7 +241,7 @@
  [9798,-7808],
  [9908,-7988]
 ]},
-{"id":"ei6i22xt","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"ei6i22xt","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [10183,3961],
  [10200,3793],
  [9960,3151],
@@ -251,7 +251,7 @@
  [9119,3452],
  [10072,4004]
 ]},
-{"id":"hzyxnyx2","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"hzyxnyx2","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-4925,-19],
  [-4845,-127],
  [-4796,-321],
@@ -364,7 +364,7 @@
  [-5192,-167],
  [-5098,-114]
 ]},
-{"id":"xuo2vnbd","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"xuo2vnbd","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-1490,-6574],
  [-1453,-6622],
  [-1513,-6954],
@@ -379,7 +379,7 @@
  [-1765,-6387],
  [-1634,-6387]
 ]},
-{"id":"nlhsv5ar","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"nlhsv5ar","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-776,-597],
  [-660,-507],
  [76,-768],
@@ -397,7 +397,7 @@
  [-725,-782],
  [-799,-615]
 ]},
-{"id":"ho2ysfpx","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"ho2ysfpx","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-3454,6987],
  [-3501,6912],
  [-4258,6565],
@@ -415,7 +415,7 @@
  [-3646,7638],
  [-3384,7099]
 ]},
-{"id":"nsueyvg2","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"nsueyvg2","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-1187,665],
  [-1337,832],
  [-1387,1066],
@@ -441,7 +441,7 @@
  [-877,572],
  [-1109,580]
 ]},
-{"id":"tsgwrndb","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"tsgwrndb","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-1051,4279],
  [-1113,4035],
  [-1066,3725],
@@ -472,7 +472,7 @@
  [-1169,4629],
  [-1023,4390]
 ]},
-{"id":"tuftkqqe","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"tuftkqqe","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [-2312,18911],
  [-2457,19277],
  [-2496,19525],
@@ -783,7 +783,7 @@
  [-1300,28573],
  [-779,29085]
 ]},
-{"id":"b5b3frn5","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"b5b3frn5","type":"area","made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","tags":"OSM","points":[
  [9929,11274],
  [9864,11079],
  [9879,10915],

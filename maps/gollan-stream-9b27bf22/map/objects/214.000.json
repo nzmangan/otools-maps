@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"214.000",
 "objects":[
-{"id":"csefosl7","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","otype":1,"status":1,"icol":18,"layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"csefosl7","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.238Z","changed":"2026-12-14T07:52:39.238Z","otype":1,"status":1,"icol":18,"tags":"OSM","points":[
  [-6476,16480],
  [-6503,16578],
  [-6534,16711],
@@ -13,7 +13,7 @@
  [-6745,16536],
  [-6595,16340]
 ]},
-{"id":"gpms2w32","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"gpms2w32","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"tags":"OSM","points":[
  [6881,-28996],
  [6564,-28853],
  [6261,-28589],
@@ -24,7 +24,7 @@
  [6699,-29353],
  [6818,-29429]
 ]},
-{"id":"cr3zm6qf","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"cr3zm6qf","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"tags":"OSM","points":[
  [-8176,5591],
  [-8066,6037],
  [-8108,6266],
@@ -225,7 +225,7 @@
  [-8617,4809],
  [-8340,5266]
 ]},
-{"id":"z5z4pyg2","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"z5z4pyg2","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"tags":"OSM","points":[
  [3451,-27798],
  [3404,-27778],
  [3018,-27705],
@@ -294,7 +294,7 @@
  [3573,-27943],
  [3544,-27791]
 ]},
-{"id":"vifqifbd","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"layer":"OpenStreetMap","tags":"OSM","points":[
+{"id":"vifqifbd","type":"area","col":18,"server":-1,"made":"2026-12-14T07:52:39.239Z","changed":"2026-12-14T07:52:39.239Z","otype":1,"status":1,"icol":18,"tags":"OSM","points":[
  [-6310,18739],
  [-6384,19000],
  [-6328,19256],
