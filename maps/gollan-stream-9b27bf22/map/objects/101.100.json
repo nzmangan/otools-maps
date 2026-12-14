@@ -1,0 +1,27 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"101.100",
+"objects":[
+{"id":"7x5fziiz","type":"point","ang":2337,"col":6,"server":-1,"made":"2026-12-14T01:40:04.090Z","changed":"2026-12-14T01:40:04.090Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [1961,30404]
+]},
+{"id":"4dkr32ix","type":"point","ang":2390,"col":6,"server":-1,"made":"2026-12-14T01:40:07.637Z","changed":"2026-12-14T01:40:07.637Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [-2799,27388]
+]},
+{"id":"pqw4agsw","type":"point","ang":718,"col":6,"server":-1,"made":"2026-12-14T01:40:07.637Z","changed":"2026-12-14T01:40:07.637Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [-2983,26943]
+]},
+{"id":"kigkhusk","type":"point","ang":11,"col":6,"server":-1,"made":"2026-12-14T01:40:09.344Z","changed":"2026-12-14T01:40:09.344Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [2218,24206]
+]},
+{"id":"lfuyrw3t","type":"point","ang":3055,"col":6,"server":-1,"made":"2026-12-14T01:40:10.804Z","changed":"2026-12-14T01:40:10.804Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [1397,18550]
+]},
+{"id":"rku76k63","type":"point","ang":2983,"col":6,"server":-1,"made":"2026-12-14T01:40:29.563Z","changed":"2026-12-14T01:40:29.563Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [4100,19761]
+]},
+{"id":"jmptwlp5","type":"point","ang":3137,"col":6,"server":-1,"made":"2026-12-14T01:40:46.328Z","changed":"2026-12-14T01:40:46.328Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [-2986,13191]
+]},
+{"id":"cdcttmkb","type":"point","ang":2500,"col":6,"server":-1,"made":"2026-12-14T01:47:18.157Z","changed":"2026-12-14T01:47:18.157Z","otype":1,"status":1,"icol":6,"layer":"Magnus","points":[
+ [2847,7838]
+]}
+]}
