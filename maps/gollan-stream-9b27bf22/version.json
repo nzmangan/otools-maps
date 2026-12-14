@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 11,
+  "version": 12,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "Slope line, contour (101.100): 8 objects changed; Symbol Slope line, contour (101.100): extent 67 \u2192 54, shape; Symbol Slope line, form line (103.100): extent 65 \u2192 50, shape",
+  "note": "113 objects added, 123 removed, 9 reshaped in 16 symbols, most in Paved area, without boundary, Area that shall not be entered and Road; symbol Wide road changed; colour Brown 50% (road infill) added; colour Black 100% (road side lines) added",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-14T04:08:03.7460726+00:00",
-  "sha256": "cde09828c9252f2df6a3410bcbf5745e4134fe37f78fbf6a99843b2b9e9691cc",
+  "uploaded": "2026-12-14T08:04:44.4281051+00:00",
+  "sha256": "a25c6ab55ed14da3f9f89996691de20a6db8f0d420a65e7e7f2ab5505b5450e8",
   "scale": 15000,
   "ocadVersion": 2018
 }

@@ -8,6 +8,8 @@
 {"type":9,"len":75,"values":["Green 100% (points and lines)","n7","c76","m0","y91","k0","o0","t100","bNormal","sGreen","p100"]},
 {"type":9,"values":["White over green and yellow","n8","c0","m0","y0","k0","o0","t100","bNormal","sGreen","p0","sYellow","p0"]},
 {"type":9,"len":110,"values":["White over areas (two-level structure)","n9","c0","m0","y0","k0","o0","t100","bNormal","sBrown","p0","sGreen","p0","sYellow","p0","sBlue","p0"]},
+{"type":9,"values":["Brown 50% (road infill)","n26","c0","m28","y50","k9","o0","t100"]},
+{"type":9,"values":["Black 100% (road side lines)","n28","c0","m0","y0","k100","o0","t100"]},
 {"type":9,"len":66,"values":["Black 65% (buildings)","n10","c0","m0","y0","k65","o0","t100","bNormal","sBlack","p65"]},
 {"type":9,"len":54,"values":["Black 50%","n11","c0","m0","y0","k50","o0","t100","bNormal","sBlack","p50"]},
 {"type":9,"len":55,"values":["Brown 50%","n12","c0","m28","y50","k9","o0","t100","bNormal","sBrown","p50"]},
