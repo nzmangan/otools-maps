@@ -2,6 +2,7 @@
 "symbol":"410.100",
 "type":"area",
 "flags":1,
+"status":1,
 "filePos":74436,
 "nColors":2,
 "colors":[20,8],

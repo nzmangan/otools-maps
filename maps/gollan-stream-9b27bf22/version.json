@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 14,
+  "version": 15,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "78 objects removed, 8 reshaped in 5 symbols, most in Area that shall not be entered, Footpath and Distinct vegetation boundary; 5 settings changed",
+  "note": "24 objects added, 10 removed, 3 reshaped in 4 symbols, most in Vehicle track, Footpath and Road; 76 symbols changed; template removed: LINZ aerial hutt-city_2025_0.075m 0.289m E1758.2 N5425.7.jpg",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-14T10:08:39.432512+00:00",
-  "sha256": "6b437baa1dbf4089224da72c74b157ce2dd52e40019eee681241cb6a433e428f",
+  "uploaded": "2026-12-15T04:48:23.5501716+00:00",
+  "sha256": "96eb8aa1dbd2aabf18513238d1fe624149dd76451cf5ea7a2473ed69150c37f3",
   "scale": 15000,
   "ocadVersion": 2018
 }
