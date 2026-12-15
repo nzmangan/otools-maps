@@ -2,14 +2,13 @@
 "symbol":"110.000",
 "type":"point",
 "flags":1,
-"status":1,
 "extent":40,
-"filePos":29228,
+"filePos":15355088,
 "nColors":1,
 "colors":[6],
 "description":"Small elongated knoll",
 "elements":[
-{"group":"elements","type":"area","color":6,"points":[[40,0],[35,11],[20,19],[0,22],[-20,19],[-35,11],[-40,0],[-35,-11],[-20,-19],[0,-22],[20,-19],[35,-11]]}
+{"group":"elements","type":"area","color":6,"points":[[40,0],[39,3],[38,7],[35,10],[31,13],[26,15],[20,17],[14,19],[7,20],[0,20],[-7,20],[-14,19],[-20,17],[-26,15],[-31,13],[-35,10],[-38,7],[-39,3],[-40,0],[-39,-3],[-38,-7],[-35,-10],[-31,-13],[-26,-15],[-20,-17],[-14,-19],[-7,-20],[0,-20],[7,-20],[14,-19],[20,-17],[26,-15],[31,-13],[35,-10],[38,-7],[39,-3]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -21,10 +20,10 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7b755656757b7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c755656757c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7b5555555555557b7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7b5555555555557b7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7b755656757b7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c755656757c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

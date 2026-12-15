@@ -2,18 +2,18 @@
 "symbol":"213.000",
 "type":"area",
 "flags":1,
-"status":1,
 "filePos":47300,
 "nColors":2,
 "colors":[4,24],
 "description":"Sandy ground",
 "fillColor":24,
 "fillOn":1,
-"structMode":2,
+"structMode":1,
 "structWidth":45,
-"structHeight":39,
+"structHeight":45,
+"structAngle":450,
 "elements":[
-{"group":"elements","type":"dot","color":4,"diameter":18,"points":[[0,0]]}
+{"group":"elements","type":"dot","color":4,"diameter":16,"points":[[0,0]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

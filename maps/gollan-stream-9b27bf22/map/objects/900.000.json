@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"900.000",
+"objects":[
+{"id":"mafrg33w","type":"text","col":5,"server":-1,"made":"2026-12-15T11:20:16.601Z","changed":"2026-12-15T11:20:16.601Z","otype":1,"status":1,"icol":5,"text":"Lake","points":[
+ [1860,-21696],
+ [1860,-21767],
+ [2472,-21767],
+ [2472,-21456],
+ [1860,-21456]
+]}
+]}

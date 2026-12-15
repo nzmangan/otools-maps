@@ -2,8 +2,8 @@
 "symbol":"528.000",
 "type":"line",
 "tool":1,
-"extent":32,
-"filePos":110756,
+"extent":57,
+"filePos":15370688,
 "nColors":1,
 "colors":[4],
 "description":"Prominent line feature",
@@ -13,7 +13,7 @@
 "endLength":100,
 "nPrimSym":1,
 "elements":[
-{"group":"prim","type":"line","color":4,"width":14,"points":[[0,-25],[0,25]]}
+{"group":"prim","type":"line","color":4,"width":14,"points":[[35,35],[0,0],[35,-35]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -25,11 +25,11 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"5d7c5d7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"3e1f1f3e5d5d5d5d5d5d3e3e3e3e3e3e3e5d5d5d5d7c",
-"7c5d5d5d5d3e3e3e3e3e3e3e5d5d5d5d5d5d3e1f1f3e",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c3e7c5d",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"5d7c7c3e7c7c7c7c7c7c7c7c3e7c7c7c7c7c7c7c7c7c",
+"3e1f1f3e5d5d5d5d5d5d5d1f3e3e3e3e3e5d5d7c5d3e",
+"7c7c1f5d5d3e3e3e3e3e5d1f5d5d5d5d5d5d3e1f1f3e",
+"7c7c5d3e7c7c7c7c7c7c7c7c3e7c7c7c7c7c7c7c1f5d",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c5d",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

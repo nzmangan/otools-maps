@@ -2,13 +2,13 @@
 "symbol":"712.000",
 "type":"point",
 "flags":1,
-"extent":158,
+"extent":211,
 "filePos":129308,
 "nColors":1,
 "colors":[1],
 "description":"First aid post",
 "elements":[
-{"group":"elements","type":"area","color":1,"points":[[-50,-150],[50,-150],[50,-50],[150,-50],[150,50],[50,50],[50,150],[-50,150],[-50,50],[-150,50],[-150,-50],[-50,-50]]}
+{"group":"elements","type":"area","color":1,"points":[[-66,-200],[67,-200],[67,-66],[200,-66],[200,67],[67,67],[67,200],[-66,200],[-66,67],[-200,67],[-200,-66],[-66,-66]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

@@ -2,14 +2,13 @@
 "symbol":"111.000",
 "type":"point",
 "flags":1,
-"status":1,
 "extent":46,
-"filePos":30140,
+"filePos":15356192,
 "nColors":1,
 "colors":[6],
 "description":"Small depression",
 "elements":[
-{"group":"elements","type":"line","color":6,"width":18,"points":[[-35,12],[-32,-1],[-25,-13],[-13,-20],[0,-23],[13,-20],[25,-13],[32,-1],[35,12]]}
+{"group":"elements","type":"line","color":6,"width":18,"points":[[-31,20],[-31,15],[-31,12],[-30,8],[-29,5],[-27,2],[-25,-1],[-22,-3],[-19,-6],[-16,-8],[-12,-9],[-8,-10],[-4,-11],[0,-11],[4,-11],[8,-10],[12,-9],[16,-8],[19,-6],[22,-3],[25,-1],[27,2],[29,5],[30,8],[31,12],[31,15],[31,20]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -20,11 +19,11 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c755656757c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c755757757c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c5655565655567c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7655757c7c7555767c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c75567c7c7c7c56757c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c76567c7c7c7c56767c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

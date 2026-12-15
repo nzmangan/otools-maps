@@ -2,13 +2,17 @@
 "symbol":"512.000",
 "type":"line",
 "tool":1,
-"extent":9,
-"filePos":94188,
+"extent":45,
+"filePos":15368872,
 "nColors":1,
 "colors":[4],
 "description":"Bridge or tunnel",
 "lineColor":4,
 "lineWidth":18,
+"elements":[
+{"group":"start","type":"line","color":4,"width":18,"points":[[10,0],[0,0],[-18,31]]},
+{"group":"end","type":"line","color":4,"width":18,"points":[[-10,0],[0,0],[18,31]]}
+],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

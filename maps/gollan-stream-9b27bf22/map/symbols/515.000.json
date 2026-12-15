@@ -2,7 +2,7 @@
 "symbol":"515.000",
 "type":"line",
 "tool":1,
-"extent":27,
+"extent":30,
 "filePos":96852,
 "nColors":1,
 "colors":[4],
@@ -11,9 +11,10 @@
 "lineWidth":25,
 "mainLength":300,
 "endLength":150,
-"nPrimSym":1,
+"nPrimSym":2,
+"primSymDist":80,
 "elements":[
-{"group":"prim","type":"dot","color":4,"diameter":55,"points":[[0,0]]}
+{"group":"prim","type":"dot","color":4,"diameter":60,"points":[[0,0]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -25,10 +26,10 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"3e5d7c7c5d7c7c7c7c7c7c7c7c7c7c7c7c3e7c7c7c7c",
-"1f000000001f3e3e3e3e1f1f1f1f1f3e1f00007c7c7c",
-"7c7c5d00001f1f1f1f1f3e3e3e3e3e3e1f0000001f3e",
-"7c7c7c5d3e7c7c7c7c7c7c7c7c7c7c7c7c5d7c7c5d3e",
+"3e3e1f5d7c7c5d7c7c7c7c7c7c7c5d1f3e7c7c5d7c7c",
+"1f0000001f00001f3e3e1f1f1f1f0000003e1f001f7c",
+"7c1f001f3e0000001f1f3e3e3e3e1f00001f0000003e",
+"7c7c5d7c7c3e1f5d7c7c7c7c7c7c7c5d7c7c5d1f1f3e",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

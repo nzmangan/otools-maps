@@ -1,7 +1,6 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"302.200",
 "type":"line",
-"status":1,
 "tool":1,
 "extent":5,
 "filePos":54100,
@@ -10,8 +9,8 @@
 "description":"Shallow body of water, dashed outline",
 "lineColor":5,
 "lineWidth":10,
-"mainLength":100,
-"endLength":50,
+"mainLength":125,
+"endLength":63,
 "mainGap":25,
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

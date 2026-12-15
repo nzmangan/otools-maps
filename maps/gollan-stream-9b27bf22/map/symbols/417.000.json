@@ -2,13 +2,13 @@
 "symbol":"417.000",
 "type":"point",
 "flags":1,
-"status":1,
-"extent":36,
-"filePos":80420,
-"nColors":1,
-"colors":[7],
+"extent":55,
+"filePos":15364408,
+"nColors":2,
+"colors":[8,7],
 "description":"Prominent large tree",
 "elements":[
+{"group":"elements","type":"dot","color":8,"diameter":110,"points":[[0,0]]},
 {"group":"elements","type":"circle","color":7,"width":18,"diameter":72,"points":[[0,0]]}
 ],
 "icon":[

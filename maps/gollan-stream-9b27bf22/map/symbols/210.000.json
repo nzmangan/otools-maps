@@ -2,14 +2,13 @@
 "symbol":"210.000",
 "type":"area",
 "flags":1,
-"status":1,
 "filePos":44732,
 "nColors":1,
 "colors":[4],
 "description":"Stony ground, slow running",
 "structMode":2,
 "structWidth":52,
-"structHeight":45,
+"structHeight":52,
 "elements":[
 {"group":"elements","type":"dot","color":4,"diameter":20,"points":[[0,0]]}
 ],

@@ -2,13 +2,16 @@
 "symbol":"510.000",
 "type":"line",
 "tool":1,
-"extent":7,
-"filePos":92444,
+"extent":22,
+"filePos":15367032,
 "nColors":1,
 "colors":[4],
 "description":"Power line, cableway or skilift",
 "lineColor":4,
 "lineWidth":14,
+"elements":[
+{"group":"corner","type":"line","color":4,"width":14,"points":[[0,-15],[0,15]]}
+],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

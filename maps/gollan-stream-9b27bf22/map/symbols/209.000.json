@@ -2,16 +2,15 @@
 "symbol":"209.000",
 "type":"area",
 "flags":1,
-"status":1,
 "filePos":43860,
 "nColors":1,
 "colors":[4],
 "description":"Dense boulder field",
 "structMode":2,
-"structWidth":60,
-"structHeight":52,
+"structWidth":86,
+"structHeight":42,
 "elements":[
-{"group":"elements","type":"area","color":4,"points":[[-20,-12],[20,-12],[0,23]]}
+{"group":"elements","type":"area","color":4,"points":[[-38,-12],[42,-12],[-5,25]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
