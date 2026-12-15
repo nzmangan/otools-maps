@@ -1,13 +1,13 @@
 {
   "map": "Wadestown School",
   "mapId": "m440dd77bbfe340c083ea8924cd37d99e",
-  "version": 3,
+  "version": 4,
   "fileName": "Wadestown School - 2020-08-23.ocd",
   "snapshot": null,
-  "note": "Symbol Earth bank (104.000): endLength 25 \u2192 13, minSym 0 \u2192 1; Symbol Very high earth bank (104.005): endLength 25 \u2192 13, minSym 0 \u2192 1; Symbol Impassable cliff (201.000): endLength 22 \u2192 11, minSym 0 \u2192 1",
+  "note": "1 object added, 3 removed, 2 reshaped, 2 changed in 4 symbols, most in Impassable cliff, Vegetation: walk and Contour; symbol Impassable cliff, without tags added; symbol Impassable cliff, only tag added",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-15T07:03:55.2528465+00:00",
-  "sha256": "ca83b0617746812a152a9e409f567f677a7439f958241e32008c5560985578cb",
+  "uploaded": "2026-12-15T07:08:05.8702725+00:00",
+  "sha256": "e7b9b62d779aa6ecce0e81f34909468c71d8559c49b8f4b7fac6ad9107a59033",
   "scale": 1000,
   "ocadVersion": 2018
 }
