@@ -1,13 +1,13 @@
 {
   "map": "Baring Head",
   "mapId": "m045721c3e30e44b5a52b3c7ba069a692",
-  "version": 2,
+  "version": 3,
   "fileName": "Baring Head.ocd",
   "snapshot": null,
-  "note": "Geo reference: placed on the web map",
+  "note": "29 objects changed in Earth Bank; 3 symbols changed; template removed: baringheadlogo.jpg, scale and coordinates changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T02:53:51.5814751+00:00",
-  "sha256": "e9ddd36684408258906aa46566ab6f4f47d2ac014085367778f5355d0d463ae2",
+  "uploaded": "2026-12-16T03:00:55.1797197+00:00",
+  "sha256": "93f9c0d0e7a41a1da1033f3f092fe8202baa8a3a88349bdab35aa9abb85b6d9d",
   "scale": 10000,
   "ocadVersion": 2018
 }
