@@ -2,6 +2,8 @@
 {"type":9,"values":["Purple for course planning","n40","c35","m85","y0","k0","o0","t100"]},
 {"type":9,"values":["Purple 50% for course planning","n41","c18","m43","y0","k0","o0","t100"]},
 {"type":9,"values":["White over black (railway)","n36","c0","m0","y0","k0","o0","t100"]},
+{"type":9,"values":["Black 100%","n42","c0","m0","y0","k100","o0","t100"]},
+{"type":9,"values":["Blue 100%","n43","c100","m0","y0","k0","o0","t100"]},
 {"type":9,"values":["Purple","n11","c0.0","m100.0","y50.0","k0.0","o0","sPur","p100.0"]},
 {"type":9,"values":["Purple 50%","n17","c0.0","m50.0","y25.0","k0.0","o0","sPur","p50.0"]},
 {"type":9,"values":["Purple 20%","n18","c0.0","m24.5","y12.0","k0.0","o0","sPur","p20.0"]},
