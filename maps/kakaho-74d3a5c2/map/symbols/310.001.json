@@ -1,6 +1,7 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"310.001",
 "type":"point",
+"status":2,
 "extent":48,
 "filePos":43372,
 "nColors":1,

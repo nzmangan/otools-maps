@@ -1,12 +1,12 @@
-{"format":"otools-map","version":2,"kind":"objects","symbol":"110.000",
+{"format":"otools-map","version":2,"kind":"objects","symbol":"108.000",
 "objects":[
-{"id":"~7a4l3ny4","type":"line","server":-1,"made":"2021-02-14T13:39:06.445Z","changed":"2021-02-14T13:39:06.445Z","status":1,"icol":4,"points":[
+{"id":"7a4l3ny4","type":"line","server":-1,"made":"2021-02-14T13:39:06.445Z","changed":"2021-02-14T13:39:06.445Z","otype":1,"status":1,"points":[
  [-3728,-6063],
  [-3682,-6110,"c1"],
  [-3647,-6121,"c2"],
  [-3600,-6167]
 ]},
-{"id":"~c7wkaown","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","status":1,"icol":4,"points":[
+{"id":"c7wkaown","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","otype":1,"status":1,"points":[
  [-8702,316],
  [-8706,395,"c1"],
  [-8706,436,"c2"],
@@ -15,7 +15,7 @@
  [-8703,637,"c2"],
  [-8718,716]
 ]},
-{"id":"~yotzgv6z","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","status":1,"icol":4,"points":[
+{"id":"yotzgv6z","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","otype":1,"status":1,"points":[
  [-8518,220],
  [-8445,213,"c1"],
  [-8407,190,"c2"],
@@ -36,7 +36,7 @@
  [-7219,226,"c2"],
  [-7110,236]
 ]},
-{"id":"~k5y6kwom","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","status":1,"icol":4,"points":[
+{"id":"k5y6kwom","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","otype":1,"status":1,"points":[
  [-7598,900],
  [-7617,852,"c1"],
  [-7630,829,"c2"],
@@ -48,7 +48,7 @@
  [-7718,367,"c2"],
  [-7694,268]
 ]},
-{"id":"~6vvoibh7","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","status":1,"icol":4,"points":[
+{"id":"6vvoibh7","type":"line","server":-1,"made":"2021-02-14T13:39:06.455Z","changed":"2021-02-14T13:39:06.455Z","otype":1,"status":1,"points":[
  [-8606,252],
  [-8588,320,"c1"],
  [-8569,351,"c2"],

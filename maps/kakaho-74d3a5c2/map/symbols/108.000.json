@@ -1,13 +1,16 @@
 {"format":"otools-map","version":2,"kind":"symbol",
-"symbol":"104.001",
-"type":"point",
-"extent":56,
-"filePos":11284,
+"symbol":"108.000",
+"type":"line",
+"extent":19,
+"filePos":14944,
 "nColors":1,
-"colors":[4],
-"description":"Slope line",
+"colors":[34],
+"description":"Small erosion gully",
+"mainLength":68,
+"endLength":34,
+"nPrimSym":1,
 "elements":[
-{"group":"elements","type":"line","color":4,"width":13,"points":[[0,0],[0,50]]}
+{"group":"prim","type":"dot","color":34,"diameter":38,"points":[[0,0]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -20,11 +23,11 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"767c56757c75567c76567b7b56767c56757c75567c76",
+"767c56577c57567c75557b7b55757c56577c57567c76",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c57577c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c57577c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c57577c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c57577c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -33,5 +36,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":800,"bytes":[]}
+"rest":{"length":872,"bytes":[]}
 }

@@ -1,13 +1,13 @@
 {
   "map": "Kakaho",
   "mapId": "m74d3a5c2e1ec46bdaddd49cb14174eaa",
-  "version": 5,
+  "version": 6,
   "fileName": "Kakaho - 2005-11-20.ocd",
   "snapshot": null,
-  "note": "735 objects added, 735 removed in 17 symbols, most in Earth bank, Earth bank and Pit; 1 symbol added, 126 removed, 38 changed",
+  "note": "151 objects added, 151 removed, 8 reshaped, 29 changed in 10 symbols, most in Rocky pit or cave, Passable rock face and Stony ground; 3 symbols added, 3 removed, 54 changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T20:41:30.6232183+00:00",
-  "sha256": "45bf71f773960b70232e6619eecc03b472ed7627379cba277a176068d458838b",
+  "uploaded": "2026-12-16T21:42:00.241177+00:00",
+  "sha256": "53344767ecd3a5c3781a9e16deb9920b3ab634b73de4de34345fd25e7f3f3886",
   "scale": 10000,
   "ocadVersion": 2018
 }
