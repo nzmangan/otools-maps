@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 18,
+  "version": 19,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "Index contour (102.000): 1 object reshaped; Road (503.000): 2 objects reshaped",
+  "note": "Sandy ground (213.000): 10 objects added; Uncrossable body of water, without bank line (301.200): 1 object reshaped; Vegetation: slow running (406.000): 10 objects removed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T02:33:09.7778055+00:00",
-  "sha256": "c2b871710a93a0b095e4369e8107182a50fdd5d9e5acdab6ccda0e155bb9a510",
+  "uploaded": "2026-12-16T02:35:05.1399388+00:00",
+  "sha256": "51d13596e100ee3f687fc4be7b69b50e79081a4ce7b4829ae84bc83dcac86ed2",
   "scale": 15000,
   "ocadVersion": 2018
 }
