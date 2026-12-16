@@ -1,13 +1,13 @@
 {
   "map": "Kakaho",
   "mapId": "m74d3a5c2e1ec46bdaddd49cb14174eaa",
-  "version": 6,
+  "version": 7,
   "fileName": "Kakaho - 2005-11-20.ocd",
   "snapshot": null,
-  "note": "151 objects added, 151 removed, 8 reshaped, 29 changed in 10 symbols, most in Rocky pit or cave, Passable rock face and Stony ground; 3 symbols added, 3 removed, 54 changed",
+  "note": null,
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T21:42:00.241177+00:00",
-  "sha256": "53344767ecd3a5c3781a9e16deb9920b3ab634b73de4de34345fd25e7f3f3886",
+  "uploaded": "2026-12-16T23:12:26.2361299+00:00",
+  "sha256": "d51b667a79d8767f2ccc96e188522dcc1212b3a70e229c8f2e7a70c5dee99edf",
   "scale": 10000,
   "ocadVersion": 2018
 }

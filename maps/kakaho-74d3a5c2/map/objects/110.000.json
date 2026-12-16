@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"110.000",
+"objects":[
+{"id":"hte63mb4","type":"point","ang":-691,"col":34,"server":-1,"made":"2026-12-16T22:50:39.739Z","changed":"2026-12-16T22:50:39.739Z","otype":1,"status":1,"icol":34,"points":[
+ [-2370,-6459]
+]},
+{"id":"xteorz6u","type":"point","ang":-1755,"col":34,"server":-1,"made":"2026-12-16T22:53:29.426Z","changed":"2026-12-16T22:53:29.426Z","otype":1,"status":1,"icol":34,"points":[
+ [-5698,-4663]
+]}
+]}

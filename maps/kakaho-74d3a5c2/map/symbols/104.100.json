@@ -1,17 +1,14 @@
 {"format":"otools-map","version":2,"kind":"symbol",
-"symbol":"203.002",
+"symbol":"104.100",
 "type":"line",
-"extent":66,
-"filePos":25476,
+"tool":1,
+"extent":19,
+"filePos":2879344,
 "nColors":1,
-"description":"Passable rock face",
-"lineWidth":18,
-"mainLength":75,
-"endLength":6,
-"nPrimSym":1,
-"elements":[
-{"group":"prim","type":"line","color":0,"width":13,"points":[[0,0],[0,-60]]}
-],
+"colors":[34],
+"description":"Earth bank, without tags",
+"lineColor":34,
+"lineWidth":38,
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -21,10 +18,10 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c3e5d7c7c3e7c7c5d3e7c7c3e5d7c7c3e7c7c5d3e7c",
-"7c3e5d7c7c3e7c7c5d3e7c7c3e5d7c7c3e7c7c5d3e7c",
-"3e1f3e3e3e1f3e3e3e1f3e3e1f3e3e3e1f3e3e3e1f3e",
-"3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"55555555555555555555555555555555555555555555",
+"55555555555555555555555555555555555555555555",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -36,5 +33,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":872,"bytes":[]}
+"rest":{"length":872,"bytes":[[668,"02"]]}
 }
