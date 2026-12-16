@@ -1,0 +1,20 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"527.001",
+"objects":[
+{"id":"~vnafm2dn","type":"area","server":-1,"made":"2018-01-03T21:46:46.1109998Z","changed":"2021-02-14T13:48:32.646Z","status":1,"icol":12,"points":[
+ [3335,-12763],
+ [4805,-12962,"corner"],
+ [4621,-13854,"corner"],
+ [4197,-15902,"corner"],
+ [5104,-17207,"corner"],
+ [4695,-18967,"corner"],
+ [4655,-18965,"corner"],
+ [1976,-18846,"corner"],
+ [466,-18046,"corner"],
+ [629,-17782,"corner"],
+ [1965,-15606,"corner"],
+ [1994,-15558,"corner"],
+ [2817,-14222,"corner"],
+ [3257,-13266,"corner"],
+ [3329,-12762,"corner"]
+]}
+]}

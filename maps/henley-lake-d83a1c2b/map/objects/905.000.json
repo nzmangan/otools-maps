@@ -1,0 +1,17 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"905.000",
+"objects":[
+{"id":"~yvzn767l","type":"text","server":-1,"made":"2018-01-03T21:46:46.1739998Z","changed":"2021-02-14T13:48:32.667Z","status":1,"tn":16,"text":"0          50        100      150       200       250 m","points":[
+ [12416,-1644],
+ [12416,-1704],
+ [18047,-1704],
+ [18047,-1355],
+ [12416,-1355]
+]},
+{"id":"~rmctbv2o","type":"text","server":-1,"made":"2018-01-03T21:46:46.2170002Z","changed":"2021-02-14T13:48:32.674Z","status":1,"tn":40,"text":"Original map: Wairarapa Orienteering Club  Fieldwork: Bryan Teahan\r\nUpdated: Alan Horn (January 2008)\r\nISSOM Cartography: Malcolm Ingham","points":[
+ [11350,-26845],
+ [11350,-27561],
+ [19947,-27561],
+ [19947,-26556],
+ [11350,-26556]
+]}
+]}

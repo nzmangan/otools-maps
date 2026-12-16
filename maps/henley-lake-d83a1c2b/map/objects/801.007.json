@@ -1,0 +1,17 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"801.007",
+"objects":[
+{"id":"~hxhirfsg","type":"text","server":-1,"made":"2018-01-03T21:46:46.1950002Z","changed":"2021-02-14T13:48:32.6709998Z","status":1,"icol":4,"tn":8,"text":"Wairarapa","points":[
+ [3849,-24697],
+ [3849,-24783],
+ [5795,-24783],
+ [5795,-24282],
+ [3849,-24282]
+]},
+{"id":"~mmqcbsxu","type":"text","server":-1,"made":"2018-01-03T21:46:46.198Z","changed":"2021-02-14T13:48:32.672Z","status":1,"icol":4,"tn":8,"text":"Orienteers","points":[
+ [3816,-27156],
+ [3816,-27242],
+ [5845,-27242],
+ [5845,-26741],
+ [3816,-26741]
+]}
+]}

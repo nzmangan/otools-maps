@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"410.001",
+"objects":[
+{"id":"~awpenam6","type":"line","server":-1,"made":"2018-01-03T21:46:46.1739998Z","changed":"2021-02-14T13:48:32.668Z","status":1,"icol":6,"points":[
+ [307,-270],
+ [20468,-281,"corner"],
+ [20468,-27845,"corner"],
+ [307,-27838,"corner"],
+ [307,-278]
+]}
+]}

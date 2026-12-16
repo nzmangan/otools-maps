@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"412.001",
+"objects":[
+{"id":"~zjxssakq","type":"point","server":-1,"made":"2018-01-03T21:46:45.9810002Z","changed":"2021-02-14T13:48:32.630Z","status":1,"icol":6,"points":[
+ [16367,-7457]
+]},
+{"id":"~zey54q2m","type":"point","server":-1,"made":"2018-01-03T21:46:45.9810002Z","changed":"2021-02-14T13:48:32.630Z","status":1,"icol":6,"points":[
+ [16043,-7361]
+]}
+]}
