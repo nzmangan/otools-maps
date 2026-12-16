@@ -1,13 +1,13 @@
 {
   "map": "Tikara",
   "mapId": "m51e1755dd9a74bb6a2a9269da1aa0787",
-  "version": 1,
+  "version": 2,
   "fileName": "Tikara - 2012-03-07.ocd",
   "snapshot": null,
-  "note": "Initial version at time of upload",
-  "uploadedBy": "Deleted user",
-  "uploaded": "2026-11-30T05:22:26.7319173+00:00",
-  "sha256": "7e52984454a5d41ac63583da377572fd4f32829e40099f4cbf3639553f8f076f",
-  "scale": null,
+  "note": "Geo reference: placed on the web map",
+  "uploadedBy": "nzmangan",
+  "uploaded": "2026-12-16T04:05:52.8655957+00:00",
+  "sha256": "bf5bd9b7a94723c6f0d188233cbaa3e59abb5094bced2b9b17cb9c46d5402755",
+  "scale": 10000,
   "ocadVersion": 2018
 }
