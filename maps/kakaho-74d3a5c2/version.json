@@ -1,13 +1,13 @@
 {
   "map": "Kakaho",
   "mapId": "m74d3a5c2e1ec46bdaddd49cb14174eaa",
-  "version": 2,
+  "version": 3,
   "fileName": "Kakaho - 2005-11-20.ocd",
   "snapshot": null,
-  "note": "Geo reference: placed on the web map",
+  "note": "2 objects added, 1663 removed, 497 reshaped, 1405 changed in 34 symbols, most in Contour, Index Contour and Earth bank; 53 symbols added, 43 changed; 8 colours added, 10 changed; colour drawing order changed; scale and coordinates changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T11:24:26.9020744+00:00",
-  "sha256": "2be092a77b5e7c32fdf0e92c2769ceb0e5e6a5090836a278c6e74dea9e8b9c25",
+  "uploaded": "2026-12-16T11:48:32.6662041+00:00",
+  "sha256": "58e34ae1dfaa14c151f7b82028c51265ff2e3ca348a318bef75845b4fd1d7f1f",
   "scale": 10000,
   "ocadVersion": 2018
 }

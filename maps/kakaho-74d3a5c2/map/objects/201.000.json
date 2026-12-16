@@ -1,10 +1,10 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"201.000",
 "objects":[
-{"id":"~g2esf2p7","type":"line","server":-1,"made":"2021-02-14T13:39:06.444Z","changed":"2021-02-14T13:39:06.444Z","status":1,"points":[
+{"id":"~g2esf2p7","type":"line","server":-1,"made":"2021-02-14T13:39:06.444Z","changed":"2021-02-14T13:39:06.444Z","status":1,"box":"-1009920,-2357248,-945408,-2317312","points":[
  [-3871,-9134],
  [-3767,-9126]
 ]},
-{"id":"~npmc6pqa","type":"line","server":-1,"made":"2021-02-14T13:39:06.453Z","changed":"2021-02-14T13:39:06.453Z","status":1,"points":[
+{"id":"~npmc6pqa","type":"line","server":-1,"made":"2021-02-14T13:39:06.453Z","changed":"2021-02-14T13:39:06.453Z","status":1,"box":"-721664,-2365440,-651008,-2325504","points":[
  [-2745,-9158],
  [-2617,-9166]
 ]}
