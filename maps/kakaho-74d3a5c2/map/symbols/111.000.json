@@ -1,9 +1,8 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"111.000",
 "type":"point",
-"flags":1,
 "extent":70,
-"filePos":1502960,
+"filePos":2712712,
 "nColors":1,
 "colors":[34],
 "description":"Small depression",
@@ -34,5 +33,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":800,"bytes":[[668,"02"]]}
+"rest":{"length":800,"bytes":[]}
 }

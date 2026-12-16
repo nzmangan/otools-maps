@@ -3,9 +3,11 @@
 "type":"line",
 "tool":1,
 "extent":14,
-"filePos":1528328,
+"filePos":2715512,
 "nColors":1,
+"colors":[42],
 "description":"Area that shall not be entered, outline",
+"lineColor":42,
 "lineWidth":27,
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",

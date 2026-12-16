@@ -1,13 +1,13 @@
 {
   "map": "Kakaho",
   "mapId": "m74d3a5c2e1ec46bdaddd49cb14174eaa",
-  "version": 4,
+  "version": 5,
   "fileName": "Kakaho - 2005-11-20.ocd",
   "snapshot": null,
-  "note": "262 objects removed, 144 reshaped, 1 changed in 3 symbols, most in Contour, Index Contour and Form line; 7 symbols added; colour Black 100% added; colour Blue 100% added",
+  "note": "735 objects added, 735 removed in 17 symbols, most in Earth bank, Earth bank and Pit; 1 symbol added, 126 removed, 38 changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T12:04:59.0548946+00:00",
-  "sha256": "f79ad105b7cd17919f4795de25b2a9c2d53d0c43c139d7d1d719cf051ba88844",
+  "uploaded": "2026-12-16T20:41:30.6232183+00:00",
+  "sha256": "45bf71f773960b70232e6619eecc03b472ed7627379cba277a176068d458838b",
   "scale": 10000,
   "ocadVersion": 2018
 }

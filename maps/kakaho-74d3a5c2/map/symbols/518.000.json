@@ -2,9 +2,9 @@
 "symbol":"518.000",
 "type":"line",
 "extent":93,
-"filePos":1497560,
+"filePos":83204,
 "nColors":1,
-"description":"Major power line",
+"description":"Impassable fence",
 "lineWidth":38,
 "mainLength":375,
 "endLength":188,
@@ -37,5 +37,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":872,"bytes":[[870,"05"]]}
+"rest":{"length":872,"bytes":[]}
 }

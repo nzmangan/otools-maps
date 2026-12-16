@@ -2,9 +2,9 @@
 "symbol":"517.000",
 "type":"line",
 "extent":83,
-"filePos":1496656,
+"filePos":82300,
 "nColors":1,
-"description":"Power line",
+"description":"Ruined passable fence",
 "lineWidth":21,
 "mainLength":300,
 "endLength":124,
@@ -37,5 +37,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":872,"bytes":[[870,"05"]]}
+"rest":{"length":872,"bytes":[]}
 }

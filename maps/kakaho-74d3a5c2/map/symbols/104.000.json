@@ -1,13 +1,19 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"104.000",
-"type":"point",
-"extent":56,
-"filePos":11284,
+"type":"line",
+"extent":90,
+"filePos":2710984,
 "nColors":1,
-"colors":[4],
-"description":"Slope line",
+"colors":[34],
+"description":"Earth bank",
+"lineColor":34,
+"lineWidth":38,
+"mainLength":75,
+"endLength":11,
+"minSym":1,
+"nPrimSym":1,
 "elements":[
-{"group":"elements","type":"line","color":4,"width":13,"points":[[0,0],[0,50]]}
+{"group":"prim","type":"line","color":34,"width":21,"points":[[0,0],[0,-79]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -15,15 +21,15 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7b7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"757c767c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c567b7c567b7c76757c7c56767c7c56767c7c767b",
+"7c7b567c7c56767c75757c7c56767c7c567b7c7c5676",
+"5656567c7c567b7c75577c7c56767c7c557c7c7c567c",
+"5555555555555656565555555555555655565675567c",
+"7c767556565656555555555556565656565555555555",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c767556",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c327c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c327c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c327c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c327c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c327c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c327c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -33,5 +39,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":800,"bytes":[]}
+"rest":{"length":872,"bytes":[]}
 }
