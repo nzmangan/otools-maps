@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"114.001",
 "objects":[
-{"id":"~cjlujoxf","type":"point","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4429998Z","status":1,"icol":4,"points":[
- [-5201,7571]
+{"id":"cjlujoxf","type":"point","ang":20,"server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4429998Z","otype":1,"status":1,"points":[
+ [-5194,7360]
 ]}
 ]}

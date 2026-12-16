@@ -1,8 +1,8 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"520.001",
 "objects":[
-{"id":"~xhxwqc2t","type":"line","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.326Z","status":1,"points":[
- [-647,8130],
- [-348,7489],
- [-346,7396]
+{"id":"xhxwqc2t","type":"line","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.326Z","otype":1,"status":1,"points":[
+ [-662,8078],
+ [-341,7447],
+ [-336,7354]
 ]}
 ]}

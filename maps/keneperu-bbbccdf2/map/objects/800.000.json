@@ -1,10 +1,10 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"800.000",
 "objects":[
-{"id":"~4okasvow","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.3799998Z","status":1,"tn":16,"text":"Scale 1:7500\r\nContour interval 5 m","points":[
- [-10506,10969],
- [-10506,10470],
- [-7323,10470],
- [-7323,11321],
- [-10506,11321]
+{"id":"4okasvow","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.3799998Z","otype":1,"status":1,"tn":16,"text":"Scale 1:7500\r\nContour interval 5 m","points":[
+ [-10614,10571],
+ [-10614,10059],
+ [-7430,10059],
+ [-7430,10871],
+ [-10614,10871]
 ]}
 ]}

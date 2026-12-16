@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"207.000",
 "objects":[
-{"id":"~7bio4zca","type":"point","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4120002Z","status":1,"points":[
- [-17633,4836]
+{"id":"7bio4zca","type":"point","ang":20,"server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4120002Z","otype":1,"status":1,"points":[
+ [-17523,4193]
 ]}
 ]}
