@@ -1,0 +1,24 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"780.004",
+"objects":[
+{"id":"~nz4dwp3k","type":"area","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4429998Z","status":1,"icol":4,"points":[
+ [438,10128],
+ [931,10726,"corner"],
+ [1422,10134,"corner"],
+ [1044,10134,"corner"],
+ [1044,9543,"corner"],
+ [1243,9365,"corner"],
+ [1243,10050,"corner"],
+ [1433,10050,"corner"],
+ [1433,8961,"corner"],
+ [1039,9296,"corner"],
+ [1039,8752,"corner"],
+ [836,8752,"corner"],
+ [836,9464,"corner"],
+ [622,9642,"corner"],
+ [622,8977,"corner"],
+ [432,8982,"corner"],
+ [432,10072,"corner"],
+ [830,9721,"corner"],
+ [830,10128]
+]}
+]}

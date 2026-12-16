@@ -1,0 +1,20 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"528.001",
+"objects":[
+{"id":"~ztvge4av","type":"area","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.322Z","status":1,"points":[
+ [-6448,823],
+ [-6396,752,"corner"],
+ [-6482,678,"corner"],
+ [-6495,711,"corner"],
+ [-6587,619],
+ [-6614,639,"corner"],
+ [-6680,580,"corner"],
+ [-6720,619]
+]},
+{"id":"~gx5gt5mb","type":"area","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.337Z","status":1,"points":[
+ [-1505,-579],
+ [-1293,-512,"corner"],
+ [-1057,-927,"corner"],
+ [-1360,-1044,"corner"],
+ [-1533,-584]
+]}
+]}

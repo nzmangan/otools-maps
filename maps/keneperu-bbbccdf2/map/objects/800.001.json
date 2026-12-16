@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"800.001",
+"objects":[
+{"id":"~cah4kan6","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.359Z","status":1,"tn":8,"text":"Kenepuru","points":[
+ [-2962,-2924],
+ [-2962,-3212],
+ [1292,-3212],
+ [1292,-1447],
+ [-2962,-1447]
+]}
+]}

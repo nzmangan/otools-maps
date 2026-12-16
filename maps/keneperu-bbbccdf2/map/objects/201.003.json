@@ -1,0 +1,8 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"201.003",
+"objects":[
+{"id":"~3bdzwk3s","type":"line","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.326Z","status":1,"icol":4,"points":[
+ [456,1419],
+ [506,1579],
+ [527,1727]
+]}
+]}

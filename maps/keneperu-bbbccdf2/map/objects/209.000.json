@@ -1,0 +1,12 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"209.000",
+"objects":[
+{"id":"~p27s4ezy","type":"point","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.331Z","status":1,"points":[
+ [-10701,3078]
+]},
+{"id":"~72luv5yd","type":"point","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.3350002Z","status":1,"points":[
+ [-3343,9230]
+]},
+{"id":"~fgpl76j2","type":"point","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4120002Z","status":1,"points":[
+ [-17281,4832]
+]}
+]}
