@@ -1,13 +1,13 @@
 {
   "map": "Gollan Stream",
   "mapId": "m9b27bf22484f4046b176833056a7df8f",
-  "version": 17,
+  "version": 18,
   "fileName": "Gollan-stream.ocd",
   "snapshot": null,
-  "note": "2 objects added, 15 removed, 23 reshaped, 9 changed in 8 symbols, most in Vehicle track, Index contour and Impassable cliff",
+  "note": "Index contour (102.000): 1 object reshaped; Road (503.000): 2 objects reshaped",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-15T11:43:21.6679091+00:00",
-  "sha256": "6be76069b85ac15ad69575dd9e397cfa01ad17fe0bcb307af2bd954c741d7001",
+  "uploaded": "2026-12-16T02:33:09.7778055+00:00",
+  "sha256": "c2b871710a93a0b095e4369e8107182a50fdd5d9e5acdab6ccda0e155bb9a510",
   "scale": 15000,
   "ocadVersion": 2018
 }
