@@ -1,9 +1,9 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"311.000",
 "objects":[
-{"id":"~3gyfoqij","type":"point","col":107,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.712Z","status":1,"icol":4,"points":[
+{"id":"~3gyfoqij","type":"point","col":107,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.712Z","status":1,"icol":4,"box":"-1153280,-1328384,-1112832,-1287936","points":[
  [-4426,-5110]
 ]},
-{"id":"~vsvt3xbf","type":"point","col":107,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.712Z","status":1,"icol":4,"points":[
+{"id":"~vsvt3xbf","type":"point","col":107,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.712Z","status":1,"icol":4,"box":"-1155584,-1356800,-1115136,-1316352","points":[
  [-4435,-5221]
 ]}
 ]}

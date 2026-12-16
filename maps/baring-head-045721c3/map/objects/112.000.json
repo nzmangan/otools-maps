@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"112.000",
 "objects":[
-{"id":"~3xeybcyv","type":"point","col":110,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.6969998Z","status":1,"icol":5,"points":[
+{"id":"~3xeybcyv","type":"point","col":110,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.6969998Z","status":1,"icol":5,"box":"-1445120,726272,-1407232,764160","points":[
  [-5571,2911]
 ]}
 ]}

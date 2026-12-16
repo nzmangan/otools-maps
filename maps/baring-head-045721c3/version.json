@@ -1,13 +1,13 @@
 {
   "map": "Baring Head",
   "mapId": "m045721c3e30e44b5a52b3c7ba069a692",
-  "version": 3,
+  "version": 4,
   "fileName": "Baring Head.ocd",
   "snapshot": null,
-  "note": "29 objects changed in Earth Bank; 3 symbols changed; template removed: baringheadlogo.jpg, scale and coordinates changed",
+  "note": "766 objects changed in 19 symbols, most in Form Line, Fence and Small Foothpath; 27 symbols added, 55 changed; colour Purple 50% for course planning added; colour Green 100% \u002B Black 40% (impassable vegetation) added",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T03:00:55.1797197+00:00",
-  "sha256": "93f9c0d0e7a41a1da1033f3f092fe8202baa8a3a88349bdab35aa9abb85b6d9d",
+  "uploaded": "2026-12-16T03:03:59.8905516+00:00",
+  "sha256": "8093e8fe6edc5cde48aa4dfd6b3bfe92a57c8174166d50ceea1fe8563a3bd8d7",
   "scale": 10000,
   "ocadVersion": 2018
 }
