@@ -1,0 +1,17 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"530.000",
+"objects":[
+{"id":"~3ngaecd5","type":"area","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"icol":5,"points":[
+ [12833,3738],
+ [12953,3725,"corner"],
+ [12929,3535,"corner"],
+ [12810,3548,"corner"],
+ [12833,3738]
+]},
+{"id":"~pz24t3tu","type":"area","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"icol":5,"points":[
+ [12846,3735],
+ [12958,3727,"corner"],
+ [12976,3985,"corner"],
+ [12863,3993,"corner"],
+ [12846,3735]
+]}
+]}

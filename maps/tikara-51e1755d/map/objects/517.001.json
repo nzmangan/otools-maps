@@ -1,0 +1,8 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"517.001",
+"objects":[
+{"id":"~jdzgwv3i","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"points":[
+ [3442,7598],
+ [3698,7694,"corner"],
+ [3890,7566]
+]}
+]}

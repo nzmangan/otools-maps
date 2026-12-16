@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"502.002",
+"objects":[
+{"id":"~t3zcybrh","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"icol":-1,"points":[
+ [2308,20538],
+ [22116,20534,"corner"],
+ [22121,-5106,"corner"],
+ [2309,-5106,"corner"],
+ [2308,20546]
+]}
+]}

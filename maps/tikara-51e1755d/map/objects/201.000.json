@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"201.000",
+"objects":[
+{"id":"~dgvwnzk6","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"points":[
+ [11730,15696],
+ [11786,15726]
+]},
+{"id":"~xxprjh2f","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"points":[
+ [11121,-1359],
+ [11196,-1185]
+]}
+]}

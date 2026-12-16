@@ -1,0 +1,8 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"401.001",
+"objects":[
+{"id":"~b3p75bt4","type":"area","col":9,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"icol":9,"points":[
+ [3378,17661],
+ [3930,17661,"corner"],
+ [3386,17285]
+]}
+]}

@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"511.000",
+"objects":[
+{"id":"~cvjarlpq","type":"point","ang":-900,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"points":[
+ [12257,4382]
+]},
+{"id":"~efvekzg3","type":"point","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"points":[
+ [12218,4021]
+]}
+]}

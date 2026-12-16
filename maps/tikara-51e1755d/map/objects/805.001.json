@@ -1,0 +1,81 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"805.001",
+"defaults":{"server":-1,"status":1},
+"objects":[
+{"id":"~frpcvqjm","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":24,"text":"Contours\r\nForm line\r\nKnoll, Pit\r\nDepression\r\nGully: large, small\r\nEarthbank\r\nCliff\r\nCairn\r\n","points":[
+ [4256,13745],
+ [4256,10380],
+ [6358,10380],
+ [6358,14027],
+ [4256,14027]
+]},
+{"id":"~odzftxhh","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":64,"text":"Sealed road\r\nUnsealed road\r\nVehicle track\r\nFoot track\r\nFence\r\nRuined fence\r\nMan-made object\r\nPower line\r\nStream\r\nWatercourse\r\nLinear marsh\r\nMarsh\r\nSingle tree\r\nThicket\r\nVegetation boundary\r\nPatches of stinging \r\nNetttles (Difficult to avoid)","points":[
+ [4255,10425],
+ [4255,3756],
+ [7343,3756],
+ [7343,10707],
+ [4255,10707]
+]},
+{"id":"~44zupgmb","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"Open/Rough open","points":[
+ [4253,17358],
+ [4253,17297],
+ [6313,17297],
+ [6313,17640],
+ [4253,17640]
+]},
+{"id":"~4cx37fo5","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"Semi-open","points":[
+ [4253,17014],
+ [4253,16953],
+ [5475,16953],
+ [5475,17296],
+ [4253,17296]
+]},
+{"id":"~6ixp2e4v","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"Forest - run","points":[
+ [4253,16634],
+ [4253,16573],
+ [5568,16573],
+ [5568,16916],
+ [4253,16916]
+]},
+{"id":"~qag3ijhz","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":16,"text":"Forest - slow run, poor visibility","points":[
+ [4253,16238],
+ [4253,16177],
+ [7903,16177],
+ [7903,16520],
+ [4253,16520]
+]},
+{"id":"~rppktuzr","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"Slow run, good visibility","points":[
+ [4253,15830],
+ [4253,15769],
+ [7058,15769],
+ [7058,16112],
+ [4253,16112]
+]},
+{"id":"~yopfl2vo","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","text":"Forest - walk, poor visibility","points":[
+ [4249,15398],
+ [4249,15337],
+ [7468,15337],
+ [7468,15680],
+ [4249,15680]
+]},
+{"id":"~i2l7qhms","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"Walk, good visibility","points":[
+ [4253,15018],
+ [4253,14957],
+ [6620,14957],
+ [6620,15300],
+ [4253,15300]
+]},
+{"id":"~pfsqkqtx","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"Fight","points":[
+ [4253,14654],
+ [4253,14593],
+ [4848,14593],
+ [4848,14936],
+ [4253,14936]
+]},
+{"id":"~e2gyzzoo","type":"text","made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","tn":8,"text":"OUT OF BOUNDS","points":[
+ [4249,14254],
+ [4249,14193],
+ [6490,14193],
+ [6490,14536],
+ [4249,14536]
+]}
+]}

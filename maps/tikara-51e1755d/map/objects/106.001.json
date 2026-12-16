@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"106.001",
+"objects":[
+{"id":"~z5iy37a4","type":"line","col":4,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"icol":4,"points":[
+ [3448,11741],
+ [3592,11741]
+]},
+{"id":"~annsychz","type":"line","col":4,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"icol":4,"points":[
+ [3688,11749],
+ [3888,11749]
+]}
+]}

@@ -1,0 +1,17 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"531.000",
+"objects":[
+{"id":"~jv7d4kaa","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"points":[
+ [11249,-2033],
+ [11382,-2049,"corner"],
+ [11365,-2168,"corner"],
+ [11233,-2151,"corner"],
+ [11249,-2033]
+]},
+{"id":"~4qvaftwr","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.818Z","status":1,"points":[
+ [11368,-1935],
+ [11367,-2023,"corner"],
+ [11522,-2025,"corner"],
+ [11521,-1935,"corner"],
+ [11368,-1935]
+]}
+]}

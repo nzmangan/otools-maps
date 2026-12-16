@@ -1,0 +1,26 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"102.001",
+"objects":[
+{"id":"~ox6n3yw2","type":"line","col":6,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"icol":6,"points":[
+ [3105,18663],
+ [8353,18655,"corner"],
+ [8353,14075,"corner"],
+ [7478,14076,"corner"],
+ [7498,3714,"corner"],
+ [3091,3724,"corner"],
+ [3113,18663]
+]},
+{"id":"~bzaji5yj","type":"line","col":6,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.896Z","status":1,"icol":6,"points":[
+ [13130,2148],
+ [17400,2158,"corner"],
+ [17400,-198,"corner"],
+ [13130,-198,"corner"],
+ [13130,2148]
+]},
+{"id":"~6hectvwm","type":"line","col":6,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.9230002Z","status":1,"icol":6,"points":[
+ [2338,-2594],
+ [9552,-2594,"corner"],
+ [9552,-5218,"corner"],
+ [2338,-5218,"corner"],
+ [2338,-2594]
+]}
+]}

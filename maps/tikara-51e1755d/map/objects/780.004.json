@@ -1,0 +1,24 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"780.004",
+"objects":[
+{"id":"~ea5a5zhk","type":"area","col":4,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.9230002Z","status":1,"icol":4,"points":[
+ [7976,10350],
+ [8722,11255,"corner"],
+ [9466,10359,"corner"],
+ [8894,10359,"corner"],
+ [8894,9464,"corner"],
+ [9197,9194,"corner"],
+ [9197,10232,"corner"],
+ [9484,10232,"corner"],
+ [9484,8582,"corner"],
+ [8887,9090,"corner"],
+ [8887,8265,"corner"],
+ [8579,8265,"corner"],
+ [8579,9344,"corner"],
+ [8254,9614,"corner"],
+ [8254,8606,"corner"],
+ [7967,8613,"corner"],
+ [7967,10265,"corner"],
+ [8570,9734,"corner"],
+ [8570,10349]
+]}
+]}

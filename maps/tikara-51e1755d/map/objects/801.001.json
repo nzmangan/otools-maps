@@ -1,0 +1,17 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"801.001",
+"objects":[
+{"id":"~ix37fxoz","type":"text","col":6,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.9230002Z","status":1,"icol":6,"tn":8,"text":"Scale 1:10000\r\nContours 5m","points":[
+ [2776,-3728],
+ [2776,-4991],
+ [8808,-4991],
+ [8808,-2462],
+ [2776,-2462]
+]},
+{"id":"~d7ujl6s5","type":"text","col":6,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.939Z","status":1,"icol":6,"tn":8,"text":"Tikara","points":[
+ [3328,19077],
+ [3328,18830],
+ [5959,18830],
+ [5959,20343],
+ [3328,20343]
+]}
+]}

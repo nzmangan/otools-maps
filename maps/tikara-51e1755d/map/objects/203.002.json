@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"203.002",
+"objects":[
+{"id":"~lb7gqt3l","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"points":[
+ [3448,11389],
+ [3576,11389]
+]},
+{"id":"~z5i3bjqp","type":"line","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"points":[
+ [3632,11333],
+ [3720,11341]
+]}
+]}

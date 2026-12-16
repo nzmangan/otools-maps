@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"802.002",
+"objects":[
+{"id":"~vwdpqjk6","type":"text","server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.896Z","status":1,"tn":64,"text":"Base Map: Porirua City Council\r\nFieldwork: Malcolm Ingham and Dick Dinsdale\r\n(2003), Malcolm Ingham (2005)\r\nOCAD Cartography: Malcolm Ingham\r\nCopyright: Wellington O.C., May 2005\r\n\r\nLandowners: M. Best, B. McCallum,\r\n Wellington Regional Council.","points":[
+ [13255,1691],
+ [13255,-133],
+ [17324,-133],
+ [17324,1902],
+ [13255,1902]
+]}
+]}

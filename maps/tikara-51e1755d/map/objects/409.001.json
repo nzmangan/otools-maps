@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"409.001",
+"objects":[
+{"id":"~byyjwtis","type":"area","col":6,"server":-1,"made":"2024-02-23T15:29:56.757Z","changed":"2024-02-23T15:29:56.834Z","status":1,"icol":6,"points":[
+ [3394,15293],
+ [3930,15293,"corner"],
+ [3930,14917,"corner"],
+ [3394,14917,"corner"],
+ [3394,15293]
+]}
+]}
