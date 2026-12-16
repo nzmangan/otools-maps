@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"513.100",
+"objects":[
+{"id":"~oig2hfpg","type":"line","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.711Z","status":1,"icol":2,"points":[
+ [-5038,8801],
+ [-5028,8693]
+]},
+{"id":"~rgn4cydb","type":"line","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.711Z","status":1,"icol":2,"points":[
+ [-5028,8693],
+ [-5015,8569]
+]}
+]}

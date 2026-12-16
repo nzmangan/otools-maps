@@ -1,0 +1,15 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"419.000",
+"objects":[
+{"id":"~qkez2uug","type":"point","col":113,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.633Z","status":1,"icol":-1,"points":[
+ [-517,9569]
+]},
+{"id":"~4ihyknvu","type":"point","col":113,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.649Z","status":1,"icol":-1,"points":[
+ [-235,3820]
+]},
+{"id":"~c4wt7z65","type":"point","col":113,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.649Z","status":1,"icol":-1,"points":[
+ [-1322,4511]
+]},
+{"id":"~c7fzql7y","type":"point","col":113,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.665Z","status":1,"icol":-1,"points":[
+ [-2720,4735]
+]}
+]}

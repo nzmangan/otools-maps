@@ -1,0 +1,59 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"902.000",
+"objects":[
+{"id":"~lrdinttn","type":"text","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.812Z","status":1,"icol":5,"tn":8,"text":"    Old\r\n  Pump\r\n  Shed","points":[
+ [925,757],
+ [925,10],
+ [1805,10],
+ [1805,1155],
+ [925,1155]
+]},
+{"id":"~ilrfmq5b","type":"text","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.812Z","status":1,"icol":5,"tn":8,"text":"Khyber \r\n  Pass","points":[
+ [4359,-2561],
+ [4359,-2970],
+ [5307,-2970],
+ [5307,-2163],
+ [4359,-2163]
+]},
+{"id":"~sqvhakw2","type":"text","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.812Z","status":1,"icol":5,"tn":8,"text":"Para\r\n Trig","points":[
+ [2295,-4163],
+ [2295,-4572],
+ [2828,-4572],
+ [2828,-3765],
+ [2295,-3765]
+]},
+{"id":"~gvwtpbf2","type":"text","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.812Z","status":1,"icol":5,"tn":8,"text":"WWII Bunkers","points":[
+ [2127,-3863],
+ [2127,-3934],
+ [3868,-3934],
+ [3868,-3465],
+ [2127,-3465]
+]},
+{"id":"~fhfi2myu","type":"text","col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.812Z","status":1,"icol":5,"tn":8,"text":"Baring Head","points":[
+ [-6588,-11915],
+ [-6588,-11986],
+ [-5056,-11986],
+ [-5056,-11517],
+ [-6588,-11517]
+]},
+{"id":"~ta3774jt","type":"text","ang":-171,"col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.812Z","status":1,"icol":5,"tn":8,"text":"Wainuiomata River","points":[
+ [7282,-4631],
+ [7261,-4699],
+ [9496,-5387],
+ [9634,-4939],
+ [7399,-4251]
+]},
+{"id":"~ujiw5om4","type":"text","ang":4,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.853Z","status":1,"icol":5,"tn":24,"text":"River mouth and estuary subject \r\nto tides and seasonal variation","points":[
+ [3076,-11670],
+ [3078,-12079],
+ [7163,-12051],
+ [7157,-11244],
+ [3073,-11273]
+]},
+{"id":"~kp6qrp54","type":"text","ang":-1,"col":101,"server":-1,"made":"2020-10-01T15:04:08.610Z","changed":"2025-01-06T16:50:06.912Z","status":1,"icol":5,"tn":8,"text":"Fitzroy Bay","points":[
+ [-8368,13092],
+ [-8369,13021],
+ [-7020,13018],
+ [-7019,13487],
+ [-8368,13490]
+]}
+]}
