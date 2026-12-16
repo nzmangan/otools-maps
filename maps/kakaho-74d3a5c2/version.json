@@ -1,13 +1,13 @@
 {
   "map": "Kakaho",
   "mapId": "m74d3a5c2e1ec46bdaddd49cb14174eaa",
-  "version": 1,
+  "version": 2,
   "fileName": "Kakaho - 2005-11-20.ocd",
   "snapshot": null,
-  "note": "Initial version at time of upload",
-  "uploadedBy": "Deleted user",
-  "uploaded": "2026-11-30T02:14:40.6685139+00:00",
-  "sha256": "79a4d224127bebcc20264cadb52948cfb5cba051e23344bbfdfdd2bd3e4569e2",
-  "scale": null,
+  "note": "Geo reference: placed on the web map",
+  "uploadedBy": "nzmangan",
+  "uploaded": "2026-12-16T11:24:26.9020744+00:00",
+  "sha256": "2be092a77b5e7c32fdf0e92c2769ceb0e5e6a5090836a278c6e74dea9e8b9c25",
+  "scale": 10000,
   "ocadVersion": 2018
 }
