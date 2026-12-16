@@ -1,26 +1,5 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"802.000",
 "objects":[
-{"id":"v66pem2s","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4120002Z","otype":1,"status":1,"tn":72,"text":"Contour, form line\r\nDepression\r\nKnoll\r\nEarth bank\r\nUncrossable cliff\r\nCrossable cliff\r\nBoulder, boulder cluster\r\nSingle tree, stump/log\r\nStream, linear marsh\r\nPond, water hole\r\nRoad\r\nVehicle track\r\nPath\r\nBuilding\r\nRuin\r\nMan-made object\r\nGrave\r\nUncrossable fence\r\nCrossable fence\r\n\r\n","points":[
- [-16903,6150],
- [-16903,-694],
- [-14179,-694],
- [-14179,6390],
- [-16903,6390]
-]},
-{"id":"blafhwya","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.418Z","otype":1,"status":1,"tn":24,"text":"Run\r\nSlow run\r\nWalk\r\nFight\r\nOpen\r\nRough open\r\nSemi-open\r\nRough semi-open\r\n","points":[
- [-17002,9652],
- [-17002,6872],
- [-15003,6872],
- [-15003,9892],
- [-17002,9892]
-]},
-{"id":"mdk3kfhh","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4200002Z","otype":1,"status":1,"tn":8,"text":"OUT OF BOUNDS","points":[
- [-16884,6743],
- [-16884,6672],
- [-14642,6672],
- [-14642,6983],
- [-16884,6983]
-]},
 {"id":"km6yr3ev","type":"text","server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.4429998Z","otype":1,"status":1,"tn":72,"text":"Base map: Porirua City Council\r\nFieldwork: Steve Holden, Rita Homes\r\nCartography: Steve Holden, Malcolm Ingham\r\n\r\nThis map covers private property. Possession\r\nof this map does not give right of access.\r\nLast update July 2008\r\nCopyright: Wellington Orienteering Club, May 2004","points":[
  [-17520,-1323],
  [-17520,-3764],

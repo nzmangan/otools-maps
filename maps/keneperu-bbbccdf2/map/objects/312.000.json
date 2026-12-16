@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"312.000",
 "objects":[
-{"id":"vr4hnntn","type":"point","ang":20,"server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.331Z","otype":1,"status":1,"points":[
+{"id":"vr4hnntn","type":"point","ang":20,"server":-1,"made":"2021-02-14T13:16:13.1329998Z","changed":"2021-02-14T13:16:13.331Z","otype":1,"status":1,"box":"-2725376,667648,-2714624,678400","points":[
  [-10625,2629]
 ]}
 ]}

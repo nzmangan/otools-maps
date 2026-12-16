@@ -1,13 +1,13 @@
 {
   "map": "Keneperu",
   "mapId": "mbbbccdf293d64ade8f90f96d259a7fbf",
-  "version": 3,
+  "version": 4,
   "fileName": "Kenepuru - 2010-11-15.ocd",
   "snapshot": null,
-  "note": "4 objects added, 4 removed, 1044 moved, 1902 reshaped in 75 symbols, most in Special vegetation feature, Building and Special man-made feature; symbol Impassable earthbank: extent 80 \u2192 81, endLength 6 \u2192 7, minSym 0 \u2192 1; symbol Impassable cliff: extent 74 \u2192 75, endLength 6 \u2192 7, minSym 0 \u2192 1",
+  "note": "168 objects added, 427 removed, 693 reshaped, 310 changed in 59 symbols, most in Open land, Distinct vegetation boundary and Building; 2 symbols added, 150 changed; 3 colours added; scale and coordinates changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-16T09:03:58.7061166+00:00",
-  "sha256": "52fbf32d919996748702d2a7f14d31faf3a5520b396c1973c369a61d6a84b041",
+  "uploaded": "2026-12-16T10:23:24.9455936+00:00",
+  "sha256": "519261d691ead46f0784b696030d95f7c79bc71db52f76329a6ce90c17578360",
   "scale": 10000,
   "ocadVersion": 2018
 }
