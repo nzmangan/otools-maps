@@ -1,10 +1,10 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"901.000",
 "objects":[
-{"id":"~vxxtl62f","type":"text","server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.316Z","status":1,"tn":16,"text":"Scale 1:4000\r\nContour interval 2.5 m","points":[
- [-494,-8604],
- [-494,-9401],
- [5462,-9401],
- [5462,-8027],
- [-494,-8027]
+{"id":"dfpxgicz","type":"text","ang":35,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.316Z","otype":1,"status":1,"tn":16,"text":"Scale 1:4000\r\nContour interval 2.5 m","points":[
+ [-27,-8306],
+ [23,-9123],
+ [5971,-8759],
+ [5892,-7463],
+ [-56,-7827]
 ]}
 ]}

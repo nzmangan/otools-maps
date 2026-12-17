@@ -1,10 +1,10 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"900.000",
 "objects":[
-{"id":"~pjlrnk26","type":"text","server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.307Z","status":1,"tn":8,"text":"Waitarere Beach","points":[
- [-524,-7852],
- [-524,-8031],
- [6079,-8031],
- [6079,-6986],
- [-524,-6986]
+{"id":"enkoc473","type":"text","ang":35,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.307Z","otype":1,"status":1,"tn":8,"text":"Waitarere Beach","points":[
+ [-99,-7550],
+ [-86,-7761],
+ [6506,-7358],
+ [6449,-6429],
+ [-143,-6832]
 ]}
 ]}

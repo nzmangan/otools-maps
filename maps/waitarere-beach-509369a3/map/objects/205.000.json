@@ -1,21 +1,21 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"205.000",
 "objects":[
-{"id":"~zc56mccm","type":"point","ang":-620,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.266Z","status":1,"points":[
- [-7115,3788]
+{"id":"te2txyib","type":"point","ang":-585,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.266Z","otype":1,"status":1,"points":[
+ [-7459,3761]
 ]},
-{"id":"~rbp24hsb","type":"point","ang":960,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.266Z","status":1,"points":[
- [-5336,3776]
+{"id":"wzruqmnq","type":"point","ang":995,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.266Z","otype":1,"status":1,"points":[
+ [-5651,3858]
 ]},
-{"id":"~72zy273r","type":"point","ang":-1140,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2690002Z","status":1,"points":[
- [-9283,3778]
+{"id":"pgt3k32i","type":"point","ang":-1105,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2690002Z","otype":1,"status":1,"points":[
+ [-9659,3619]
 ]},
-{"id":"~h5tnuslt","type":"point","ang":1060,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2690002Z","status":1,"points":[
- [-7924,3597]
+{"id":"qzg5hgv6","type":"point","ang":1095,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2690002Z","otype":1,"status":1,"points":[
+ [-8269,3519]
 ]},
-{"id":"~abyh5d6n","type":"point","ang":704,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.272Z","status":1,"points":[
- [-10471,4267]
+{"id":"xf2qv6dk","type":"point","ang":739,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.272Z","otype":1,"status":1,"points":[
+ [-10894,4039]
 ]},
-{"id":"~elpu5quo","type":"point","ang":781,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.279Z","status":1,"points":[
- [-13511,-5182]
+{"id":"ylsooohv","type":"point","ang":816,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.279Z","otype":1,"status":1,"points":[
+ [-13443,-5653]
 ]}
 ]}

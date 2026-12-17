@@ -1,58 +1,58 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"112.000",
-"defaults":{"col":4,"server":-1,"status":1,"icol":4},
+"defaults":{"col":4,"server":-1,"otype":1,"status":1,"icol":4},
 "objects":[
-{"id":"~45xtwtek","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.199Z","points":[
- [-431,-2091]
+{"id":"wlhcqhg6","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.199Z","points":[
+ [-333,-1749]
 ]},
-{"id":"~65rju2ur","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.199Z","points":[
- [-327,-2261]
+{"id":"l3cquzsb","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.199Z","points":[
+ [-218,-1914]
 ]},
-{"id":"~a4cqf4hy","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.218Z","points":[
- [1576,2306]
+{"id":"ov6ibnmn","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.218Z","points":[
+ [1454,2798]
 ]},
-{"id":"~lghmonys","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.218Z","points":[
- [-719,4244]
+{"id":"6lhwugmp","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.218Z","points":[
+ [-987,4608]
 ]},
-{"id":"~47cfrb4x","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.256Z","points":[
- [-1426,-5019]
+{"id":"z3c4fxzr","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.256Z","points":[
+ [-1177,-4755]
 ]},
-{"id":"~rupavj3c","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.257Z","points":[
- [-2375,-4492]
+{"id":"larocpdj","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.257Z","points":[
+ [-2171,-4282]
 ]},
-{"id":"~6y5olcn5","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.265Z","points":[
- [-11209,-5263]
+{"id":"sqfh636z","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.265Z","points":[
+ [-11101,-5594]
 ]},
-{"id":"~hzkxeelk","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.265Z","points":[
- [-11360,-5595]
+{"id":"ilz3ipvb","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.265Z","points":[
+ [-11234,-5938]
 ]},
-{"id":"~i54vnep3","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.274Z","points":[
- [-10411,4020]
+{"id":"ba4clrdh","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.274Z","points":[
+ [-10819,3794]
 ]},
-{"id":"~rlhw76b7","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.274Z","points":[
- [-11596,2269]
+{"id":"jiq26qqh","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.274Z","points":[
+ [-11922,1961]
 ]},
-{"id":"~zvjl6rr6","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.279Z","points":[
- [-11166,-5041]
+{"id":"rzbm4qs6","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.279Z","points":[
+ [-11069,-5369]
 ]},
-{"id":"~rsvkdtsm","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2800002Z","points":[
- [-12345,-6826]
+{"id":"syiisu6o","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2800002Z","points":[
+ [-12164,-7237]
 ]},
-{"id":"~g7m5hl73","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2800002Z","points":[
- [-12261,-7021]
+{"id":"36mpwgkt","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2800002Z","points":[
+ [-12068,-7428]
 ]},
-{"id":"~522l57bd","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2919998Z","points":[
- [-11450,-5154]
+{"id":"clw2tkoy","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2919998Z","points":[
+ [-11351,-5500]
 ]},
-{"id":"~buifnkyl","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.293Z","points":[
- [-12322,-3899]
+{"id":"hls3dcjq","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.293Z","points":[
+ [-12308,-4291]
 ]},
-{"id":"~3cquqat7","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.294Z","points":[
- [-12688,-2643]
+{"id":"fy2ru23d","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.294Z","points":[
+ [-12751,-3048]
 ]},
-{"id":"~76xdhq3v","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.295Z","points":[
- [-12848,1803]
+{"id":"s4kgnr74","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.295Z","points":[
+ [-13168,1417]
 ]},
-{"id":"~is3np7vd","type":"point","made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.295Z","points":[
- [-12268,2570]
+{"id":"awak4ueh","type":"point","ang":35,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.295Z","points":[
+ [-12623,2222]
 ]}
 ]}

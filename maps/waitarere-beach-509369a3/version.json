@@ -1,13 +1,13 @@
 {
   "map": "Waitarere Beach",
   "mapId": "m509369a33756494ead07b577bb504d1d",
-  "version": 2,
+  "version": 3,
   "fileName": "Waitarere Beach - 2011-01-01.ocd",
   "snapshot": null,
-  "note": "Geo reference: placed on the web map",
+  "note": "3136 objects added, 3136 removed in 65 symbols, most in Step or edge of paved areas, Builing outline (not passable) and Building inside (not passable); 3 settings changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-17T10:31:17.3561003+00:00",
-  "sha256": "a73d2ae023fd7c6959582ff94bba96d97cef907dff2aadd365a141ccadbb100b",
+  "uploaded": "2026-12-17T11:38:39.2540843+00:00",
+  "sha256": "2be46f274ad7d634130576abf532b8652c3e1aeb6b67ae14a717bed28bbe8725",
   "scale": 5000,
   "ocadVersion": 2018
 }
