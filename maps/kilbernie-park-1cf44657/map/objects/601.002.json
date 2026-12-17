@@ -1,11 +1,11 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"601.002",
 "objects":[
 {"id":"oye5cg6s","type":"line","col":2,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.977Z","otype":1,"status":1,"icol":2,"points":[
- [259577,-83550],
- [259550,-70903]
+ [261443,-79114],
+ [261173,-66447]
 ]},
 {"id":"iei3nphm","type":"line","col":2,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.977Z","otype":1,"status":1,"icol":2,"points":[
- [254557,-79893],
- [254533,-69257]
+ [256345,-75548],
+ [256116,-64895]
 ]}
 ]}
