@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"419.000",
 "objects":[
-{"id":"~qwxvkue2","type":"point","col":6,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.936Z","status":1,"icol":6,"points":[
- [78594,-23762]
+{"id":"qwxvkue2","type":"point","ang":1,"col":6,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.936Z","otype":1,"status":1,"icol":6,"points":[
+ [78594,-23756]
 ]}
 ]}

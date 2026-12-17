@@ -1,17 +1,17 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"524.006",
 "objects":[
-{"id":"~4tuoaof6","type":"line","server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.930Z","status":1,"points":[
- [76022,-21599,"corner"],
- [76034,-21716]
+{"id":"4tuoaof6","type":"line","server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.930Z","otype":1,"status":1,"points":[
+ [76011,-21593,"corner"],
+ [76023,-21711]
 ]},
-{"id":"~bxczolsb","type":"line","server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.9349998Z","status":1,"points":[
- [77426,-23613],
- [77447,-23597,"corner"],
- [77398,-23550]
+{"id":"bxczolsb","type":"line","server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.9349998Z","otype":1,"status":1,"points":[
+ [77423,-23609],
+ [77444,-23593,"corner"],
+ [77395,-23546]
 ]},
-{"id":"~am43jyxp","type":"line","server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.937Z","status":1,"points":[
- [77853,-24409],
- [77903,-24359,"corner"],
- [77854,-24309]
+{"id":"am43jyxp","type":"line","server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.937Z","otype":1,"status":1,"points":[
+ [77853,-24406],
+ [77903,-24356,"corner"],
+ [77854,-24306]
 ]}
 ]}

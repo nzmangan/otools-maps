@@ -1,11 +1,11 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"601.002",
 "objects":[
-{"id":"~oye5cg6s","type":"line","col":2,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.977Z","status":1,"icol":2,"points":[
- [77872,-25066],
- [77872,-21282]
+{"id":"oye5cg6s","type":"line","col":2,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.977Z","otype":1,"status":1,"icol":2,"points":[
+ [77873,-25065],
+ [77865,-21271]
 ]},
-{"id":"~iei3nphm","type":"line","col":2,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.977Z","status":1,"icol":2,"points":[
- [76372,-23968],
- [76372,-20786]
+{"id":"iei3nphm","type":"line","col":2,"server":-1,"made":"2020-09-30T13:39:46.804Z","changed":"2020-09-30T13:39:46.977Z","otype":1,"status":1,"icol":2,"points":[
+ [76367,-23968],
+ [76360,-20777]
 ]}
 ]}
