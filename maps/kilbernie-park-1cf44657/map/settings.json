@@ -6,7 +6,7 @@
 {"type":24,"values":["C:\\Documents and Settings\\bteahan\\My Documents\\My Maps\\Winter Classic\\2011 Winter Classic Auld Lang Syne\\Courses\\3cliffs.ocd"]},
 {"type":1030,"values":["","x784.582930","y-234.804063","z64.000000","v0","m50","t50","b50","c50","h0","k0","p0","d0","i0","l0"]},
 {"type":12,"values":["","x769.980000","y-236.830000","z2.516660"]},
-{"type":1039,"values":["","m10000","g500","r1","x1744000","y5430000","a23.50000000","d500"]},
+{"type":1039,"values":["","m3000","g500","r1","x1744000","y5430000","a24.5","d500","i19000","e2193"]},
 {"type":13,"values":["contour5m","n1"]},
 {"type":13,"values":["building_footpr","n2"]},
 {"type":13,"values":["RoadCarriageway","n3"]},

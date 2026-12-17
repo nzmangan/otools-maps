@@ -1,13 +1,15 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"418.000",
 "type":"point",
-"extent":24,
-"filePos":93912,
-"nColors":1,
-"colors":[6],
-"description":"Prominent tree",
+"flags":1,
+"extent":40,
+"filePos":663504,
+"nColors":2,
+"colors":[214,211],
+"description":"Prominent bush or small tree",
 "elements":[
-{"group":"elements","type":"circle","color":6,"width":10,"diameter":39,"points":[[0,0]]}
+{"group":"elements","type":"dot","color":214,"diameter":80,"points":[[0,0]]},
+{"group":"elements","type":"dot","color":211,"diameter":20,"points":[[0,0]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -17,14 +19,14 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c48487c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c487c7c487c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c487c7c487c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7b48487c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c62627c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c6229292929627c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c2e292929292e7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c62292948482929627c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c62292948482929627c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c2929292929297c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c6229292929627c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c62627c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -33,5 +35,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":800,"bytes":[]}
+"rest":{"length":800,"bytes":[[668,"05"]]}
 }

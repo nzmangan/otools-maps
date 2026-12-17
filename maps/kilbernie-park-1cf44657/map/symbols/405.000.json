@@ -1,13 +1,12 @@
 {"format":"otools-map","version":2,"kind":"symbol",
-"symbol":"539.000",
-"type":"point",
-"extent":21,
-"filePos":108744,
+"symbol":"405.000",
+"type":"area",
+"filePos":716680,
 "nColors":1,
-"description":"Prominent man-made feature",
-"elements":[
-{"group":"elements","type":"circle","color":0,"width":8,"diameter":35,"flags":98,"points":[[0,0]]}
-],
+"colors":[220],
+"description":"Forest",
+"fillColor":220,
+"fillOn":1,
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -18,10 +17,10 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c3e3e7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c3e5d5d3e7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c3e5d5d3e7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c3e3e7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -32,5 +31,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":800,"bytes":[]}
+"rest":{"length":832,"bytes":[[668,"05"]]}
 }

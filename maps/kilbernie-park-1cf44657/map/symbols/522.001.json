@@ -1,18 +1,14 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"522.001",
 "type":"line",
-"tool":6,
+"tool":1,
 "extent":5,
 "filePos":130584,
 "nColors":1,
-"description":"Passable fence - no tag",
+"colors":[212],
+"description":"Canopy, outline",
+"lineColor":212,
 "lineWidth":10,
-"mainLength":188,
-"endLength":94,
-"dblFillColor":17,
-"dblLeftColor":17,
-"dblRightColor":17,
-"frColor":17,
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -37,5 +33,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":872,"bytes":[[852,"01"]]}
+"rest":{"length":872,"bytes":[[668,"06"]]}
 }

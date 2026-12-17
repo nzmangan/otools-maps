@@ -1,13 +1,11 @@
 {"format":"otools-map","version":2,"kind":"symbol",
 "symbol":"401.000",
 "type":"area",
-"tool":1,
 "filePos":71864,
 "nColors":1,
-"colors":[9],
+"colors":[217],
 "description":"Open land",
-"fillColor":9,
-"hatchColor":15,
+"fillColor":217,
 "fillOn":1,
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -33,5 +31,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":832,"bytes":[]}
+"rest":{"length":832,"bytes":[[668,"05"]]}
 }

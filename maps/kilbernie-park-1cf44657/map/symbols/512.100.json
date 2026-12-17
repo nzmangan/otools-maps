@@ -1,13 +1,17 @@
 {"format":"otools-map","version":2,"kind":"symbol",
-"symbol":"80.000",
-"type":"point",
-"extent":31,
-"filePos":109568,
+"symbol":"512.100",
+"type":"line",
+"tool":1,
+"extent":61,
+"filePos":761472,
 "nColors":1,
-"description":"Prominent man-made feature",
+"colors":[212],
+"description":"Bridge or tunnel entrance",
+"mainLength":70,
+"endLength":35,
+"nPrimSym":1,
 "elements":[
-{"group":"elements","type":"line","color":0,"width":7,"points":[[-20,-20],[18,18]]},
-{"group":"elements","type":"line","color":0,"width":7,"points":[[-20,18],[18,-20]]}
+{"group":"prim","type":"area","color":212,"points":[[-35,0],[35,0],[0,-61]]}
 ],
 "icon":[
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -18,11 +22,11 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
+"5d7c7c3e7c7c7c3e7c7c5d5d7c7c3e7c7c7c3e7c7c5d",
+"1f7c5d003e7c3e005d7c1f1f7c5d003e7c3e005d7c1f",
+"005d0000005d00001f3e00003e1f00005d0000005d00",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c3e7c7c5d7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c1f3e7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c7c3e3e7c7c7c7c7c7c7c7c7c7c",
-"7c7c7c7c7c7c7c7c7c5d7c7c5d7c7c7c7c7c7c7c7c7c",
+"7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
@@ -33,5 +37,5 @@
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c",
 "7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c7c"
 ],
-"rest":{"length":800,"bytes":[]}
+"rest":{"length":872,"bytes":[[668,"06"]]}
 }
