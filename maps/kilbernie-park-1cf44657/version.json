@@ -1,12 +1,12 @@
 {
   "map": "Kilbernie Park",
   "mapId": "m1cf44657a6b241cea7b07773506af599",
-  "version": 4,
+  "version": 5,
   "fileName": "Kilbirnie Park -2013-07-29.ocd",
   "snapshot": null,
   "note": "47 objects added, 61 removed, 22 moved, 441 reshaped in 38 symbols, most in Step or edge of paved areas, Paved area (urban) and WCC Roadway; 171 symbols added, 2 removed, 30 changed; 14 colours added; scale and coordinates changed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-17T09:20:39.679964+00:00",
+  "uploaded": "2026-12-17T09:20:46.8297936+00:00",
   "sha256": "b77f240a539ccc66eb4255b6695a5cac73cdccf46387c17c7fb4d6f95672e838",
   "scale": 3000,
   "ocadVersion": 2018
