@@ -1,13 +1,13 @@
 {
   "map": "Kilbernie Park",
   "mapId": "m1cf44657a6b241cea7b07773506af599",
-  "version": 6,
+  "version": 7,
   "fileName": "Kilbirnie Park -2013-07-29.ocd",
   "snapshot": null,
-  "note": "72 objects moved, 438 reshaped in 36 symbols, most in Step or edge of paved areas, WCC Roadway and Paved area (urban); template added: LINZ aerial wellington_2025_0.075m 0.099m.jpg",
+  "note": "Paved area, heavy traffic (501.020): 1 object added; Paved area (urban) (529.000): 1 object removed, 2 reshaped; WCC Roadway (530.004): 65 objects removed",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-17T09:42:28.6657084+00:00",
-  "sha256": "fc9ca89e19ed39e21c4efe799faf6697f94b6d63bdec0ececc944bcccd16f9bf",
+  "uploaded": "2026-12-17T09:48:30.4619047+00:00",
+  "sha256": "beca5c3c1fbbf53ed0d7996e7895c15461037db766fd7dc480daa912b38ffc1f",
   "scale": 3000,
   "ocadVersion": 2018
 }
