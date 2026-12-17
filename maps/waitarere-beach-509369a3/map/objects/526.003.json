@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"526.003",
+"objects":[
+{"id":"~z6obehsi","type":"point","col":9,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.301Z","status":1,"points":[
+ [3139,-5438]
+]},
+{"id":"~ym4fhcfs","type":"point","server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.301Z","status":1,"points":[
+ [3145,-5306]
+]}
+]}

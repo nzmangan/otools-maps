@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"304.001",
+"objects":[
+{"id":"~gojogqfz","type":"area","col":2,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.206Z","status":1,"icol":2,"points":[
+ [4024,-4785],
+ [4167,-4743,"corner"],
+ [4190,-4825,"corner"],
+ [4049,-4868,"corner"],
+ [4024,-4785]
+]}
+]}

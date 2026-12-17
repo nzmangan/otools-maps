@@ -1,0 +1,27 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"113.000",
+"objects":[
+{"id":"~ozyywvpo","type":"point","ang":160,"col":4,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.256Z","status":1,"icol":-1,"points":[
+ [-207,-4679]
+]},
+{"id":"~m73wqvwl","type":"point","ang":1002,"col":4,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.279Z","status":1,"icol":-1,"points":[
+ [-11701,-5511]
+]},
+{"id":"~iiu5mefi","type":"point","ang":-1043,"col":4,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.293Z","status":1,"icol":-1,"points":[
+ [-12443,-4263]
+]},
+{"id":"~q7xszn7b","type":"point","ang":1166,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.294Z","status":1,"icol":-1,"points":[
+ [-13034,-826]
+]},
+{"id":"~7ethjq2o","type":"point","ang":169,"col":4,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.297Z","status":1,"icol":-1,"points":[
+ [-12668,-10232]
+]},
+{"id":"~jtfxihit","type":"point","ang":83,"col":4,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.2990002Z","status":1,"icol":-1,"points":[
+ [-3381,-7121]
+]},
+{"id":"~xoxh36su","type":"point","ang":14,"col":9,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.3029998Z","status":1,"icol":-1,"points":[
+ [-3412,-7427]
+]},
+{"id":"~52hwfhiw","type":"point","ang":30,"col":21,"server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.305Z","status":1,"icol":-1,"points":[
+ [-11974,-2107]
+]}
+]}

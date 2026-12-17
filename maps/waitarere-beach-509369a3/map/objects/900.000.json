@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"900.000",
+"objects":[
+{"id":"~pjlrnk26","type":"text","server":-1,"made":"2024-02-23T14:49:02.172Z","changed":"2024-02-23T14:49:02.307Z","status":1,"tn":8,"text":"Waitarere Beach","points":[
+ [-524,-7852],
+ [-524,-8031],
+ [6079,-8031],
+ [6079,-6986],
+ [-524,-6986]
+]}
+]}
