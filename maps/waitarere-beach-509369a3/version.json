@@ -1,13 +1,13 @@
 {
   "map": "Waitarere Beach",
   "mapId": "m509369a33756494ead07b577bb504d1d",
-  "version": 1,
+  "version": 2,
   "fileName": "Waitarere Beach - 2011-01-01.ocd",
   "snapshot": null,
-  "note": "Imported from z-waiterere-beach",
-  "uploadedBy": "Deleted user",
-  "uploaded": "2026-11-30T05:22:55.1023313+00:00",
-  "sha256": "b530016bbc52a8758cf80c01fe865507081ee1925cb6d1bb140d1e4c97f28c9d",
-  "scale": null,
+  "note": "Geo reference: placed on the web map",
+  "uploadedBy": "nzmangan",
+  "uploaded": "2026-12-17T10:31:17.3561003+00:00",
+  "sha256": "a73d2ae023fd7c6959582ff94bba96d97cef907dff2aadd365a141ccadbb100b",
+  "scale": 5000,
   "ocadVersion": 2018
 }
