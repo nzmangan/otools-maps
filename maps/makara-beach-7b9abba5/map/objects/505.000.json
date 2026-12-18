@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"505.000",
+"objects":[
+{"id":"~k4ydrv5b","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.151Z","changed":"2026-12-18T05:29:43.151Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+ [-11634,1927],
+ [-11583,1944],
+ [-11380,2058],
+ [-11040,2251],
+ [-10747,2430],
+ [-10493,2538]
+]}
+]}
