@@ -68,7 +68,7 @@
  [3316,-1005],
  [3314,-1080]
 ]},
-{"id":"sckrwouf","type":"area","col":5,"server":-1,"made":"2026-12-19T05:58:29.336Z","changed":"2026-12-19T05:58:29.336Z","otype":1,"status":1,"icol":5,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo: water, 6,061 m² / From the aerial photo: rough open land, 3,392 m² / From the aerial photo: water, 6,581 m² / From the aerial photo: paved, 29,312 m²","points":[
+{"id":"sckrwouf","type":"area","col":5,"server":-1,"made":"2026-12-19T05:58:29.336Z","changed":"2026-12-19T05:58:29.336Z","otype":1,"status":1,"icol":5,"tags":"aerial photo;check in field","note":"From the aerial photo: water, 6,061 m² / From the aerial photo: rough open land, 3,392 m² / From the aerial photo: water, 6,581 m² / From the aerial photo: paved, 29,312 m²","points":[
  [-8236,2725],
  [-8237,2718],
  [-8234,2708],

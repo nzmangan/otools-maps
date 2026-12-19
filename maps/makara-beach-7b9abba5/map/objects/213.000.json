@@ -1,6 +1,6 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"213.000",
 "objects":[
-{"id":"sjrq4kll","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 8,163 m²","points":[
+{"id":"sjrq4kll","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 8,163 m²","points":[
  [-5417,-1826],
  [-5405,-1819],
  [-5382,-1830],
@@ -551,7 +551,7 @@
  [-5496,-1883],
  [-5426,-1839]
 ]},
-{"id":"ibapb4pt","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 3,520 m²","points":[
+{"id":"ibapb4pt","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 3,520 m²","points":[
  [-4866,-2216],
  [-4860,-2210],
  [-4847,-2219],
@@ -842,7 +842,7 @@
  [-4911,-2270],
  [-4881,-2242]
 ]},
-{"id":"7ivukx67","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 2,549 m²","points":[
+{"id":"7ivukx67","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 2,549 m²","points":[
  [-4684,-1048],
  [-4651,-1037],
  [-4619,-1040],
@@ -1030,7 +1030,7 @@
  [-4682,-1060],
  [-4686,-1055]
 ]},
-{"id":"wgcmeqfx","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 214 m²","points":[
+{"id":"wgcmeqfx","type":"area","col":4,"server":-1,"made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 214 m²","points":[
  [-6417,-2105],
  [-6391,-2091],
  [-6381,-2095],
@@ -1066,7 +1066,7 @@
  [-6436,-2162],
  [-6432,-2133]
 ]},
-{"id":"6u7xj7xh","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 8,163 m²","points":[
+{"id":"6u7xj7xh","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 8,163 m²","points":[
  [-5417,-1826],
  [-5405,-1819],
  [-5382,-1830],
@@ -1617,7 +1617,7 @@
  [-5496,-1883],
  [-5426,-1839]
 ]},
-{"id":"w2btdxm4","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 3,520 m²","points":[
+{"id":"w2btdxm4","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 3,520 m²","points":[
  [-4866,-2216],
  [-4860,-2210],
  [-4847,-2219],
@@ -1908,7 +1908,7 @@
  [-4911,-2270],
  [-4881,-2242]
 ]},
-{"id":"tjgf5jbq","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 2,549 m²","points":[
+{"id":"tjgf5jbq","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 2,549 m²","points":[
  [-4684,-1048],
  [-4651,-1037],
  [-4619,-1040],
@@ -2096,7 +2096,7 @@
  [-4682,-1060],
  [-4686,-1055]
 ]},
-{"id":"laj7izro","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 214 m²","points":[
+{"id":"laj7izro","type":"area","col":4,"server":-1,"made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","otype":1,"status":1,"icol":4,"tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, 214 m²","points":[
  [-6417,-2105],
  [-6391,-2091],
  [-6381,-2095],
