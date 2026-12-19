@@ -1,13 +1,13 @@
 {
   "map": "Makara Beach",
   "mapId": "m7b9abba54c5843848f9e25d795ad2309",
-  "version": 5,
+  "version": 6,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": "Rough open land (403.000): 1 object added; Templates changed (placed, shown or hidden)",
+  "note": "Crossable watercourse (304.000): 19 objects removed, 1 reshaped; Rough open land (403.000): 1 object removed, 2 reshaped; Forest (405.000): 2 objects reshaped",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-19T06:41:00.1905349+00:00",
-  "sha256": "0c15f8c17d86b76fbe331054cc325fd345e6ce06480827d7bfa97572d2c754e4",
+  "uploaded": "2026-12-19T07:04:33.4846297+00:00",
+  "sha256": "91ef4222aff9b0c52894c389a250da022ca00ea0adb0f75c9be7fc6d26392c60",
   "scale": 10000,
   "ocadVersion": 2018
 }
