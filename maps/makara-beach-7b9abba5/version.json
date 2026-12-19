@@ -1,13 +1,13 @@
 {
   "map": "Makara Beach",
   "mapId": "m7b9abba54c5843848f9e25d795ad2309",
-  "version": 2,
+  "version": 3,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": "Crossable watercourse (304.000): 7 objects removed, 1 reshaped",
+  "note": "43 objects removed, 1 moved, 20 reshaped in 8 symbols, most in Area that shall not be entered, Contour and Impassable cliff; templates changed (placed, shown or hidden)",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-18T07:51:07.5621025+00:00",
-  "sha256": "0192e171489321cddefa2437d19dc8dac1115a89dcb4ae77ec52a426f3b33ce0",
+  "uploaded": "2026-12-18T10:36:51.2852925+00:00",
+  "sha256": "312f36090e7fd9923379817f082e89a98ebc7f1753be17e7a283fe26bbc4a5c6",
   "scale": 10000,
   "ocadVersion": 2018
 }

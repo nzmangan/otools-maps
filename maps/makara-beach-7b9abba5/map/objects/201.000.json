@@ -101,27 +101,23 @@
  [-5615,-247],
  [-5705,-254]
 ]},
-{"id":"~wdiji6u2","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 3.5 m high, 12 m long: check","points":[
- [-7553,-1674],
- [-7606,-1680],
- [-7664,-1719]
-]},
-{"id":"~itveqxgw","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 3.5 m high, 12 m long: check","points":[
+{"id":"wdiji6u2","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 3.5 m high, 12 m long: check","points":[
  [-7489,-1784],
- [-7556,-1682]
+ [-7576,-1710,"corner"],
+ [-7664,-1719]
 ]},
 {"id":"~qvigoewq","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 2.4 m high, 15 m long: check","points":[
  [-7038,-2398],
  [-7165,-2323]
 ]},
-{"id":"~cu7pmtmi","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 2.5 m high, 12 m long: check","points":[
- [-6974,-2395],
- [-7085,-2440]
+{"id":"cu7pmtmi","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 2.5 m high, 12 m long: check","points":[
+ [-6922,-2382],
+ [-7033,-2427]
 ]},
-{"id":"~sqectwet","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 2 m high, 13 m long: check","points":[
- [-6224,-2933],
- [-6267,-2865],
- [-6277,-2814]
+{"id":"sqectwet","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 2 m high, 13 m long: check","points":[
+ [-6259,-2969],
+ [-6302,-2901],
+ [-6328,-2866,"corner"]
 ]},
 {"id":"~dzbxjiyl","type":"line","made":"2026-12-18T05:29:53.330Z","changed":"2026-12-18T05:29:53.330Z","tags":"LiDAR","note":"Wall or cliff, 2.9 m high, 11 m long: check","points":[
  [9179,3989],
