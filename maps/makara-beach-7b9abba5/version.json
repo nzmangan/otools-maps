@@ -1,13 +1,13 @@
 {
   "map": "Makara Beach",
   "mapId": "m7b9abba54c5843848f9e25d795ad2309",
-  "version": 3,
+  "version": 4,
   "fileName": "New map.ocd",
   "snapshot": null,
-  "note": "43 objects removed, 1 moved, 20 reshaped in 8 symbols, most in Area that shall not be entered, Contour and Impassable cliff; templates changed (placed, shown or hidden)",
+  "note": "212 objects added in 7 symbols, most in Crossable watercourse, Forest and Rough open land",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-18T10:36:51.2852925+00:00",
-  "sha256": "312f36090e7fd9923379817f082e89a98ebc7f1753be17e7a283fe26bbc4a5c6",
+  "uploaded": "2026-12-19T05:59:24.4257507+00:00",
+  "sha256": "16254806485ee6d837580b307b4a5141554888063d83d99a1a7552e9089d567d",
   "scale": 10000,
   "ocadVersion": 2018
 }

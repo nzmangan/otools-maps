@@ -1,6 +1,7 @@
 {"format":"otools-map","version":2,"kind":"objects","symbol":"504.000",
+"defaults":{"col":4,"server":-1,"otype":1,"status":1,"icol":4},
 "objects":[
-{"id":"~4wdtqpgi","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.149Z","changed":"2026-12-18T05:29:43.149Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"~4wdtqpgi","type":"line","made":"2026-12-18T05:29:43.149Z","changed":"2026-12-18T05:29:43.149Z","tags":"OSM","points":[
  [-5529,596],
  [-5683,633],
  [-5866,793],
@@ -82,7 +83,7 @@
  [-5957,12010],
  [-5879,12178]
 ]},
-{"id":"~azlmi5nm","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"~azlmi5nm","type":"line","made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","tags":"OSM","points":[
  [-1944,3230],
  [-1993,3100],
  [-2151,2694],
@@ -103,7 +104,7 @@
  [-5378,573],
  [-5529,596]
 ]},
-{"id":"~maw5winy","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"~maw5winy","type":"line","made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","tags":"OSM","points":[
  [-889,13180],
  [-946,12936],
  [-908,12318],
@@ -163,14 +164,14 @@
  [-1895,3401],
  [-1944,3230]
 ]},
-{"id":"~533zjtiy","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"~533zjtiy","type":"line","made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","tags":"OSM","points":[
  [5897,-11016],
  [6352,-10953],
  [6513,-10920],
  [6693,-10838],
  [7010,-10690]
 ]},
-{"id":"obxi4s7a","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"obxi4s7a","type":"line","made":"2026-12-18T05:29:43.150Z","changed":"2026-12-18T05:29:43.150Z","tags":"OSM","points":[
  [-1944,3230],
  [-1716,3309,"c1"],
  [-1416,3388,"c2"],
@@ -401,7 +402,7 @@
  [4230,-5731,"c2"],
  [4425,-5730]
 ]},
-{"id":"h3clwjz6","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.151Z","changed":"2026-12-18T05:29:43.151Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"h3clwjz6","type":"line","made":"2026-12-18T05:29:43.151Z","changed":"2026-12-18T05:29:43.151Z","tags":"OSM","points":[
  [5730,-12078],
  [5754,-12110],
  [5762,-12135],
@@ -424,7 +425,7 @@
  [6810,-11861],
  [6884,-11841]
 ]},
-{"id":"~q5b55zeo","type":"line","col":4,"server":-1,"made":"2026-12-18T05:29:43.151Z","changed":"2026-12-18T05:29:43.151Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+{"id":"~q5b55zeo","type":"line","made":"2026-12-18T05:29:43.151Z","changed":"2026-12-18T05:29:43.151Z","tags":"OSM","points":[
  [-10094,2970],
  [-9864,3175],
  [-9654,3424],
@@ -436,5 +437,217 @@
  [-8881,2916],
  [-8822,2784],
  [-8818,2745]
+]},
+{"id":"zogjqb45","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 4.8 m wide","points":[
+ [-4612,-4976],
+ [-4653,-5049],
+ [-4692,-5081],
+ [-4709,-5131],
+ [-4755,-5179]
+]},
+{"id":"d5fsx6g2","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 4.8 m wide","points":[
+ [-4835,-5083],
+ [-4830,-5093],
+ [-4802,-5117],
+ [-4791,-5141],
+ [-4754,-5188],
+ [-4751,-5221],
+ [-4764,-5336],
+ [-4757,-5421],
+ [-4768,-5433],
+ [-4787,-5442],
+ [-4847,-5454],
+ [-4889,-5468],
+ [-4937,-5469],
+ [-4980,-5480]
+]},
+{"id":"bdd2g7yt","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4108,-292],
+ [-4097,-305],
+ [-4088,-343],
+ [-4090,-368],
+ [-4082,-459],
+ [-4095,-549],
+ [-4123,-648],
+ [-4126,-686],
+ [-4096,-853],
+ [-4077,-922],
+ [-4082,-936],
+ [-4081,-949],
+ [-4052,-1051],
+ [-4025,-1231],
+ [-4026,-1244],
+ [-4043,-1271],
+ [-4046,-1286],
+ [-4037,-1331],
+ [-4040,-1375],
+ [-4046,-1390],
+ [-4057,-1402]
+]},
+{"id":"pwmh6oen","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4125,-921],
+ [-4116,-930],
+ [-4086,-939]
+]},
+{"id":"rhacgds7","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4036,-1369],
+ [-4024,-1381],
+ [-4018,-1421]
+]},
+{"id":"h4cmz7zu","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4067,-1009],
+ [-4093,-1025],
+ [-4092,-1045]
+]},
+{"id":"ionjjaz3","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 3.8 m wide","points":[
+ [-4065,-3112],
+ [-4071,-3084],
+ [-4092,-3040],
+ [-4132,-2925],
+ [-4190,-2801],
+ [-4199,-2763],
+ [-4218,-2717],
+ [-4232,-2651],
+ [-4243,-2626],
+ [-4245,-2608],
+ [-4219,-2559],
+ [-4222,-2526]
+]},
+{"id":"liyb7luz","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 3.8 m wide","points":[
+ [-4286,-2772],
+ [-4275,-2809],
+ [-4257,-2827],
+ [-4226,-2823],
+ [-4191,-2808]
+]},
+{"id":"r4bqxxrf","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 3.8 m wide","points":[
+ [-4390,-1891],
+ [-4370,-1885],
+ [-4357,-1889],
+ [-4298,-1940],
+ [-4259,-2006],
+ [-4228,-2089],
+ [-4197,-2213],
+ [-4187,-2311],
+ [-4196,-2369],
+ [-4201,-2381],
+ [-4217,-2391]
+]},
+{"id":"64vs2x63","type":"line","made":"2026-12-19T04:20:29.375Z","changed":"2026-12-19T04:20:29.375Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-2746,-2007],
+ [-2668,-2066],
+ [-2648,-2089],
+ [-2623,-2150],
+ [-2636,-2195],
+ [-2629,-2238],
+ [-2615,-2268],
+ [-2600,-2327],
+ [-2573,-2375]
+]},
+{"id":"u44x6px4","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 4.8 m wide","points":[
+ [-4612,-4976],
+ [-4653,-5049],
+ [-4692,-5081],
+ [-4709,-5131],
+ [-4755,-5179]
+]},
+{"id":"mkgoz2tr","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 4.8 m wide","points":[
+ [-4835,-5083],
+ [-4830,-5093],
+ [-4802,-5117],
+ [-4791,-5141],
+ [-4754,-5188],
+ [-4751,-5221],
+ [-4764,-5336],
+ [-4757,-5421],
+ [-4768,-5433],
+ [-4787,-5442],
+ [-4847,-5454],
+ [-4889,-5468],
+ [-4937,-5469],
+ [-4980,-5480]
+]},
+{"id":"2zhwchg6","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4108,-292],
+ [-4097,-305],
+ [-4088,-343],
+ [-4090,-368],
+ [-4082,-459],
+ [-4095,-549],
+ [-4123,-648],
+ [-4126,-686],
+ [-4096,-853],
+ [-4077,-922],
+ [-4082,-936],
+ [-4081,-949],
+ [-4052,-1051],
+ [-4025,-1231],
+ [-4026,-1244],
+ [-4043,-1271],
+ [-4046,-1286],
+ [-4037,-1331],
+ [-4040,-1375],
+ [-4046,-1390],
+ [-4057,-1402]
+]},
+{"id":"ley6b36l","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4125,-921],
+ [-4116,-930],
+ [-4086,-939]
+]},
+{"id":"3o5xmooq","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4036,-1369],
+ [-4024,-1381],
+ [-4018,-1421]
+]},
+{"id":"punhjvju","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-4067,-1009],
+ [-4093,-1025],
+ [-4092,-1045]
+]},
+{"id":"nhefncju","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 3.8 m wide","points":[
+ [-4065,-3112],
+ [-4071,-3084],
+ [-4092,-3040],
+ [-4132,-2925],
+ [-4190,-2801],
+ [-4199,-2763],
+ [-4218,-2717],
+ [-4232,-2651],
+ [-4243,-2626],
+ [-4245,-2608],
+ [-4219,-2559],
+ [-4222,-2526]
+]},
+{"id":"q3dmz576","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 3.8 m wide","points":[
+ [-4286,-2772],
+ [-4275,-2809],
+ [-4257,-2827],
+ [-4226,-2823],
+ [-4191,-2808]
+]},
+{"id":"ccr2be6i","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 3.8 m wide","points":[
+ [-4390,-1891],
+ [-4370,-1885],
+ [-4357,-1889],
+ [-4298,-1940],
+ [-4259,-2006],
+ [-4228,-2089],
+ [-4197,-2213],
+ [-4187,-2311],
+ [-4196,-2369],
+ [-4201,-2381],
+ [-4217,-2391]
+]},
+{"id":"vtqwhh6o","type":"line","made":"2026-12-19T04:21:28.243Z","changed":"2026-12-19T04:21:28.243Z","layer":"Aerial trace 2026-12-19","tags":"aerial photo;check in field","note":"From the aerial photo, found by colour: unsealed, about 2.7 m wide","points":[
+ [-2746,-2007],
+ [-2668,-2066],
+ [-2648,-2089],
+ [-2623,-2150],
+ [-2636,-2195],
+ [-2629,-2238],
+ [-2615,-2268],
+ [-2600,-2327],
+ [-2573,-2375]
 ]}
 ]}
