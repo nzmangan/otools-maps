@@ -1,0 +1,14 @@
+{
+  "event": "Gollan-stream",
+  "eventId": "e0e30ce5f65db4c169a061507b49c2467",
+  "version": 1,
+  "savedBy": "nzmangan",
+  "saved": "2026-12-19T21:08:12.8452334+00:00",
+  "note": null,
+  "name": null,
+  "map": {
+    "org": "oe95abec73f054cab884a34f1da1f3ee4",
+    "id": "m9b27bf22484f4046b176833056a7df8f",
+    "version": 19
+  }
+}

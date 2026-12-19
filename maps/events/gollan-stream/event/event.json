@@ -1,0 +1,29 @@
+{
+  "format": "otools-event",
+  "version": 1,
+  "title": "Gollan-stream",
+  "map": {
+    "file": "Gollan-stream.ocd",
+    "size": 15807760,
+    "sha256": "51d13596e100ee3f687fc4be7b69b50e79081a4ce7b4829ae84bc83dcac86ed2",
+    "scale": 15000,
+    "georef": {
+      "x": 1757146,
+      "y": 5421885,
+      "angle": 24.6,
+      "epsg": 2193,
+      "grid": 19000
+    },
+    "library": {
+      "org": "oe95abec73f054cab884a34f1da1f3ee4",
+      "id": "m9b27bf22484f4046b176833056a7df8f",
+      "version": 19,
+      "name": "Gollan Stream",
+      "follow": "latest"
+    }
+  },
+  "printScale": 15000,
+  "overprint": "auto",
+  "controls": "controls.jsonl",
+  "courses": []
+}
