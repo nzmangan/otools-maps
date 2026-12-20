@@ -2,6 +2,7 @@
   "format": "otools-event",
   "version": 1,
   "title": "Rewanui",
+  "date": "2026-12-12",
   "map": {
     "file": "Rewanui.ocd",
     "size": 2522772,
@@ -35,7 +36,6 @@
     "L1"
   ],
   "layoutDefault": "L1",
-  "images": "images.jsonl",
   "classes": "classes.jsonl",
   "controls": "controls.jsonl",
   "specials": "specials.jsonl",
