@@ -3,6 +3,7 @@
   "version": 1,
   "title": "Rewanui",
   "date": "2026-12-12",
+  "type": "Regional",
   "map": {
     "file": "Rewanui.ocd",
     "size": 2522772,
