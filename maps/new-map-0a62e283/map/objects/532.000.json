@@ -1,0 +1,7 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"532.000",
+"objects":[
+{"id":"~3asw3e2m","type":"line","col":4,"server":-1,"made":"2026-12-21T06:12:22.442Z","changed":"2026-12-21T06:12:22.442Z","otype":1,"status":1,"icol":4,"tags":"OSM","points":[
+ [18558,-19823],
+ [18518,-19780]
+]}
+]}
