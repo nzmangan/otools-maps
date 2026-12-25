@@ -245,9 +245,9 @@
  [19752,-10],
  [19831,-204]
 ]},
-{"id":"~zc5cykdz","type":"line","made":"2026-12-21T06:13:38.033Z","changed":"2026-12-21T06:13:38.033Z","tags":"LiDAR","note":"Bank or wall, 1.5 m high, 17 m long: check","points":[
- [-3465,-10832],
- [-3385,-10983]
+{"id":"zc5cykdz","type":"line","made":"2026-12-21T06:13:38.033Z","changed":"2026-12-21T06:13:38.033Z","tags":"LiDAR","note":"Bank or wall, 1.5 m high, 17 m long: check","points":[
+ [-3361,-10964],
+ [-3441,-10813]
 ]},
 {"id":"~gnom6q4b","type":"line","made":"2026-12-21T06:13:38.033Z","changed":"2026-12-21T06:13:38.033Z","tags":"LiDAR","note":"Bank or wall, 1.4 m high, 11 m long: check","points":[
  [11359,-4737],
