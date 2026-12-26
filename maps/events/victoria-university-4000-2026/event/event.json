@@ -1,0 +1,29 @@
+{
+  "format": "otools-event",
+  "version": 1,
+  "title": "Victoria University - 4000 - 2026",
+  "map": {
+    "file": "Victoria University - 4000 - 2026.ocd",
+    "size": 1080596,
+    "sha256": "b558066ace0d8b564c261ca0259b78518df30e7e2555d0a6443c8bc7b4e8ea5b",
+    "scale": 4000,
+    "georef": {
+      "x": 1750000,
+      "y": 5426000,
+      "angle": 23.5,
+      "epsg": 2193,
+      "grid": 19000
+    },
+    "library": {
+      "org": "oe95abec73f054cab884a34f1da1f3ee4",
+      "id": "m5c0fb2d550074977a97d091a9993fa5b",
+      "version": 1,
+      "name": "Victoria University (Victoria University - 4000 - 2026)",
+      "follow": "latest"
+    }
+  },
+  "printScale": 4000,
+  "overprint": "auto",
+  "controls": "controls.jsonl",
+  "courses": []
+}
