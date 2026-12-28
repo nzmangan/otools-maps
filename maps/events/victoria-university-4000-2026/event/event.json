@@ -18,14 +18,14 @@
       "org": "oe95abec73f054cab884a34f1da1f3ee4",
       "id": "m5c0fb2d550074977a97d091a9993fa5b",
       "version": 1,
-      "name": "Victoria University (Victoria University - 4000 - 2026)",
-      "follow": "latest"
+      "name": "Victoria University (Victoria University - 4000 - 2026)"
     }
   },
   "printScale": 4000,
   "overprint": "auto",
   "classes": "classes.jsonl",
   "controls": "controls.jsonl",
+  "legs": "legs.jsonl",
   "courses": [
     1
   ]
