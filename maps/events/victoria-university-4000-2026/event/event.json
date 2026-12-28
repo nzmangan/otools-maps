@@ -29,6 +29,7 @@
   "classes": "classes.jsonl",
   "controls": "controls.jsonl",
   "legs": "legs.jsonl",
+  "specials": "specials.jsonl",
   "courses": [
     1
   ]
