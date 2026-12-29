@@ -1,0 +1,9 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"709.002",
+"objects":[
+{"id":"~xb3vjckz","type":"line","col":50,"server":-1,"made":"2023-11-26T21:19:23.2729998Z","changed":"2023-11-26T21:19:42.4230002Z","status":1,"icol":50,"points":[
+ [-53694,10768],
+ [-53943,10661,"corner"],
+ [-53964,10014,"corner"],
+ [-53700,9758,"corner"]
+]}
+]}

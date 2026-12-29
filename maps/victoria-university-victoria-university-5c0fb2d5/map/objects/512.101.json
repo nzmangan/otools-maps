@@ -1,0 +1,27 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"512.101",
+"objects":[
+{"id":"~qo74yug3","type":"point","ang":-1797,"col":2,"server":-1,"made":"2023-10-11T14:31:48.919Z","changed":"2023-11-23T00:10:40.922Z","status":1,"icol":2,"points":[
+ [-58936,18228]
+]},
+{"id":"~lis32w3f","type":"point","col":2,"server":-1,"made":"2023-10-11T14:52:27.2989998Z","changed":"2023-11-23T00:10:40.922Z","status":1,"icol":2,"points":[
+ [-58955,18553]
+]},
+{"id":"~tafzzckt","type":"point","ang":42,"col":2,"server":-1,"made":"2023-10-11T14:58:23.452Z","changed":"2023-11-23T00:10:40.922Z","status":1,"icol":2,"points":[
+ [-58325,19024]
+]},
+{"id":"~djyb7sky","type":"point","ang":-1761,"col":2,"server":-1,"made":"2023-10-11T14:58:29.6759998Z","changed":"2023-11-23T00:10:40.922Z","status":1,"icol":2,"points":[
+ [-58323,18960]
+]},
+{"id":"~huqrlviz","type":"point","col":2,"server":-1,"made":"2023-10-27T23:06:04.273Z","changed":"2023-11-23T00:10:40.9230002Z","status":1,"icol":2,"points":[
+ [-58669,17153]
+]},
+{"id":"~zyw2eba5","type":"point","ang":1795,"col":2,"server":-1,"made":"2023-10-27T23:06:11.5090002Z","changed":"2023-11-23T00:10:40.9230002Z","status":1,"icol":2,"points":[
+ [-58670,17092]
+]},
+{"id":"~zvyrazcq","type":"point","ang":-804,"col":2,"server":-1,"made":"2023-11-02T00:43:00.186Z","changed":"2023-11-23T00:10:40.9239998Z","status":1,"icol":2,"points":[
+ [-62410,8001]
+]},
+{"id":"~57wcwttz","type":"point","ang":987,"col":2,"server":-1,"made":"2023-11-02T00:43:00.186Z","changed":"2023-11-23T00:10:40.9239998Z","status":1,"icol":2,"points":[
+ [-62464,7992]
+]}
+]}

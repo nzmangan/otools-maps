@@ -1,0 +1,55 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"417.000",
+"defaults":{"col":7,"status":1,"icol":-1},
+"objects":[
+{"id":"~kujcprme","type":"point","made":"2021-02-22T20:19:59.3809998Z","changed":"2023-11-23T00:10:40.9159998Z","points":[
+ [-61602,19516]
+]},
+{"id":"~zzczdhdr","type":"point","made":"2021-02-22T20:19:59.3809998Z","changed":"2023-11-23T00:10:40.9159998Z","points":[
+ [-61613,19138]
+]},
+{"id":"~cvl6cj7v","type":"point","made":"2021-02-22T20:19:59.3809998Z","changed":"2023-11-23T00:10:40.917Z","points":[
+ [-61592,20282]
+]},
+{"id":"~i5l7a2xp","type":"point","made":"2021-02-22T20:19:59.3809998Z","changed":"2023-11-23T00:10:40.917Z","points":[
+ [-61594,19914]
+]},
+{"id":"~fb4hyyco","type":"point","made":"2021-02-22T20:19:59.3889998Z","changed":"2023-11-23T00:10:40.918Z","points":[
+ [-57110,19945]
+]},
+{"id":"~5dkeo6du","type":"point","made":"2021-02-22T20:19:59.398Z","changed":"2023-11-23T00:10:40.920Z","points":[
+ [-54216,9747]
+]},
+{"id":"~bzdiarqm","type":"point","made":"2021-02-22T20:19:59.398Z","changed":"2023-11-23T00:10:40.920Z","points":[
+ [-54518,8928]
+]},
+{"id":"~qqkpibfy","type":"point","made":"2021-02-22T20:19:59.4139998Z","changed":"2023-11-23T00:10:40.921Z","points":[
+ [-56543,13830]
+]},
+{"id":"~llacy6zw","type":"point","made":"2021-02-22T20:19:59.423Z","changed":"2023-11-23T00:10:40.921Z","points":[
+ [-62891,8996]
+]},
+{"id":"~wxkpvd6c","type":"point","made":"2021-02-22T20:19:59.442Z","changed":"2023-11-23T00:10:40.922Z","points":[
+ [-61251,13464]
+]},
+{"id":"~rgo5hba2","type":"point","server":-1,"made":"2023-10-09T23:18:55.735Z","changed":"2023-11-23T00:10:40.922Z","col":0,"points":[
+ [-58701,16664]
+]},
+{"id":"~5gm2hgq3","type":"point","server":-1,"made":"2023-10-11T13:53:55.019Z","changed":"2023-11-23T00:10:40.922Z","col":0,"points":[
+ [-58537,19286]
+]},
+{"id":"~ckstd67d","type":"point","server":-1,"made":"2023-10-26T16:35:42.9660002Z","changed":"2023-11-23T00:10:40.9230002Z","col":0,"points":[
+ [-60702,7328]
+]},
+{"id":"~dl2seey6","type":"point","server":-1,"made":"2023-11-15T14:45:07.040Z","changed":"2023-11-23T00:10:40.925Z","col":0,"points":[
+ [-54039,7808]
+]},
+{"id":"~puwnoli3","type":"point","server":-1,"made":"2023-11-21T00:11:42.5020002Z","changed":"2023-11-23T00:10:41.040Z","col":0,"points":[
+ [-55311,6742]
+]},
+{"id":"~ehqnrcfp","type":"point","server":-1,"made":"2023-11-21T00:11:47.9860002Z","changed":"2023-11-23T00:10:41.040Z","col":0,"points":[
+ [-55506,6758]
+]},
+{"id":"~wvvgju5n","type":"point","server":-1,"made":"2023-11-23T00:31:13.323Z","changed":"2023-11-23T00:31:13.323Z","col":0,"points":[
+ [-53734,16938]
+]}
+]}

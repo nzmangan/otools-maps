@@ -1,0 +1,12 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"103.001",
+"objects":[
+{"id":"~5oawfxcw","type":"point","ang":-939,"col":15,"server":-1,"made":"2023-11-14T14:42:06.244Z","changed":"2023-11-23T00:10:40.9239998Z","status":1,"icol":15,"points":[
+ [-59637,10043]
+]},
+{"id":"~74dj35ij","type":"point","col":15,"server":-1,"made":"2023-11-16T17:04:09.339Z","changed":"2023-11-23T00:10:41.037Z","status":1,"icol":15,"points":[
+ [-58501,14661]
+]},
+{"id":"~ar6wm7wh","type":"point","ang":1532,"server":-1,"made":"2025-10-06T21:11:48.672Z","changed":"2025-10-06T21:11:48.672Z","status":1,"icol":15,"points":[
+ [-61277,21110]
+]}
+]}

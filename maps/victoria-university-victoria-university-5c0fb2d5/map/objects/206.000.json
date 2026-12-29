@@ -1,0 +1,11 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"206.000",
+"objects":[
+{"id":"~fg7d3ytq","type":"area","col":2,"server":-1,"made":"2023-10-18T23:12:06.326Z","changed":"2023-11-23T00:10:40.975Z","status":1,"icol":2,"points":[
+ [-59842,11080],
+ [-59823,11069,"corner"],
+ [-59795,11011,"corner"],
+ [-59803,10998,"corner"],
+ [-59864,11047,"corner"],
+ [-59842,11080]
+]}
+]}

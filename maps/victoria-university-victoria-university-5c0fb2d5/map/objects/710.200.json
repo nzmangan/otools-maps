@@ -1,0 +1,35 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"710.200",
+"objects":[
+{"id":"~pajk5uid","type":"line","col":50,"server":-1,"made":"2023-11-06T16:20:17.706Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-54076,22157],
+ [-54071,22074]
+]},
+{"id":"~3lws3yjl","type":"line","col":50,"server":-1,"made":"2023-11-06T16:20:24.507Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-53966,21893],
+ [-53981,22311]
+]},
+{"id":"~dstdtzif","type":"line","col":50,"server":-1,"made":"2023-11-06T16:26:10.010Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-61746,21208],
+ [-61767,21208]
+]},
+{"id":"~nblk4rdu","type":"line","col":50,"server":-1,"made":"2023-11-06T16:26:10.010Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-61752,21093],
+ [-61731,21093]
+]},
+{"id":"~lvefe3lz","type":"line","col":50,"server":-1,"made":"2023-11-06T16:26:10.010Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-61758,19274],
+ [-61779,19274]
+]},
+{"id":"~ntdootdd","type":"line","col":50,"server":-1,"made":"2023-11-06T16:26:10.010Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-61785,19166],
+ [-61764,19166]
+]},
+{"id":"~npyshnrh","type":"line","col":50,"server":-1,"made":"2023-11-06T16:26:10.010Z","changed":"2023-11-26T21:39:23.195Z","status":1,"icol":50,"points":[
+ [-61763,17571],
+ [-61799,17564]
+]},
+{"id":"~2b4k6k5u","type":"line","col":50,"server":-1,"made":"2023-11-06T16:26:10.010Z","changed":"2023-11-23T00:10:41.031Z","status":1,"icol":50,"points":[
+ [-61815,17463],
+ [-61763,17469]
+]}
+]}

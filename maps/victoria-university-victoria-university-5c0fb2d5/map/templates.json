@@ -1,0 +1,7 @@
+{"format":"otools-map","version":2,"kind":"templates","strings":[
+{"type":8,"values":["C:\\Users\\will\\AppData\\Roaming\\OCAD\\OCAD 2018\\Tmp\\LINZ\\aerial_wmts.jpeg","a23.50000000","b23.50000000","c..\\..\\..\\..\\AppData\\Roaming\\OCAD\\OCAD 2018\\Tmp\\LINZ\\","eNZTM2000Quad","jjpeg","kLINZ","laerial","r1","s1","u0.0373227677","v0.0373227677","x-562.890000","y68.900000","z1"]},
+{"type":8,"values":["Victoria University - 4000 - 2023 - 2_DTM_Slope Gradient.tif","a23.50000000","b23.50000000","r1","s0","u0.2500000000","v0.2500000000","x-600.590000","y127.320000"]},
+{"type":8,"len":160,"values":["Victoria University - 4000 - 2023 - 2_DTM_Hill Shading.jpg","a23.50000000","b23.50000000","r1","s0","u0.1250000000","v0.1250000000","x-600.590000","y127.320000"]},
+{"type":8,"values":["points(1)_Classify Vegetation Height.tif","a23.50000000","b23.50000000","r1","s0","u0.0625000000","v0.0625000000","x-600.670000","y143.510000"]},
+{"type":8,"values":["points(1)_DSM_LasIntensity.tif","a23.50000000","b23.50000000","r1","s0","u0.0625000000","v0.0625000000","x-600.670000","y143.510000"]}
+]}

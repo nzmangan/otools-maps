@@ -1,0 +1,10 @@
+{"format":"otools-map","version":2,"kind":"objects","symbol":"714.003",
+"objects":[
+{"id":"~ucr33thm","type":"line","server":-1,"made":"2026-01-19T18:40:12.4669998Z","changed":"2026-01-19T18:40:12.4669998Z","status":1,"icol":1050,"points":[
+ [-61586,10276],
+ [-62521,9621,"corner"],
+ [-61867,8688,"corner"],
+ [-60932,9343,"corner"],
+ [-61586,10276]
+]}
+]}
