@@ -5,7 +5,7 @@
   "map": {
     "file": "Victoria University - 4000 - 2026.ocd",
     "size": 1096244,
-    "sha256": "e7ddc189bdb9cd4fb5632a8765cd7d148a1f93238a62e86b8fb05b3f6cc76dad",
+    "sha256": "a129c8b06db4379eaf0907266b3a6934e4a6ebea65074c49679ba2e37b5fe4c5",
     "scale": 4000,
     "georef": {
       "x": 1750000,
@@ -17,7 +17,7 @@
     "library": {
       "org": "oe95abec73f054cab884a34f1da1f3ee4",
       "id": "m5c0fb2d550074977a97d091a9993fa5b",
-      "version": 2,
+      "version": 3,
       "name": "Victoria University (Victoria University - 4000 - 2026)"
     }
   },
