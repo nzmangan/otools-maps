@@ -1,13 +1,13 @@
 {
   "map": "Victoria University (Victoria University - 4000 - 2026)",
   "mapId": "m5c0fb2d550074977a97d091a9993fa5b",
-  "version": 2,
+  "version": 3,
   "fileName": "Victoria University - 4000 - 2026.ocd",
   "snapshot": null,
-  "note": "33 objects removed, 6 reshaped, 17 changed in 5 symbols, most in Paved area, upper (light traffic), (area, Earth bank and Paved area (heavy traffic), (area); symbol Earth bank: extent 85 \u2192 86, endLength 20 \u2192 11, minSym 0 \u2192 1; symbol Uncrossable cliff: endLength 18 \u2192 9, minSym 0 \u2192 1",
+  "note": "Symbol Fieldwork hint (714.003): status 0 \u2192 2",
   "uploadedBy": "nzmangan",
-  "uploaded": "2026-12-28T04:08:15.4209107+00:00",
-  "sha256": "e7ddc189bdb9cd4fb5632a8765cd7d148a1f93238a62e86b8fb05b3f6cc76dad",
+  "uploaded": "2026-12-29T04:28:16.045053+00:00",
+  "sha256": "a129c8b06db4379eaf0907266b3a6934e4a6ebea65074c49679ba2e37b5fe4c5",
   "scale": 4000,
   "ocadVersion": 2018
 }
