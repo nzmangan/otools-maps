@@ -1,0 +1,17 @@
+{
+  "id": 14,
+  "name": "Course 2",
+  "climb": null,
+  "items": [
+    {"control":3},
+    {"control":16},
+    {"control":17},
+    {"control":7},
+    {"control":18},
+    {"control":19},
+    {"control":20},
+    {"control":21},
+    {"control":12},
+    {"control":4}
+  ]
+}
